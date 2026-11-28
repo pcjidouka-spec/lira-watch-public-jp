@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28 06:01:40",
+  "generated_at": "2026-11-29 05:30:05",
   "leverage": 10,
   "threshold_pct": 20.0,
   "rate_stale": false,
-  "rate_as_of": "2026-11-28",
+  "rate_as_of": "2026-11-29",
   "baseline": false,
   "excluded_providers": [
     "saxo"
@@ -28,36 +28,29 @@
         "actual_date": "2026-11-26"
       },
       "arb_per_day": 658.4,
-      "notional_2leg": 3818980,
-      "capital": 381898.0,
-      "annual_pct": 62.9,
+      "notional_2leg": 3816794,
+      "capital": 381679.4,
+      "annual_pct": 63.0,
       "meets_threshold": true,
       "history": {
         "recent": {
           "days": 20,
           "min_pct": 0.5,
           "max_pct": 65.4,
-          "avg_pct": 19.5,
-          "median_pct": 15.5
+          "avg_pct": 18.5,
+          "median_pct": 14.0
         },
         "all": {
-          "days": 86,
+          "days": 87,
           "min_pct": 0.5,
           "max_pct": 81.2,
-          "avg_pct": 38.7,
-          "median_pct": 34.6
+          "avg_pct": 38.3,
+          "median_pct": 34.2
         },
         "first_date": "2026-07-22",
-        "last_date": "2026-11-26",
-        "step_count": 25,
+        "last_date": "2026-11-27",
+        "step_count": 26,
         "steps": [
-          {
-            "date": "2026-11-24",
-            "side": "buy",
-            "provider_id": "hirose",
-            "name": "ヒロセ通商",
-            "change_pct": 24.0
-          },
           {
             "date": "2026-11-25",
             "side": "buy",
@@ -85,14 +78,21 @@
             "provider_id": "ig",
             "name": "IG証券",
             "change_pct": 44.3
+          },
+          {
+            "date": "2026-11-27",
+            "side": "sell",
+            "provider_id": "gaitame",
+            "name": "外為どっとコム",
+            "change_pct": -28.1
           }
         ],
         "last_step": {
-          "date": "2026-11-26",
+          "date": "2026-11-27",
           "side": "sell",
-          "provider_id": "ig",
-          "name": "IG証券",
-          "change_pct": 44.3
+          "provider_id": "gaitame",
+          "name": "外為どっとコム",
+          "change_pct": -28.1
         },
         "quiet_median_pct": 2.42
       },
@@ -124,8 +124,8 @@
         "actual_date": "2026-11-26"
       },
       "arb_per_day": 6.0,
-      "notional_2leg": 62786,
-      "capital": 6278.6,
+      "notional_2leg": 62814,
+      "capital": 6281.4,
       "annual_pct": 34.9,
       "meets_threshold": true,
       "history": {
@@ -139,7 +139,7 @@
         "all": {
           "days": 206,
           "min_pct": 1.9,
-          "max_pct": 186.0,
+          "max_pct": 185.9,
           "avg_pct": 23.0,
           "median_pct": 17.4
         },
@@ -220,24 +220,24 @@
         "actual_date": "2026-11-27"
       },
       "arb_per_day": 0.6,
-      "notional_2leg": 9395,
-      "capital": 939.5,
-      "annual_pct": 23.3,
+      "notional_2leg": 9437,
+      "capital": 943.7,
+      "annual_pct": 23.2,
       "meets_threshold": true,
       "history": {
         "recent": {
           "days": 20,
-          "min_pct": 19.4,
-          "max_pct": 27.2,
-          "avg_pct": 23.5,
-          "median_pct": 23.3
+          "min_pct": 19.3,
+          "max_pct": 27.1,
+          "avg_pct": 23.4,
+          "median_pct": 23.2
         },
         "all": {
           "days": 138,
           "min_pct": 15.5,
-          "max_pct": 62.2,
-          "avg_pct": 29.1,
-          "median_pct": 27.2
+          "max_pct": 61.9,
+          "avg_pct": 29.0,
+          "median_pct": 27.1
         },
         "first_date": "2026-04-10",
         "last_date": "2026-11-27",
@@ -315,23 +315,23 @@
         "actual_date": "2026-11-26"
       },
       "arb_per_day": 4.5,
-      "notional_2leg": 161752,
-      "capital": 16175.2,
-      "annual_pct": 10.2,
+      "notional_2leg": 162558,
+      "capital": 16255.8,
+      "annual_pct": 10.1,
       "meets_threshold": false,
       "history": {
         "recent": {
           "days": 20,
           "min_pct": 8.1,
-          "max_pct": 10.2,
-          "avg_pct": 9.6,
+          "max_pct": 10.1,
+          "avg_pct": 9.5,
           "median_pct": 9.9
         },
         "all": {
           "days": 174,
           "min_pct": 0.9,
-          "max_pct": 10.2,
-          "avg_pct": 4.1,
+          "max_pct": 10.1,
+          "avg_pct": 4.0,
           "median_pct": 2.9
         },
         "first_date": "2026-02-16",
@@ -411,8 +411,8 @@
         "actual_date": "2026-11-27"
       },
       "arb_per_day": 4.0,
-      "notional_2leg": 181589,
-      "capital": 18158.9,
+      "notional_2leg": 183461,
+      "capital": 18346.1,
       "annual_pct": 8.0,
       "meets_threshold": false,
       "history": {
@@ -420,14 +420,14 @@
           "days": 20,
           "min_pct": 2.2,
           "max_pct": 8.0,
-          "avg_pct": 6.4,
+          "avg_pct": 6.3,
           "median_pct": 7.2
         },
         "all": {
           "days": 85,
           "min_pct": 1.0,
-          "max_pct": 14.3,
-          "avg_pct": 7.7,
+          "max_pct": 14.1,
+          "avg_pct": 7.6,
           "median_pct": 6.4
         },
         "first_date": "2026-07-16",
