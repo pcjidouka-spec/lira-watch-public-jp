@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T15:00:41.224365",
+  "updated_at": "2026-12-01T04:00:23.107946",
   "providers": {
     "gmo_click": {
       "has_new": false,
@@ -18,8 +18,8 @@
       "updated_at": "2026-11-02T12:00:22.660117"
     },
     "invast": {
-      "has_new": false,
-      "updated_at": "2026-11-02T12:00:32.119462"
+      "has_new": true,
+      "updated_at": "2026-12-01T04:00:17.334637"
     },
     "traders_min": {
       "has_new": false,
