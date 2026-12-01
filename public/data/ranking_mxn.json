@@ -1,8 +1,8 @@
 {
   "currency_pair": "MXN/JPY",
-  "target_date": "2026-11-30",
+  "target_date": "2026-12-01",
   "period_label": "直近約2週間",
-  "generated_at": "2026-12-01T06:00:42.257Z",
+  "generated_at": "2026-12-01T21:08:47.250Z",
   "buy_ranking": [
     {
       "provider_id": "gmo",
@@ -13,13 +13,13 @@
     {
       "provider_id": "invast",
       "name": "トライオートFX",
-      "avg": 14.478571428571428,
+      "avg": 14.485714285714284,
       "sample_days": 14
     },
     {
       "provider_id": "traders_min_light",
       "name": "みんなのFX（LIGHT）",
-      "avg": 14.099999999999998,
+      "avg": 14.1,
       "sample_days": 14
     },
     {
@@ -31,7 +31,7 @@
     {
       "provider_id": "jfx",
       "name": "JFX",
-      "avg": 13.5,
+      "avg": 13.428571428571429,
       "sample_days": 14
     },
     {
@@ -43,13 +43,13 @@
     {
       "provider_id": "click365_okasan",
       "name": "クリック365",
-      "avg": 11.592857142857143,
+      "avg": 11.542857142857144,
       "sample_days": 14
     },
     {
       "provider_id": "traders_light_light",
       "name": "LIGHT FX（LIGHT）",
-      "avg": 11.2,
+      "avg": 11.200000000000001,
       "sample_days": 14
     },
     {
@@ -111,13 +111,13 @@
     {
       "provider_id": "traders_light_light",
       "name": "LIGHT FX（LIGHT）",
-      "avg": -11.2,
+      "avg": -11.200000000000001,
       "sample_days": 14
     },
     {
       "provider_id": "click365_okasan",
       "name": "クリック365",
-      "avg": -11.592857142857143,
+      "avg": -11.542857142857144,
       "sample_days": 14
     },
     {
@@ -141,7 +141,7 @@
     {
       "provider_id": "traders_min_light",
       "name": "みんなのFX（LIGHT）",
-      "avg": -14.099999999999998,
+      "avg": -14.1,
       "sample_days": 14
     },
     {
@@ -171,7 +171,7 @@
     {
       "provider_id": "jfx",
       "name": "JFX",
-      "avg": -18.5,
+      "avg": -18.428571428571427,
       "sample_days": 14
     },
     {
@@ -183,7 +183,7 @@
     {
       "provider_id": "invast",
       "name": "トライオートFX",
-      "avg": -29.57857142857143,
+      "avg": -29.585714285714285,
       "sample_days": 14
     }
   ]

@@ -985,14 +985,28 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-11-30,central_tanshi,CHF/JPY,セントラル短資FX,1.0,-70.0,60.0,12/1,success,2026/11/30
 2026-11-30,click365_okasan,CHF/JPY,クリック365,1.0,1922.0,31.0,None,error,2026/11/30
 2026-11-30,dmm,CHF/JPY,DMM FX,1.0,-48.0,45.0,None,success,2026/11/30
-2026-11-30,gaitame,CHF/JPY,外為どっとコム,1.0,None,None,None,pending,2026/11/27
+2026-11-30,gaitame,CHF/JPY,外為どっとコム,1.0,-50.0,30.0,None,success,2026/11/30
 2026-11-30,gmo,CHF/JPY,GMO外貨,1.0,-45.0,45.0,None,success,2026/11/30
 2026-11-30,gmo_click,CHF/JPY,GMOクリック証券,1.0,-44.0,44.0,None,success,2026/11/30
 2026-11-30,hirose,CHF/JPY,ヒロセ通商,1.0,-65.0,45.0,None,success,2026/11/30
 2026-11-30,invast,CHF/JPY,トライオートFX,1.0,None,None,None,pending,2026/11/27
 2026-11-30,jfx,CHF/JPY,JFX,1.0,-65.0,45.0,None,success,2026/11/30
-2026-11-30,matsui,CHF/JPY,MATSUI FX,1.0,None,None,None,pending,2026/11/27
+2026-11-30,matsui,CHF/JPY,MATSUI FX,1.0,-84.0,54.0,None,success,2026/11/30
 2026-11-30,sbi,CHF/JPY,SBI FXトレード,None,None,None,None,success,2026/11/30
-2026-11-30,sony,CHF/JPY,ソニーバンクFX,1.0,None,None,None,pending,2026/11/27
+2026-11-30,sony,CHF/JPY,ソニーバンクFX,1.0,-98.0,55.0,None,success,2026/11/30
 2026-11-30,traders_light,CHF/JPY,LIGHT FX,1.0,-40.0,40.0,None,success,2026/11/30
 2026-11-30,traders_min,CHF/JPY,みんなのFX,1.0,-40.0,40.0,None,success,2026/11/30
+2026-12-01,central_tanshi,CHF/JPY,セントラル短資FX,1.0,-70.0,60.0,12/2,success,2026/12/01
+2026-12-01,click365_okasan,CHF/JPY,クリック365,1.0,None,None,None,error,None
+2026-12-01,dmm,CHF/JPY,DMM FX,1.0,-48.0,45.0,None,success,2026/12/01
+2026-12-01,gaitame,CHF/JPY,外為どっとコム,1.0,None,None,None,pending,2026/11/30
+2026-12-01,gmo,CHF/JPY,GMO外貨,1.0,-45.0,45.0,None,success,2026/12/01
+2026-12-01,gmo_click,CHF/JPY,GMOクリック証券,1.0,-41.0,41.0,None,success,2026/12/01
+2026-12-01,hirose,CHF/JPY,ヒロセ通商,1.0,-65.0,45.0,None,success,2026/12/01
+2026-12-01,invast,CHF/JPY,トライオートFX,1.0,None,None,None,error,None
+2026-12-01,jfx,CHF/JPY,JFX,1.0,-65.0,45.0,None,success,2026/12/01
+2026-12-01,matsui,CHF/JPY,MATSUI FX,1.0,None,None,None,pending,2026/11/30
+2026-12-01,sbi,CHF/JPY,SBI FXトレード,1.0,-66.0,56.0,12月03日,success,2026/12/01
+2026-12-01,sony,CHF/JPY,ソニーバンクFX,1.0,None,None,None,pending,2026/11/30
+2026-12-01,traders_light,CHF/JPY,LIGHT FX,1.0,-40.0,40.0,None,success,2026/12/01
+2026-12-01,traders_min,CHF/JPY,みんなのFX,1.0,-40.0,40.0,None,success,2026/12/01
