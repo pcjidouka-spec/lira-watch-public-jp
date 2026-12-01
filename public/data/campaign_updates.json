@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T12:00:45.408649",
+  "updated_at": "2026-12-01T15:00:38.064904",
   "providers": {
     "gmo_click": {
       "has_new": false,
@@ -22,12 +22,12 @@
       "updated_at": "2026-12-01T12:00:40.032475"
     },
     "traders_min": {
-      "has_new": false,
-      "updated_at": "2026-10-01T15:01:25.907215"
+      "has_new": true,
+      "updated_at": "2026-12-01T15:00:33.415549"
     },
     "traders_light": {
-      "has_new": false,
-      "updated_at": "2026-10-01T15:01:26.315272"
+      "has_new": true,
+      "updated_at": "2026-12-01T15:00:33.647987"
     },
     "sbi": {
       "has_new": true,
@@ -54,12 +54,12 @@
       "updated_at": "2026-12-01T12:00:29.622958"
     },
     "traders_min_light": {
-      "has_new": false,
-      "updated_at": "2026-10-01T15:01:26.724335"
+      "has_new": true,
+      "updated_at": "2026-12-01T15:00:33.873787"
     },
     "traders_light_light": {
-      "has_new": false,
-      "updated_at": "2026-10-01T15:01:27.069794"
+      "has_new": true,
+      "updated_at": "2026-12-01T15:00:34.079020"
     },
     "hirose": {
       "has_new": true,
