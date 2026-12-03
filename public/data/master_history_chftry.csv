@@ -519,9 +519,15 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-01,traders_light,CHF/TRY,LIGHT FX,1,-1667.1,1660.6,,success,
 2026-12-01,ig,CHF/TRY,IG証券,1.0,-2190.6,2081.15,,success,2026/12/01
 2026-12-01,invast,CHF/TRY,トライオートFX,1.0,,,,error,
-2026-12-02,gaitame,CHF/TRY,外為どっとコム,1,,,,pending,2026/12/01
+2026-12-02,gaitame,CHF/TRY,外為どっとコム,3,-1928.0,1706.67,,success,2026/12/02
 2026-12-02,hirose,CHF/TRY,ヒロセ通商,1,-1912.4,1691.1,,success,
-2026-12-02,invast,CHF/TRY,トライオートFX,1,,,,pending,2026/12/01
+2026-12-02,invast,CHF/TRY,トライオートFX,3,-1950.0,1550.0,,success,2026/12/02
 2026-12-02,traders_min,CHF/TRY,みんなのFX,3,-1706.5,1700.0,,success,
 2026-12-02,traders_light,CHF/TRY,LIGHT FX,3,-1706.23,1699.73,,success,
-2026-12-02,ig,CHF/TRY,IG証券,,,,,pending,
+2026-12-02,ig,CHF/TRY,IG証券,1.0,-2128.58,2018.76,,success,2026/12/02
+2026-12-03,gaitame,CHF/TRY,外為どっとコム,3,,,,pending,2026/12/02
+2026-12-03,hirose,CHF/TRY,ヒロセ通商,3,-1927.0,1705.87,,success,
+2026-12-03,invast,CHF/TRY,トライオートFX,3,,,,pending,2026/12/02
+2026-12-03,traders_min,CHF/TRY,みんなのFX,1,-1702.8,1696.2,,success,
+2026-12-03,traders_light,CHF/TRY,LIGHT FX,1,-1702.8,1696.2,,success,
+2026-12-03,ig,CHF/TRY,IG証券,,,,,pending,
