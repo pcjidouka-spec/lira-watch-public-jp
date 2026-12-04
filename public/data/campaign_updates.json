@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T04:00:22.565790",
+  "updated_at": "2026-12-05T04:00:22.319215",
   "providers": {
     "gmo_click": {
       "has_new": false,
@@ -34,8 +34,8 @@
       "updated_at": "2026-12-01T12:00:41.124450"
     },
     "matsui": {
-      "has_new": false,
-      "updated_at": "2026-11-18T04:00:20.639556"
+      "has_new": true,
+      "updated_at": "2026-12-05T04:00:18.499700"
     },
     "gaitame": {
       "has_new": false,
