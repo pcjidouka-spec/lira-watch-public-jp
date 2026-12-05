@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05 06:02:23",
+  "generated_at": "2026-12-06 05:33:11",
   "units": 10000,
   "units_note": "全通貨 1万通貨あたりに正規化",
   "day_count": 365,
   "jpy_policy_rate": 1.25,
   "jpy_rate_as_of": "2026-12-01",
   "rate_source": "bis",
-  "fx_as_of": "2026-12-05",
+  "fx_as_of": "2026-12-06",
   "spread_manual_as_of": "2026-08-29",
   "excluded": [
     {
@@ -20,7 +20,7 @@
       "policy_rate": 5.5,
       "policy_rate_as_of": "2026-11-25",
       "policy_rate_note": null,
-      "fx_rate": 0.47099384411045747,
+      "fx_rate": 0.47071449753580963,
       "policy_implied_carry": 0.55,
       "best": {
         "provider_id": "gmo_click",
@@ -29,7 +29,7 @@
         "swap": 1.2,
         "as_of": "2026-12-04"
       },
-      "payout_ratio_pct": 218.8,
+      "payout_ratio_pct": 218.9,
       "median_swap": 0.6,
       "second": {
         "provider_id": "invast",
@@ -46,10 +46,10 @@
       },
       "history": {
         "days": 20,
-        "min_pct": 213.3,
+        "min_pct": 213.4,
         "max_pct": 231.7,
-        "avg_pct": 219.5,
-        "median_pct": 218.4
+        "avg_pct": 219.8,
+        "median_pct": 218.6
       },
       "rank": 1
     },
@@ -58,8 +58,8 @@
       "policy_rate": 6.25,
       "policy_rate_as_of": "2026-12-01",
       "policy_rate_note": null,
-      "fx_rate": 8.16293212521938,
-      "policy_implied_carry": 11.18,
+      "fx_rate": 8.132395397064204,
+      "policy_implied_carry": 11.14,
       "best": {
         "provider_id": "gmo",
         "name": "GMO外貨",
@@ -67,7 +67,7 @@
         "swap": 15.5,
         "as_of": "2026-12-04"
       },
-      "payout_ratio_pct": 138.6,
+      "payout_ratio_pct": 139.1,
       "median_swap": 11.2,
       "second": {
         "provider_id": "invast",
@@ -86,8 +86,8 @@
         "days": 20,
         "min_pct": 131.3,
         "max_pct": 139.9,
-        "avg_pct": 136.0,
-        "median_pct": 136.4
+        "avg_pct": 136.4,
+        "median_pct": 137.1
       },
       "rank": 2
     },
@@ -96,8 +96,8 @@
       "policy_rate": 3.875,
       "policy_rate_as_of": "2026-11-30",
       "policy_rate_note": null,
-      "fx_rate": 160.74586079408456,
-      "policy_implied_carry": 115.6,
+      "fx_rate": 160.72002571520412,
+      "policy_implied_carry": 115.59,
       "best": {
         "provider_id": "gmo",
         "name": "GMO外貨",
@@ -124,8 +124,8 @@
         "days": 20,
         "min_pct": 113.5,
         "max_pct": 129.1,
-        "avg_pct": 120.2,
-        "median_pct": 120.0
+        "avg_pct": 120.4,
+        "median_pct": 121.0
       },
       "rank": 3
     },
@@ -134,8 +134,8 @@
       "policy_rate": 3.75,
       "policy_rate_as_of": "2026-12-01",
       "policy_rate_note": null,
-      "fx_rate": 39.18648849876563,
-      "policy_implied_carry": 26.84,
+      "fx_rate": 39.11138923654568,
+      "policy_implied_carry": 26.79,
       "best": {
         "provider_id": "traders_light",
         "name": "LIGHT FX",
@@ -143,7 +143,7 @@
         "swap": 31.0,
         "as_of": "2026-12-04"
       },
-      "payout_ratio_pct": 115.5,
+      "payout_ratio_pct": 115.7,
       "median_swap": 28.0,
       "second": {
         "provider_id": "invast",
@@ -160,10 +160,10 @@
       },
       "history": {
         "days": 20,
-        "min_pct": 105.7,
+        "min_pct": 105.8,
         "max_pct": 116.3,
-        "avg_pct": 110.9,
-        "median_pct": 110.2
+        "avg_pct": 111.4,
+        "median_pct": 112.1
       },
       "rank": 4
     },
@@ -172,8 +172,8 @@
       "policy_rate": 2.5,
       "policy_rate_as_of": "2026-12-01",
       "policy_rate_note": null,
-      "fx_rate": 173.91304347826087,
-      "policy_implied_carry": 59.56,
+      "fx_rate": 174.00382808421784,
+      "policy_implied_carry": 59.59,
       "best": {
         "provider_id": "invast",
         "name": "トライオートFX",
@@ -181,7 +181,7 @@
         "swap": 67.0,
         "as_of": "2026-12-03"
       },
-      "payout_ratio_pct": 112.5,
+      "payout_ratio_pct": 112.4,
       "median_swap": 63.0,
       "second": {
         "provider_id": "gmo_click",
@@ -210,8 +210,8 @@
       "policy_rate": 7.25,
       "policy_rate_as_of": "2026-11-30",
       "policy_rate_note": null,
-      "fx_rate": 9.25077937816261,
-      "policy_implied_carry": 15.21,
+      "fx_rate": 9.226964882171659,
+      "policy_implied_carry": 15.17,
       "best": {
         "provider_id": "gmo_click",
         "name": "GMOクリック証券",
@@ -219,7 +219,7 @@
         "swap": 16.0,
         "as_of": "2026-12-04"
       },
-      "payout_ratio_pct": 105.2,
+      "payout_ratio_pct": 105.5,
       "median_swap": 13.1,
       "second": {
         "provider_id": "central_tanshi",
@@ -236,9 +236,9 @@
       },
       "history": {
         "days": 20,
-        "min_pct": 102.9,
+        "min_pct": 103.1,
         "max_pct": 107.6,
-        "avg_pct": 105.7,
+        "avg_pct": 105.8,
         "median_pct": 106.0
       },
       "rank": 6
@@ -248,8 +248,8 @@
       "policy_rate": 4.85,
       "policy_rate_as_of": "2026-11-26",
       "policy_rate_note": null,
-      "fx_rate": 106.41694157709907,
-      "policy_implied_carry": 104.96,
+      "fx_rate": 105.82010582010582,
+      "policy_implied_carry": 104.37,
       "best": {
         "provider_id": "central_tanshi",
         "name": "セントラル短資FX",
@@ -257,7 +257,7 @@
         "swap": 107.0,
         "as_of": "2026-12-04"
       },
-      "payout_ratio_pct": 101.9,
+      "payout_ratio_pct": 102.5,
       "median_swap": 100.0,
       "second": {
         "provider_id": "invast",
@@ -276,7 +276,7 @@
         "days": 20,
         "min_pct": 100.0,
         "max_pct": 103.2,
-        "avg_pct": 101.9,
+        "avg_pct": 102.0,
         "median_pct": 102.1
       },
       "rank": 7
@@ -286,8 +286,8 @@
       "policy_rate": 36.0,
       "policy_rate_as_of": "2026-11-27",
       "policy_rate_note": null,
-      "fx_rate": 3.1539672176647398,
-      "policy_implied_carry": 30.03,
+      "fx_rate": 3.1523863564718493,
+      "policy_implied_carry": 30.01,
       "best": {
         "provider_id": "gmo_click",
         "name": "GMOクリック証券",
@@ -295,7 +295,7 @@
         "swap": 30.0,
         "as_of": "2026-12-04"
       },
-      "payout_ratio_pct": 99.9,
+      "payout_ratio_pct": 100.0,
       "median_swap": 25.0,
       "second": {
         "provider_id": "traders_min_light",
@@ -314,8 +314,8 @@
         "days": 20,
         "min_pct": 92.7,
         "max_pct": 104.8,
-        "avg_pct": 95.2,
-        "median_pct": 93.7
+        "avg_pct": 95.6,
+        "median_pct": 93.8
       },
       "rank": 8
     },
@@ -324,8 +324,8 @@
       "policy_rate": 3.0,
       "policy_rate_as_of": "2026-12-01",
       "policy_rate_note": "中国の金利は貸出の基準金利（LPR 1年物）を使っています。CNH の短期金利とは違うため、政策金利ベースの目安は大きめに、還元率は低めに出ます。",
-      "fx_rate": 24.132438824267577,
-      "policy_implied_carry": 11.57,
+      "fx_rate": 24.10916630502917,
+      "policy_implied_carry": 11.56,
       "best": {
         "provider_id": "jfx",
         "name": "JFX",
@@ -333,7 +333,7 @@
         "swap": 10.0,
         "as_of": "2026-12-04"
       },
-      "payout_ratio_pct": 86.4,
+      "payout_ratio_pct": 86.5,
       "median_swap": 3.0,
       "second": {
         "provider_id": "central_tanshi",
@@ -352,7 +352,7 @@
         "days": 20,
         "min_pct": 86.4,
         "max_pct": 95.8,
-        "avg_pct": 88.0,
+        "avg_pct": 87.6,
         "median_pct": 87.2
       },
       "rank": 9

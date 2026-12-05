@@ -531,9 +531,9 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-03,traders_min,CHF/TRY,みんなのFX,1,-1702.8,1696.2,,success,
 2026-12-03,traders_light,CHF/TRY,LIGHT FX,1,-1702.8,1696.2,,success,
 2026-12-03,ig,CHF/TRY,IG証券,3.0,-2085.93,2017.79,,success,2026/12/03
-2026-12-04,gaitame,CHF/TRY,外為どっとコム,1,,,,pending,2026/12/03
+2026-12-04,gaitame,CHF/TRY,外為どっとコム,1,-1952.0,1731.0,,success,
 2026-12-04,hirose,CHF/TRY,ヒロセ通商,1,-1924.6,1703.7,,success,
-2026-12-04,invast,CHF/TRY,トライオートFX,1,,,,pending,2026/12/03
+2026-12-04,invast,CHF/TRY,トライオートFX,1,-1950.0,1600.0,,success,
 2026-12-04,traders_min,CHF/TRY,みんなのFX,1,-1722.7,1716.0,,success,
 2026-12-04,traders_light,CHF/TRY,LIGHT FX,1,-1722.4,1715.8,,success,
 2026-12-04,ig,CHF/TRY,IG証券,,,,,pending,
