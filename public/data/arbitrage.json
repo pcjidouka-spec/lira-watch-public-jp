@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06 05:31:45",
+  "generated_at": "2026-12-07 05:30:39",
   "leverage": 10,
   "threshold_pct": 20.0,
   "rate_stale": false,
-  "rate_as_of": "2026-12-06",
+  "rate_as_of": "2026-12-07",
   "baseline": false,
   "excluded_providers": [
     "saxo"
@@ -28,8 +28,8 @@
         "actual_date": "2026-12-04"
       },
       "arb_per_day": 6.0,
-      "notional_2leg": 63048,
-      "capital": 6304.8,
+      "notional_2leg": 63076,
+      "capital": 6307.6,
       "annual_pct": 34.7,
       "meets_threshold": true,
       "history": {
@@ -43,7 +43,7 @@
         "all": {
           "days": 211,
           "min_pct": 1.9,
-          "max_pct": 185.3,
+          "max_pct": 185.2,
           "avg_pct": 23.1,
           "median_pct": 17.9
         },
@@ -220,8 +220,8 @@
         "actual_date": "2026-12-04"
       },
       "arb_per_day": 0.6,
-      "notional_2leg": 9414,
-      "capital": 941.4,
+      "notional_2leg": 9416,
+      "capital": 941.6,
       "annual_pct": 23.3,
       "meets_threshold": true,
       "history": {
@@ -229,7 +229,7 @@
           "days": 20,
           "min_pct": 23.3,
           "max_pct": 27.1,
-          "avg_pct": 23.7,
+          "avg_pct": 23.6,
           "median_pct": 23.3
         },
         "all": {
@@ -315,8 +315,8 @@
         "actual_date": "2026-12-03"
       },
       "arb_per_day": 6.0,
-      "notional_2leg": 184539,
-      "capital": 18453.9,
+      "notional_2leg": 184541,
+      "capital": 18454.1,
       "annual_pct": 11.9,
       "meets_threshold": false,
       "history": {
@@ -411,8 +411,8 @@
         "actual_date": "2026-12-04"
       },
       "arb_per_day": 4.4,
-      "notional_2leg": 162648,
-      "capital": 16264.8,
+      "notional_2leg": 162617,
+      "capital": 16261.7,
       "annual_pct": 9.9,
       "meets_threshold": false,
       "history": {

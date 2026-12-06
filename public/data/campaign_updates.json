@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:00:23.564966",
+  "updated_at": "2026-12-07T04:00:23.204342",
   "providers": {
     "gmo_click": {
       "has_new": false,
@@ -14,23 +14,23 @@
       "updated_at": "2026-10-29T04:00:02.182533"
     },
     "jfx": {
-      "has_new": true,
+      "has_new": false,
       "updated_at": "2026-12-01T12:00:30.188574"
     },
     "invast": {
-      "has_new": true,
+      "has_new": false,
       "updated_at": "2026-12-01T12:00:40.032475"
     },
     "traders_min": {
-      "has_new": true,
+      "has_new": false,
       "updated_at": "2026-12-01T15:00:33.415549"
     },
     "traders_light": {
-      "has_new": true,
+      "has_new": false,
       "updated_at": "2026-12-01T15:00:33.647987"
     },
     "sbi": {
-      "has_new": true,
+      "has_new": false,
       "updated_at": "2026-12-01T12:00:41.124450"
     },
     "matsui": {
@@ -50,19 +50,19 @@
       "updated_at": "2026-01-25T04:00:10.820724"
     },
     "dmm": {
-      "has_new": true,
+      "has_new": false,
       "updated_at": "2026-12-01T12:00:29.622958"
     },
     "traders_min_light": {
-      "has_new": true,
+      "has_new": false,
       "updated_at": "2026-12-01T15:00:33.873787"
     },
     "traders_light_light": {
-      "has_new": true,
+      "has_new": false,
       "updated_at": "2026-12-01T15:00:34.079020"
     },
     "hirose": {
-      "has_new": true,
+      "has_new": false,
       "updated_at": "2026-12-01T12:00:42.227468"
     },
     "saxo": {
@@ -70,11 +70,11 @@
       "updated_at": "2026-10-15T04:00:48.865590"
     },
     "m2j": {
-      "has_new": true,
+      "has_new": false,
       "updated_at": "2026-12-01T12:00:42.909989"
     },
     "ig": {
-      "has_new": true,
+      "has_new": false,
       "updated_at": "2026-12-01T12:00:45.252177"
     }
   }
