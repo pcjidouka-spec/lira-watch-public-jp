@@ -9,7 +9,7 @@ import { provisionalPoint, type StrengthLive } from '@/lib/strengthLive';
 import { useLiveTicker } from '@/hooks/useLiveTicker';
 import { CURRENCY_LABELS, REFERENCE_NOTE_COMMON, referenceNotes, priceProxyNotes } from '@/lib/strengthCurrencies';
 import {
-  allSeriesCodes, defaultHidden, initialHidden,
+  allSeriesCodes, effectiveHidden, nextHidden,
   loadHidden, presetHidden, saveHidden, strengthView, toggleHidden, type SelectionPreset,
 } from '@/lib/strengthSelection';
 
@@ -126,22 +126,22 @@ export const StrengthChart: React.FC<Props> = ({ data }) => {
 
   const codes = useMemo(() => Object.keys(p?.series ?? {}), [p]);
 
-  // 非表示の系列。初めは EUR・JPY・USD の 3 本だけ表示 (サーバの HTML も同じ。REQ-TODAY-011)。
-  // 覚えた内容は描いたあとに読み、覚えていればそれを使う (空の一覧 = 全部表示も含む。REQ-TODAY-012)。
+  // 非表示の系列 (REQ-TODAY-011・012。2026-12-08 改訂。判断は lib/strengthSelection.ts)。
+  // stored は覚えた一覧で、null は覚えていない (押したことがない)。覚えていなければ期間ごとの既定
+  // (EUR・JPY・USD がそろう期間は 3 本、そろわない期間は全部表示)。サーバの HTML は覚えていない状態で描く。
+  // ★覚えるのは凡例・ボタンを押したときだけ。開いただけで書くと、その日の既定が「覚えた選択」に変わる
   // ★覚えるのは非表示の側なので、覚えたあとに足した系列は表示で始まる (REQ-USDCHF-073)
-  const fallbackHidden = useMemo(() => defaultHidden(allSeriesCodes(data.periods)), [data.periods]);
-  const [hidden, setHidden] = useState<string[]>(fallbackHidden);
-  const [restored, setRestored] = useState(false);
+  const allCodes = useMemo(() => allSeriesCodes(data.periods), [data.periods]);
+  const [stored, setStored] = useState<string[] | null>(null);
   React.useEffect(() => {
-    setHidden(initialHidden(loadHidden(browserStorage), fallbackHidden));
-    setRestored(true);
-    // 最初に 1 回だけ読む
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    setStored(loadHidden(browserStorage));
   }, []);
-  React.useEffect(() => {
-    // 読む前に書くと、覚えた内容を空で上書きしてしまう
-    if (restored) saveHidden(browserStorage, hidden);
-  }, [hidden, restored]);
+  const hidden = useMemo(() => effectiveHidden(stored, codes, allCodes), [stored, codes, allCodes]);
+  const changeHidden = (viewCodes: readonly string[], change: (h: string[]) => string[]) => {
+    const next = nextHidden(stored, viewCodes, allCodes, change);
+    setStored(next);
+    saveHidden(browserStorage, next);
+  };
 
   const chartData = useMemo(() => {
     if (!p) return [];
@@ -193,7 +193,9 @@ export const StrengthChart: React.FC<Props> = ({ data }) => {
     return (
       <div className="strength-chart">
         {tabs}
-        <StrengthToday data={data} hidden={hidden} setHidden={setHidden} narrow={narrow} />
+        <StrengthToday
+          data={data} stored={stored} allCodes={allCodes} changeHidden={changeHidden} narrow={narrow}
+        />
       </div>
     );
   }
@@ -231,7 +233,7 @@ export const StrengthChart: React.FC<Props> = ({ data }) => {
               key={key}
               type="button"
               className="strength-filter-btn"
-              onClick={() => setHidden((h) => presetHidden(key, codes, p.references ?? [], h))}
+              onClick={() => changeHidden(codes, (h) => presetHidden(key, codes, p.references ?? [], h))}
             >
               {label}
             </button>
@@ -329,7 +331,7 @@ export const StrengthChart: React.FC<Props> = ({ data }) => {
                   className={shown ? 'strength-legend-item' : 'strength-legend-item off'}
                   aria-pressed={shown}
                   title={`${CURRENCY_LABELS[code] ?? code}の線を${shown ? '隠す' : '表示する'}`}
-                  onClick={() => setHidden((h) => toggleHidden(h, code))}
+                  onClick={() => changeHidden(codes, (h) => toggleHidden(h, code))}
                 >
                 <CurrencyFlag code={code} size={narrow ? 20 : 26} />
                 <span className="strength-legend-code" style={{ color: COLORS[code] }}>

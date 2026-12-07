@@ -131,14 +131,31 @@ export function allSeriesCodes(periods: Record<string, { series: Record<string, 
   return out;
 }
 
-/** 覚えていない閲覧者の非表示の一覧: すべての期間の系列から DEFAULT_FOCUS を除いたもの (REQ-TODAY-011) */
-export function defaultHidden(codes: readonly string[], focus: readonly string[] = DEFAULT_FOCUS): string[] {
-  return codes.filter((c) => !focus.includes(c));
+/**
+ * 覚えていない閲覧者の、ある期間の非表示の一覧 (REQ-TODAY-011。2026-12-08 改訂)。
+ * その期間の系列 (codes) に DEFAULT_FOCUS がそろえば、すべての期間の系列 (allCodes) から DEFAULT_FOCUS を除いたもの。
+ * そろわなければ空の一覧 (全部表示)。1年タブは JPY・TRY・USDCHF_B だけなので、3 本にすると JPY の 1 本しか出ないため
+ */
+export function periodDefaultHidden(
+  codes: readonly string[], allCodes: readonly string[], focus: readonly string[] = DEFAULT_FOCUS,
+): string[] {
+  if (!focus.every((c) => codes.includes(c))) return [];
+  return allCodes.filter((c) => !focus.includes(c));
 }
 
-/** 最初の非表示の一覧。覚えていればそれ (空の一覧も含む)、覚えていなければ既定 (REQ-TODAY-012) */
-export function initialHidden(stored: readonly string[] | null, fallback: readonly string[]): string[] {
-  return [...(stored ?? fallback)];
+/** いま使う非表示の一覧。覚えていればそれ (空の一覧 = 全部表示も含む)、覚えていなければ期間の既定 (REQ-TODAY-012) */
+export function effectiveHidden(
+  stored: readonly string[] | null, codes: readonly string[], allCodes: readonly string[],
+): string[] {
+  return [...(stored ?? periodDefaultHidden(codes, allCodes))];
+}
+
+/** 凡例・ボタンを押したときの、次に覚える一覧。覚えていなければ、いま見ている期間の既定を起点にする (REQ-TODAY-011) */
+export function nextHidden(
+  stored: readonly string[] | null, codes: readonly string[], allCodes: readonly string[],
+  change: (h: string[]) => string[],
+): string[] {
+  return change(effectiveHidden(stored, codes, allCodes));
 }
 
 /** 非表示の一覧を覚える。書けなくても (容量・拒否) 表示は続ける */

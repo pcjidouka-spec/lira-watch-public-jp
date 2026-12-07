@@ -2,8 +2,9 @@ import { describe, expect, it } from 'vitest';
 import {
   HIDDEN_STORAGE_KEY,
   allSeriesCodes,
-  defaultHidden,
-  initialHidden,
+  effectiveHidden,
+  nextHidden,
+  periodDefaultHidden,
   loadHidden,
   presetHidden,
   saveHidden,
@@ -208,30 +209,45 @@ describe('strengthView (部品が描くもの・REQ-USDCHF-075)', () => {
   });
 });
 
-// 最初に表示する線 (tryrogger の spec 2026-11-28-strength-today-tab-design の REQ-TODAY-011・012)
-describe('最初の非表示の一覧 (EUR・JPY・USD の 3 本から始める)', () => {
+// 最初に表示する線 (tryrogger の spec 2026-11-28-strength-today-tab-design の REQ-TODAY-011・012。2026-12-08 改訂)
+describe('期間ごとの既定 (EUR・JPY・USD がそろえば 3 本、そろわなければ全部表示)', () => {
+  // 本番 (2026-12-08) の形を写したもの。1y は JPY・TRY・USDCHF_B だけ
   const PERIODS = {
     '1w': { series: { JPY: [], USD: [], EUR: [], TRY: [], CHFTRY_S: [] } },
-    '1m': { series: { JPY: [], USD: [], EUR: [], TRY: [], PLN: [], USDCHF_B: [] } },
+    '6m': { series: { JPY: [], USD: [], TRY: [], USDCHF_B: [] } },
+    '1y': { series: { JPY: [], TRY: [], USDCHF_B: [] } },
   };
+  const ALL = allSeriesCodes(PERIODS);
+  const codesOf = (k: keyof typeof PERIODS) => Object.keys(PERIODS[k].series);
 
   it('すべての期間の系列を重複なく集める', () => {
-    expect(allSeriesCodes(PERIODS).sort()).toEqual(['CHFTRY_S', 'EUR', 'JPY', 'PLN', 'TRY', 'USD', 'USDCHF_B']);
+    expect([...ALL].sort()).toEqual(['CHFTRY_S', 'EUR', 'JPY', 'TRY', 'USD', 'USDCHF_B']);
   });
 
-  it('既定は「すべての期間の系列 − EUR・JPY・USD」(通貨も参照系列も隠す)', () => {
-    expect(defaultHidden(allSeriesCodes(PERIODS)).sort()).toEqual(['CHFTRY_S', 'PLN', 'TRY', 'USDCHF_B']);
+  it('3 つがそろう期間は、すべての期間の系列から 3 本を除いたものを隠す', () => {
+    expect(periodDefaultHidden(codesOf('1w'), ALL).sort()).toEqual(['CHFTRY_S', 'TRY', 'USDCHF_B']);
+    expect(visibleCodes(codesOf('1w'), periodDefaultHidden(codesOf('1w'), ALL)).sort()).toEqual(['EUR', 'JPY', 'USD']);
   });
 
-  it('覚えていなければ既定、覚えていればその一覧、空の一覧を覚えていれば空のまま', () => {
-    const def = defaultHidden(allSeriesCodes(PERIODS));
-    expect(initialHidden(null, def)).toEqual(def);
-    expect(initialHidden(['USD'], def)).toEqual(['USD']);
-    expect(initialHidden([], def)).toEqual([]);
+  it.each([['6m'], ['1y']] as const)('3 つがそろわない期間 (%s) は全部表示', (k) => {
+    expect(periodDefaultHidden(codesOf(k), ALL)).toEqual([]);
   });
 
-  it('既定の状態で 1週間の期間に見えるのは EUR・JPY・USD だけ', () => {
-    const def = defaultHidden(allSeriesCodes(PERIODS));
-    expect(visibleCodes(Object.keys(PERIODS['1w'].series), def).sort()).toEqual(['EUR', 'JPY', 'USD']);
+  it('覚えていなければ期間の既定、覚えていればその一覧 (空の一覧 = 全部表示も含む)', () => {
+    expect(effectiveHidden(null, codesOf('1w'), ALL)).toEqual(periodDefaultHidden(codesOf('1w'), ALL));
+    expect(effectiveHidden(null, codesOf('1y'), ALL)).toEqual([]);
+    expect(effectiveHidden(['USD'], codesOf('1w'), ALL)).toEqual(['USD']);
+    expect(effectiveHidden([], codesOf('1w'), ALL)).toEqual([]);
+  });
+
+  it('覚えていない閲覧者が押したときは、そのとき見ている期間の既定を起点にする', () => {
+    // 1週間で TRY を出す: 3 本の既定から TRY だけを出す
+    expect(nextHidden(null, codesOf('1w'), ALL, (h) => toggleHidden(h, 'TRY')).sort()).toEqual(['CHFTRY_S', 'USDCHF_B']);
+    // 1年で TRY を隠す: 全部表示の既定から TRY だけを隠す
+    expect(nextHidden(null, codesOf('1y'), ALL, (h) => toggleHidden(h, 'TRY'))).toEqual(['TRY']);
+  });
+
+  it('覚えている閲覧者が押したときは、覚えた一覧を起点にする', () => {
+    expect(nextHidden(['USD'], codesOf('1y'), ALL, (h) => toggleHidden(h, 'TRY'))).toEqual(['USD', 'TRY']);
   });
 });
