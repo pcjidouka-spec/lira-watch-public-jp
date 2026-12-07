@@ -3,8 +3,16 @@
 // の改訂 2026-11-13 (REQ-USDCHF-070〜074)。
 // 判断はここに置き、components/StrengthChart.tsx はこれを呼ぶだけにする (部品を描くテストの道具が無いため)。
 
-/** 非表示の系列のコードの一覧を JSON の配列で覚えるキー */
-export const HIDDEN_STORAGE_KEY = 'lira-watch.strength.hidden.v1';
+/**
+ * 非表示の系列のコードの一覧を JSON の配列で覚えるキー。
+ * v2 (2026-12-08): 最初に表示する線を EUR・JPY・USD の 3 本にした (tryrogger の spec
+ * 2026-11-28-strength-today-tab-design の REQ-TODAY-011・012)。v1 はページを開くたびに保存していたので
+ * ほぼ全員が「全部表示」を覚えており、v1 を読むと 3 本の初期状態が誰にも届かない。v1 は読まない
+ */
+export const HIDDEN_STORAGE_KEY = 'lira-watch.strength.hidden.v2';
+
+/** 覚えていない閲覧者に最初に表示する系列 (REQ-TODAY-011) */
+export const DEFAULT_FOCUS: readonly string[] = ['EUR', 'JPY', 'USD'];
 
 export type SelectionPreset = 'all' | 'currencies' | 'references';
 
@@ -98,19 +106,39 @@ export function strengthView(
 }
 
 /**
- * 覚えた非表示の一覧を読む。localStorage に触れると例外になる環境 (プライベートモード等)・
- * 壊れた値・配列でない値は、全部表示 (空の一覧) から始める。文字列でない要素は捨てる。
+ * 覚えた非表示の一覧を読む。覚えていなければ null (REQ-TODAY-012。空の一覧 = 全部表示を覚えているのと区別する)。
+ * localStorage に触れると例外になる環境 (プライベートモード等)・壊れた値・配列でない値も null。
+ * 配列なら文字列でない要素は捨てる (残りが空なら全部表示を覚えているものとする)。
  */
-export function loadHidden(getStorage: () => ReadStorage | null | undefined): string[] {
+export function loadHidden(getStorage: () => ReadStorage | null | undefined): string[] | null {
   try {
     const raw = getStorage()?.getItem(HIDDEN_STORAGE_KEY);
-    if (!raw) return [];
+    if (!raw) return null;
     const parsed: unknown = JSON.parse(raw);
-    if (!Array.isArray(parsed)) return [];
+    if (!Array.isArray(parsed)) return null;
     return parsed.filter((c): c is string => typeof c === 'string');
   } catch {
-    return [];
+    return null;
   }
+}
+
+/** すべての期間の系列のコード (重複なし・出てきた順) */
+export function allSeriesCodes(periods: Record<string, { series: Record<string, unknown> }>): string[] {
+  const out: string[] = [];
+  for (const p of Object.values(periods)) {
+    for (const c of Object.keys(p.series)) if (!out.includes(c)) out.push(c);
+  }
+  return out;
+}
+
+/** 覚えていない閲覧者の非表示の一覧: すべての期間の系列から DEFAULT_FOCUS を除いたもの (REQ-TODAY-011) */
+export function defaultHidden(codes: readonly string[], focus: readonly string[] = DEFAULT_FOCUS): string[] {
+  return codes.filter((c) => !focus.includes(c));
+}
+
+/** 最初の非表示の一覧。覚えていればそれ (空の一覧も含む)、覚えていなければ既定 (REQ-TODAY-012) */
+export function initialHidden(stored: readonly string[] | null, fallback: readonly string[]): string[] {
+  return [...(stored ?? fallback)];
 }
 
 /** 非表示の一覧を覚える。書けなくても (容量・拒否) 表示は続ける */

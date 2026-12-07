@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import {
   HIDDEN_STORAGE_KEY,
+  allSeriesCodes,
+  defaultHidden,
+  initialHidden,
   loadHidden,
   presetHidden,
   saveHidden,
@@ -100,13 +103,23 @@ describe('loadHidden / saveHidden (選んだ内容をブラウザに覚える)',
     expect(loadHidden(() => s)).toEqual(['USD', 'CHFTRY_S']);
   });
 
-  it('保存が無ければ全部表示 (空の一覧)', () => {
-    expect(loadHidden(() => memoryStorage())).toEqual([]);
+  it('保存が無ければ null (覚えていない。REQ-TODAY-012)', () => {
+    expect(loadHidden(() => memoryStorage())).toBeNull();
+  });
+
+  it('空の一覧 (全部表示) を覚えていれば、空の一覧のまま返す (覚えていないのと区別する)', () => {
+    expect(loadHidden(() => memoryStorage({ [HIDDEN_STORAGE_KEY]: '[]' }))).toEqual([]);
+  });
+
+  it('覚えるキーは v2 (v1 は読まない。REQ-TODAY-012)', () => {
+    expect(HIDDEN_STORAGE_KEY).toBe('lira-watch.strength.hidden.v2');
+    const s = memoryStorage({ 'lira-watch.strength.hidden.v1': '[]' });
+    expect(loadHidden(() => s)).toBeNull();
   });
 
   it('覚えるのは非表示の側なので、あとから足した系列は表示になる', () => {
     const s = memoryStorage({ [HIDDEN_STORAGE_KEY]: JSON.stringify(['USD']) });
-    const visible = visibleCodes([...CODES, 'NEW_REF'], loadHidden(() => s));
+    const visible = visibleCodes([...CODES, 'NEW_REF'], loadHidden(() => s) ?? []);
     expect(visible).toContain('NEW_REF');
     expect(visible).not.toContain('USD');
   });
@@ -115,9 +128,12 @@ describe('loadHidden / saveHidden (選んだ内容をブラウザに覚える)',
     ['壊れた JSON', '{not json'],
     ['配列でない', '{"USD":true}'],
     ['配列でない文字列', '"USD"'],
-    ['文字列でない要素だけ', '[1, null, {}]'],
-  ])('%s は全部表示から始める', (_name, raw) => {
-    expect(loadHidden(() => memoryStorage({ [HIDDEN_STORAGE_KEY]: raw }))).toEqual([]);
+  ])('%s は覚えていないものとして null', (_name, raw) => {
+    expect(loadHidden(() => memoryStorage({ [HIDDEN_STORAGE_KEY]: raw }))).toBeNull();
+  });
+
+  it('文字列でない要素だけの配列は、空の一覧 (全部表示) を覚えているものとする', () => {
+    expect(loadHidden(() => memoryStorage({ [HIDDEN_STORAGE_KEY]: '[1, null, {}]' }))).toEqual([]);
   });
 
   it('文字列でない要素は捨て、文字列だけを使う', () => {
@@ -128,7 +144,7 @@ describe('loadHidden / saveHidden (選んだ内容をブラウザに覚える)',
     const boom = () => {
       throw new Error('SecurityError');
     };
-    expect(loadHidden(boom)).toEqual([]);
+    expect(loadHidden(boom)).toBeNull();
     expect(() => saveHidden(boom, ['USD'])).not.toThrow();
     const throwing = {
       getItem: () => {
@@ -138,7 +154,7 @@ describe('loadHidden / saveHidden (選んだ内容をブラウザに覚える)',
         throw new Error('quota');
       },
     };
-    expect(loadHidden(() => throwing)).toEqual([]);
+    expect(loadHidden(() => throwing)).toBeNull();
     expect(() => saveHidden(() => throwing, ['USD'])).not.toThrow();
   });
 });
@@ -189,5 +205,33 @@ describe('strengthView (部品が描くもの・REQ-USDCHF-075)', () => {
     const v = strengthView(codes, ['GONE_S', 'USD'], series, null);
     expect(v.lines).toEqual(['JPY', 'TRY', 'USDCHF_B']);
     expect(v.legend.map((e) => e.code)).not.toContain('GONE_S');
+  });
+});
+
+// 最初に表示する線 (tryrogger の spec 2026-11-28-strength-today-tab-design の REQ-TODAY-011・012)
+describe('最初の非表示の一覧 (EUR・JPY・USD の 3 本から始める)', () => {
+  const PERIODS = {
+    '1w': { series: { JPY: [], USD: [], EUR: [], TRY: [], CHFTRY_S: [] } },
+    '1m': { series: { JPY: [], USD: [], EUR: [], TRY: [], PLN: [], USDCHF_B: [] } },
+  };
+
+  it('すべての期間の系列を重複なく集める', () => {
+    expect(allSeriesCodes(PERIODS).sort()).toEqual(['CHFTRY_S', 'EUR', 'JPY', 'PLN', 'TRY', 'USD', 'USDCHF_B']);
+  });
+
+  it('既定は「すべての期間の系列 − EUR・JPY・USD」(通貨も参照系列も隠す)', () => {
+    expect(defaultHidden(allSeriesCodes(PERIODS)).sort()).toEqual(['CHFTRY_S', 'PLN', 'TRY', 'USDCHF_B']);
+  });
+
+  it('覚えていなければ既定、覚えていればその一覧、空の一覧を覚えていれば空のまま', () => {
+    const def = defaultHidden(allSeriesCodes(PERIODS));
+    expect(initialHidden(null, def)).toEqual(def);
+    expect(initialHidden(['USD'], def)).toEqual(['USD']);
+    expect(initialHidden([], def)).toEqual([]);
+  });
+
+  it('既定の状態で 1週間の期間に見えるのは EUR・JPY・USD だけ', () => {
+    const def = defaultHidden(allSeriesCodes(PERIODS));
+    expect(visibleCodes(Object.keys(PERIODS['1w'].series), def).sort()).toEqual(['EUR', 'JPY', 'USD']);
   });
 });

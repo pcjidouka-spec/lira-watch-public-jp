@@ -9,6 +9,7 @@ import { provisionalPoint, type StrengthLive } from '@/lib/strengthLive';
 import { useLiveTicker } from '@/hooks/useLiveTicker';
 import { CURRENCY_LABELS, REFERENCE_NOTE_COMMON, referenceNotes, priceProxyNotes } from '@/lib/strengthCurrencies';
 import {
+  allSeriesCodes, defaultHidden, initialHidden,
   loadHidden, presetHidden, saveHidden, strengthView, toggleHidden, type SelectionPreset,
 } from '@/lib/strengthSelection';
 
@@ -113,7 +114,8 @@ function useNarrowScreen(query = '(max-width: 600px)'): boolean {
 }
 
 export const StrengthChart: React.FC<Props> = ({ data }) => {
-  const [period, setPeriod] = useState<string>('1m');
+  // 最初に開くタブは 1週間 (tryrogger の spec 2026-11-28-strength-today-tab-design の REQ-TODAY-010)
+  const [period, setPeriod] = useState<string>('1w');
   const narrow = useNarrowScreen();
   const p = data.periods[period];
   const { ticker, now } = useLiveTicker();
@@ -124,13 +126,17 @@ export const StrengthChart: React.FC<Props> = ({ data }) => {
 
   const codes = useMemo(() => Object.keys(p?.series ?? {}), [p]);
 
-  // 非表示の系列。初めは全部表示 (サーバの HTML と同じ)。覚えた内容は描いたあとに読む。
-  // ★覚えるのは非表示の側なので、あとから足した系列は表示で始まる (REQ-USDCHF-073)
-  const [hidden, setHidden] = useState<string[]>([]);
+  // 非表示の系列。初めは EUR・JPY・USD の 3 本だけ表示 (サーバの HTML も同じ。REQ-TODAY-011)。
+  // 覚えた内容は描いたあとに読み、覚えていればそれを使う (空の一覧 = 全部表示も含む。REQ-TODAY-012)。
+  // ★覚えるのは非表示の側なので、覚えたあとに足した系列は表示で始まる (REQ-USDCHF-073)
+  const fallbackHidden = useMemo(() => defaultHidden(allSeriesCodes(data.periods)), [data.periods]);
+  const [hidden, setHidden] = useState<string[]>(fallbackHidden);
   const [restored, setRestored] = useState(false);
   React.useEffect(() => {
-    setHidden(loadHidden(browserStorage));
+    setHidden(initialHidden(loadHidden(browserStorage), fallbackHidden));
     setRestored(true);
+    // 最初に 1 回だけ読む
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   React.useEffect(() => {
     // 読む前に書くと、覚えた内容を空で上書きしてしまう
