@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08 06:02:03",
+  "generated_at": "2026-12-09 06:03:16",
   "leverage": 10,
   "threshold_pct": 20.0,
   "rate_stale": false,
-  "rate_as_of": "2026-12-08",
+  "rate_as_of": "2026-12-09",
   "baseline": false,
   "excluded_providers": [
     "saxo"
@@ -17,38 +17,38 @@
         "provider_id": "gmo_click",
         "name": "GMOクリック証券",
         "swap": 30.0,
-        "as_of": "2026-12-07",
-        "actual_date": "2026-12-07"
+        "as_of": "2026-12-08",
+        "actual_date": "2026-12-08"
       },
       "sell": {
         "provider_id": "traders_light",
         "name": "LIGHT FX",
         "swap": -24.0,
-        "as_of": "2026-12-07",
-        "actual_date": "2026-12-07"
+        "as_of": "2026-12-08",
+        "actual_date": "2026-12-08"
       },
       "arb_per_day": 6.0,
-      "notional_2leg": 63031,
-      "capital": 6303.1,
-      "annual_pct": 34.7,
+      "notional_2leg": 62831,
+      "capital": 6283.1,
+      "annual_pct": 34.9,
       "meets_threshold": true,
       "history": {
         "recent": {
           "days": 20,
-          "min_pct": 12.7,
-          "max_pct": 48.3,
-          "avg_pct": 28.7,
+          "min_pct": 12.8,
+          "max_pct": 48.4,
+          "avg_pct": 29.6,
           "median_pct": 29.0
         },
         "all": {
-          "days": 212,
+          "days": 213,
           "min_pct": 1.9,
-          "max_pct": 185.3,
-          "avg_pct": 23.1,
+          "max_pct": 185.9,
+          "avg_pct": 23.3,
           "median_pct": 18.0
         },
         "first_date": "2025-12-01",
-        "last_date": "2026-12-07",
+        "last_date": "2026-12-08",
         "step_count": 79,
         "steps": [
           {
@@ -108,139 +108,43 @@
     },
     {
       "rank": 2,
-      "pair": "CHF/TRY",
-      "buy": {
-        "provider_id": "traders_light",
-        "name": "LIGHT FX",
-        "swap": -1718.5,
-        "as_of": "2026-12-07",
-        "actual_date": null
-      },
-      "sell": {
-        "provider_id": "ig",
-        "name": "IG証券",
-        "swap": 2026.0,
-        "as_of": "2026-12-04",
-        "actual_date": "2026-12-04"
-      },
-      "arb_per_day": 307.5,
-      "notional_2leg": 3769318,
-      "capital": 376931.8,
-      "annual_pct": 29.8,
-      "meets_threshold": true,
-      "history": {
-        "recent": {
-          "days": 20,
-          "min_pct": 0.0,
-          "max_pct": 78.1,
-          "avg_pct": 25.5,
-          "median_pct": 23.9
-        },
-        "all": {
-          "days": 93,
-          "min_pct": 0.0,
-          "max_pct": 82.3,
-          "avg_pct": 38.9,
-          "median_pct": 34.6
-        },
-        "first_date": "2026-07-22",
-        "last_date": "2026-12-07",
-        "step_count": 28,
-        "steps": [
-          {
-            "date": "2026-11-26",
-            "side": "buy",
-            "provider_id": "traders_light",
-            "name": "LIGHT FX",
-            "change_pct": 9.0
-          },
-          {
-            "date": "2026-11-26",
-            "side": "sell",
-            "provider_id": "ig",
-            "name": "IG証券",
-            "change_pct": 44.3
-          },
-          {
-            "date": "2026-11-27",
-            "side": "sell",
-            "provider_id": "ig",
-            "name": "IG証券",
-            "change_pct": 6.4
-          },
-          {
-            "date": "2026-11-30",
-            "side": "sell",
-            "provider_id": "ig",
-            "name": "IG証券",
-            "change_pct": -17.8
-          },
-          {
-            "date": "2026-12-07",
-            "side": "sell",
-            "provider_id": "hirose",
-            "name": "ヒロセ通商",
-            "change_pct": -15.2
-          }
-        ],
-        "last_step": {
-          "date": "2026-12-07",
-          "side": "sell",
-          "provider_id": "hirose",
-          "name": "ヒロセ通商",
-          "change_pct": -15.2
-        },
-        "quiet_median_pct": 2.42
-      },
-      "spread": {
-        "available": false,
-        "missing": [
-          {
-            "side": "sell",
-            "provider_id": "ig"
-          }
-        ]
-      }
-    },
-    {
-      "rank": 3,
       "pair": "HUF/JPY",
       "buy": {
         "provider_id": "gmo_click",
         "name": "GMOクリック証券",
         "swap": 1.2,
-        "as_of": "2026-12-07",
-        "actual_date": "2026-12-07"
+        "as_of": "2026-12-08",
+        "actual_date": "2026-12-08"
       },
       "sell": {
         "provider_id": "central_tanshi",
         "name": "セントラル短資FX",
         "swap": -0.6,
-        "as_of": "2026-12-07",
-        "actual_date": "2026-12-07"
+        "as_of": "2026-12-08",
+        "actual_date": "2026-12-08"
       },
       "arb_per_day": 0.6,
-      "notional_2leg": 9413,
-      "capital": 941.3,
-      "annual_pct": 23.3,
+      "notional_2leg": 9441,
+      "capital": 944.1,
+      "annual_pct": 23.2,
       "meets_threshold": true,
       "history": {
         "recent": {
           "days": 20,
-          "min_pct": 23.3,
+          "min_pct": 23.2,
           "max_pct": 27.1,
-          "avg_pct": 23.7,
-          "median_pct": 23.3
+          "avg_pct": 23.6,
+          "median_pct": 23.2
         },
         "all": {
-          "days": 144,
+          "days": 145,
           "min_pct": 15.5,
-          "max_pct": 62.0,
-          "avg_pct": 28.8,
+          "max_pct": 61.9,
+          "avg_pct": 28.7,
           "median_pct": 27.1
         },
         "first_date": "2026-04-10",
-        "last_date": "2026-12-07",
+        "last_date": "2026-12-08",
         "step_count": 34,
         "steps": [
           {
@@ -298,140 +202,140 @@
       }
     },
     {
-      "rank": 4,
-      "pair": "ZAR/JPY",
+      "rank": 3,
+      "pair": "CHF/TRY",
       "buy": {
-        "provider_id": "gmo_click",
-        "name": "GMOクリック証券",
-        "swap": 16.0,
+        "provider_id": "traders_light",
+        "name": "LIGHT FX",
+        "swap": -1721.9,
+        "as_of": "2026-12-08",
+        "actual_date": null
+      },
+      "sell": {
+        "provider_id": "ig",
+        "name": "IG証券",
+        "swap": 1892.28,
         "as_of": "2026-12-07",
         "actual_date": "2026-12-07"
       },
-      "sell": {
-        "provider_id": "sony",
-        "name": "ソニーバンクFX",
-        "swap": -10.0,
-        "as_of": "2026-12-04",
-        "actual_date": "2026-12-04"
-      },
-      "arb_per_day": 6.0,
-      "notional_2leg": 184454,
-      "capital": 18445.4,
-      "annual_pct": 11.9,
+      "arb_per_day": 170.38,
+      "notional_2leg": 3762227,
+      "capital": 376222.7,
+      "annual_pct": 16.5,
       "meets_threshold": false,
       "history": {
         "recent": {
           "days": 20,
-          "min_pct": 3.8,
-          "max_pct": 11.9,
-          "avg_pct": 7.9,
-          "median_pct": 7.9
+          "min_pct": 0.6,
+          "max_pct": 78.2,
+          "avg_pct": 26.4,
+          "median_pct": 24.0
         },
         "all": {
-          "days": 91,
-          "min_pct": 1.0,
-          "max_pct": 14.0,
-          "avg_pct": 7.8,
-          "median_pct": 6.7
+          "days": 94,
+          "min_pct": 0.5,
+          "max_pct": 82.4,
+          "avg_pct": 38.7,
+          "median_pct": 34.3
         },
-        "first_date": "2026-07-16",
-        "last_date": "2026-12-07",
-        "step_count": 40,
+        "first_date": "2026-07-22",
+        "last_date": "2026-12-08",
+        "step_count": 29,
         "steps": [
-          {
-            "date": "2026-11-23",
-            "side": "sell",
-            "provider_id": "traders_light",
-            "name": "LIGHT FX",
-            "change_pct": 9.2
-          },
           {
             "date": "2026-11-26",
             "side": "sell",
-            "provider_id": "sbi",
-            "name": "SBI FXトレード",
-            "change_pct": -7.7
+            "provider_id": "ig",
+            "name": "IG証券",
+            "change_pct": 44.3
+          },
+          {
+            "date": "2026-11-27",
+            "side": "sell",
+            "provider_id": "ig",
+            "name": "IG証券",
+            "change_pct": 6.4
           },
           {
             "date": "2026-11-30",
             "side": "sell",
-            "provider_id": "sony",
-            "name": "ソニーバンクFX",
-            "change_pct": 8.3
-          },
-          {
-            "date": "2026-12-01",
-            "side": "sell",
-            "provider_id": "sony",
-            "name": "ソニーバンクFX",
-            "change_pct": -23.1
+            "provider_id": "ig",
+            "name": "IG証券",
+            "change_pct": -17.8
           },
           {
             "date": "2026-12-07",
             "side": "sell",
-            "provider_id": "traders_light",
-            "name": "LIGHT FX",
-            "change_pct": 31.0
+            "provider_id": "ig",
+            "name": "IG証券",
+            "change_pct": -6.6
+          },
+          {
+            "date": "2026-12-08",
+            "side": "sell",
+            "provider_id": "hirose",
+            "name": "ヒロセ通商",
+            "change_pct": -8.7
           }
         ],
         "last_step": {
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "side": "sell",
-          "provider_id": "traders_light",
-          "name": "LIGHT FX",
-          "change_pct": 31.0
+          "provider_id": "hirose",
+          "name": "ヒロセ通商",
+          "change_pct": -8.7
         },
-        "quiet_median_pct": 0.0
+        "quiet_median_pct": 2.42
       },
       "spread": {
         "available": false,
         "missing": [
           {
             "side": "sell",
-            "provider_id": "sony"
+            "provider_id": "ig"
           }
         ]
       }
     },
     {
-      "rank": 5,
+      "rank": 4,
       "pair": "MXN/JPY",
       "buy": {
         "provider_id": "gmo",
         "name": "GMO外貨",
         "swap": 15.5,
-        "as_of": "2026-12-07",
-        "actual_date": "2026-12-07"
+        "as_of": "2026-12-08",
+        "actual_date": "2026-12-08"
       },
       "sell": {
         "provider_id": "click365_okasan",
         "name": "クリック365",
-        "swap": -11.0,
-        "as_of": "2026-12-04",
-        "actual_date": "2026-12-04"
+        "swap": -10.6,
+        "as_of": "2026-12-07",
+        "actual_date": "2026-12-07"
       },
-      "arb_per_day": 4.5,
-      "notional_2leg": 162635,
-      "capital": 16263.5,
-      "annual_pct": 10.1,
+      "arb_per_day": 4.9,
+      "notional_2leg": 161795,
+      "capital": 16179.5,
+      "annual_pct": 11.1,
       "meets_threshold": false,
       "history": {
         "recent": {
           "days": 20,
           "min_pct": 9.7,
-          "max_pct": 10.1,
-          "avg_pct": 9.9,
+          "max_pct": 11.1,
+          "avg_pct": 10.0,
           "median_pct": 9.9
         },
         "all": {
-          "days": 180,
+          "days": 181,
           "min_pct": 0.9,
-          "max_pct": 10.1,
-          "avg_pct": 4.2,
-          "median_pct": 3.1
+          "max_pct": 11.1,
+          "avg_pct": 4.3,
+          "median_pct": 3.2
         },
         "first_date": "2026-02-16",
-        "last_date": "2026-12-07",
+        "last_date": "2026-12-08",
         "step_count": 30,
         "steps": [
           {
@@ -487,6 +391,101 @@
             "provider_id": "click365_okasan"
           }
         ]
+      }
+    },
+    {
+      "rank": 5,
+      "pair": "ZAR/JPY",
+      "buy": {
+        "provider_id": "gmo_click",
+        "name": "GMOクリック証券",
+        "swap": 16.0,
+        "as_of": "2026-12-08",
+        "actual_date": "2026-12-08"
+      },
+      "sell": {
+        "provider_id": "sbi",
+        "name": "SBI FXトレード",
+        "swap": -12.0,
+        "as_of": "2026-12-08",
+        "actual_date": "2026-12-08"
+      },
+      "arb_per_day": 4.0,
+      "notional_2leg": 184328,
+      "capital": 18432.8,
+      "annual_pct": 7.9,
+      "meets_threshold": false,
+      "history": {
+        "recent": {
+          "days": 20,
+          "min_pct": 3.8,
+          "max_pct": 11.9,
+          "avg_pct": 7.9,
+          "median_pct": 7.9
+        },
+        "all": {
+          "days": 92,
+          "min_pct": 1.0,
+          "max_pct": 14.1,
+          "avg_pct": 7.8,
+          "median_pct": 6.7
+        },
+        "first_date": "2026-07-16",
+        "last_date": "2026-12-08",
+        "step_count": 41,
+        "steps": [
+          {
+            "date": "2026-11-26",
+            "side": "sell",
+            "provider_id": "sbi",
+            "name": "SBI FXトレード",
+            "change_pct": -7.7
+          },
+          {
+            "date": "2026-11-30",
+            "side": "sell",
+            "provider_id": "sony",
+            "name": "ソニーバンクFX",
+            "change_pct": 8.3
+          },
+          {
+            "date": "2026-12-01",
+            "side": "sell",
+            "provider_id": "sony",
+            "name": "ソニーバンクFX",
+            "change_pct": -23.1
+          },
+          {
+            "date": "2026-12-07",
+            "side": "sell",
+            "provider_id": "sony",
+            "name": "ソニーバンクFX",
+            "change_pct": 30.0
+          },
+          {
+            "date": "2026-12-08",
+            "side": "sell",
+            "provider_id": "sbi",
+            "name": "SBI FXトレード",
+            "change_pct": -7.7
+          }
+        ],
+        "last_step": {
+          "date": "2026-12-08",
+          "side": "sell",
+          "provider_id": "sbi",
+          "name": "SBI FXトレード",
+          "change_pct": -7.7
+        },
+        "quiet_median_pct": 0.0
+      },
+      "spread": {
+        "available": true,
+        "cost_jpy": 158.0,
+        "days": 39.5,
+        "missing": [],
+        "has_manual": false,
+        "manual_as_of": null
       }
     }
   ]
