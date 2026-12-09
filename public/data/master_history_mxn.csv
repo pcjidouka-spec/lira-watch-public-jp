@@ -2933,17 +2933,32 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-07,traders_min,MXN/JPY,みんなのFX,1.0,11.1,-11.1,None,success,2026/12/07
 2026-12-07,traders_min_light,MXN/JPY,みんなのFX（LIGHT）,1.0,13.1,-13.1,None,success,2026/12/07
 2026-12-08,central_tanshi,MXN/JPY,セントラル短資FX,1.0,13.0,-15.0,12/9,success,2026/12/08
-2026-12-08,click365_okasan,MXN/JPY,クリック365,1.0,None,None,None,pending,2026/12/07
+2026-12-08,click365_okasan,MXN/JPY,クリック365,1.0,10.9,-10.9,None,success,2026/12/08
 2026-12-08,dmm,MXN/JPY,DMM FX,1.0,11.0,-14.0,None,success,2026/12/08
-2026-12-08,gaitame,MXN/JPY,外為どっとコム,1.0,None,None,None,pending,2026/12/07
+2026-12-08,gaitame,MXN/JPY,外為どっとコム,1.0,11.0,-16.0,None,success,2026/12/08
 2026-12-08,gmo,MXN/JPY,GMO外貨,1.0,15.5,-15.5,None,success,2026/12/08
 2026-12-08,gmo_click,MXN/JPY,GMOクリック証券,1.0,14.0,-14.0,None,success,2026/12/08
 2026-12-08,hirose,MXN/JPY,ヒロセ通商,1.0,11.0,-16.0,None,success,2026/12/08
-2026-12-08,invast,MXN/JPY,トライオートFX,1.0,None,None,None,pending,2026/12/07
+2026-12-08,invast,MXN/JPY,トライオートFX,1.0,14.2,-29.3,None,success,2026/12/08
 2026-12-08,jfx,MXN/JPY,JFX,1.0,13.0,-18.0,None,success,2026/12/08
-2026-12-08,matsui,MXN/JPY,MATSUI FX,1.0,None,None,None,pending,2026/12/07
+2026-12-08,matsui,MXN/JPY,MATSUI FX,1.0,10.0,-20.0,None,success,2026/12/08
 2026-12-08,sbi,MXN/JPY,SBI FXトレード,1.0,11.0,-14.0,12月10日,success,2026/12/08
 2026-12-08,traders_light,MXN/JPY,LIGHT FX,1.0,11.1,-11.1,None,success,2026/12/08
 2026-12-08,traders_light_light,MXN/JPY,LIGHT FX（LIGHT）,1.0,11.2,-11.2,None,success,2026/12/08
 2026-12-08,traders_min,MXN/JPY,みんなのFX,1.0,11.1,-11.1,None,success,2026/12/08
 2026-12-08,traders_min_light,MXN/JPY,みんなのFX（LIGHT）,1.0,12.1,-12.1,None,success,2026/12/08
+2026-12-09,central_tanshi,MXN/JPY,セントラル短資FX,3.0,13.0,-15.0,12/10,success,2026/12/09
+2026-12-09,click365_okasan,MXN/JPY,クリック365,1.0,None,None,None,pending,2026/12/08
+2026-12-09,dmm,MXN/JPY,DMM FX,1.0,11.0,-14.0,None,success,2026/12/09
+2026-12-09,gaitame,MXN/JPY,外為どっとコム,1.0,None,None,None,pending,2026/12/08
+2026-12-09,gmo,MXN/JPY,GMO外貨,3.0,15.5,-15.5,None,success,2026/12/09
+2026-12-09,gmo_click,MXN/JPY,GMOクリック証券,3.0,14.0,-14.0,None,success,2026/12/09
+2026-12-09,hirose,MXN/JPY,ヒロセ通商,1.0,11.0,-16.0,None,success,2026/12/09
+2026-12-09,invast,MXN/JPY,トライオートFX,1.0,None,None,None,pending,2026/12/08
+2026-12-09,jfx,MXN/JPY,JFX,1.0,13.0,-18.0,None,success,2026/12/09
+2026-12-09,matsui,MXN/JPY,MATSUI FX,1.0,None,None,None,pending,2026/12/08
+2026-12-09,sbi,MXN/JPY,SBI FXトレード,1.0,11.0,-14.0,12月11日,success,2026/12/09
+2026-12-09,traders_light,MXN/JPY,LIGHT FX,3.0,11.1,-11.1,None,success,2026/12/09
+2026-12-09,traders_light_light,MXN/JPY,LIGHT FX（LIGHT）,3.0,11.200000000000001,-11.200000000000001,None,success,2026/12/09
+2026-12-09,traders_min,MXN/JPY,みんなのFX,3.0,11.1,-11.1,None,success,2026/12/09
+2026-12-09,traders_min_light,MXN/JPY,みんなのFX（LIGHT）,3.0,12.1,-12.1,None,success,2026/12/09

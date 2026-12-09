@@ -397,3 +397,10 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-08,jfx,CNH/JPY,JFX,1.0,10.0,-10.0,None,success,2026/12/08
 2026-12-08,traders_light,CNH/JPY,LIGHT FX,1.0,3.0,-3.0,None,success,2026/12/08
 2026-12-08,traders_min,CNH/JPY,みんなのFX,1.0,3.0,-3.0,None,success,2026/12/08
+2026-12-09,central_tanshi,CNH/JPY,セントラル短資FX,3.0,5.0,-5.0,12/10,success,2026/12/09
+2026-12-09,gaitame,CNH/JPY,外為どっとコム,1.0,None,None,None,pending,2026/12/08
+2026-12-09,gmo,CNH/JPY,GMO外貨,3.0,5.0,-5.0,None,success,2026/12/09
+2026-12-09,hirose,CNH/JPY,ヒロセ通商,1.0,1.0,-9.0,None,success,2026/12/09
+2026-12-09,jfx,CNH/JPY,JFX,1.0,10.0,-10.0,None,success,2026/12/09
+2026-12-09,traders_light,CNH/JPY,LIGHT FX,3.0,3.0,-3.0,None,success,2026/12/09
+2026-12-09,traders_min,CNH/JPY,みんなのFX,3.0,3.0,-3.0,None,success,2026/12/09
