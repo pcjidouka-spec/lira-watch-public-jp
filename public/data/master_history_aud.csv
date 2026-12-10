@@ -968,12 +968,23 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-08,traders_min_light,AUD/JPY,みんなのFX（LIGHT）,1.0,100.0,-100.0,None,success,2026/12/08
 2026-12-09,central_tanshi,AUD/JPY,セントラル短資FX,3.0,107.0,-132.0,12/10,success,2026/12/09
 2026-12-09,dmm,AUD/JPY,DMM FX,1.0,97.0,-100.0,None,success,2026/12/09
-2026-12-09,gaitame,AUD/JPY,外為どっとコム,1.0,None,None,None,pending,2026/12/08
+2026-12-09,gaitame,AUD/JPY,外為どっとコム,3.0,99.0,-114.0,None,success,2026/12/09
 2026-12-09,gmo_click,AUD/JPY,GMOクリック証券,3.0,98.0,-98.0,None,success,2026/12/09
 2026-12-09,hirose,AUD/JPY,ヒロセ通商,1.0,100.0,-112.0,None,success,2026/12/09
-2026-12-09,invast,AUD/JPY,トライオートFX,1.0,None,None,None,pending,2026/12/08
+2026-12-09,invast,AUD/JPY,トライオートFX,3.0,106.0,-160.0,None,success,2026/12/09
 2026-12-09,sbi,AUD/JPY,SBI FXトレード,1.0,99.0,-109.0,12月11日,success,2026/12/09
 2026-12-09,traders_light,AUD/JPY,LIGHT FX,3.0,101.0,-101.0,None,success,2026/12/09
 2026-12-09,traders_light_light,AUD/JPY,LIGHT FX（LIGHT）,3.0,101.0,-101.0,None,success,2026/12/09
 2026-12-09,traders_min,AUD/JPY,みんなのFX,3.0,100.0,-100.0,None,success,2026/12/09
 2026-12-09,traders_min_light,AUD/JPY,みんなのFX（LIGHT）,3.0,100.0,-100.0,None,success,2026/12/09
+2026-12-10,central_tanshi,AUD/JPY,セントラル短資FX,1.0,107.0,-132.0,12/11,success,2026/12/10
+2026-12-10,dmm,AUD/JPY,DMM FX,3.0,98.0,-101.0,None,success,2026/12/10
+2026-12-10,gaitame,AUD/JPY,外為どっとコム,3.0,None,None,None,pending,2026/12/09
+2026-12-10,gmo_click,AUD/JPY,GMOクリック証券,1.0,100.0,-100.0,None,success,2026/12/10
+2026-12-10,hirose,AUD/JPY,ヒロセ通商,3.0,100.0,-112.0,None,success,2026/12/10
+2026-12-10,invast,AUD/JPY,トライオートFX,3.0,None,None,None,pending,2026/12/09
+2026-12-10,sbi,AUD/JPY,SBI FXトレード,3.0,100.0,-110.0,12月14日,success,2026/12/10
+2026-12-10,traders_light,AUD/JPY,LIGHT FX,1.0,101.0,-101.0,None,success,2026/12/10
+2026-12-10,traders_light_light,AUD/JPY,LIGHT FX（LIGHT）,1.0,101.0,-101.0,None,success,2026/12/10
+2026-12-10,traders_min,AUD/JPY,みんなのFX,1.0,100.0,-100.0,None,success,2026/12/10
+2026-12-10,traders_min_light,AUD/JPY,みんなのFX（LIGHT）,1.0,100.0,-100.0,None,success,2026/12/10
