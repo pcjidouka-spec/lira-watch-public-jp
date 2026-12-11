@@ -1,8 +1,8 @@
 {
   "currency_pair": "MXN/JPY",
-  "target_date": "2026-12-10",
+  "target_date": "2026-12-11",
   "period_label": "直近約2週間",
-  "generated_at": "2026-12-10T21:03:46.701Z",
+  "generated_at": "2026-12-11T21:04:49.409Z",
   "buy_ranking": [
     {
       "provider_id": "gmo",
@@ -13,8 +13,8 @@
     {
       "provider_id": "invast",
       "name": "トライオートFX",
-      "avg": 14.199999999999998,
-      "sample_days": 16
+      "avg": 14.2,
+      "sample_days": 14
     },
     {
       "provider_id": "gmo_click",
@@ -37,7 +37,7 @@
     {
       "provider_id": "traders_min_light",
       "name": "みんなのFX（LIGHT）",
-      "avg": 12.957142857142854,
+      "avg": 12.814285714285713,
       "sample_days": 14
     },
     {
@@ -49,8 +49,8 @@
     {
       "provider_id": "click365_okasan",
       "name": "クリック365",
-      "avg": 11.19375,
-      "sample_days": 16
+      "avg": 11.12857142857143,
+      "sample_days": 14
     },
     {
       "provider_id": "traders_light",
@@ -74,7 +74,7 @@
       "provider_id": "gaitame",
       "name": "外為どっとコム",
       "avg": 11,
-      "sample_days": 16
+      "sample_days": 14
     },
     {
       "provider_id": "hirose",
@@ -91,8 +91,8 @@
     {
       "provider_id": "matsui",
       "name": "MATSUI FX",
-      "avg": 10.25,
-      "sample_days": 16
+      "avg": 10.214285714285714,
+      "sample_days": 14
     }
   ],
   "sell_ranking": [
@@ -111,8 +111,8 @@
     {
       "provider_id": "click365_okasan",
       "name": "クリック365",
-      "avg": -11.19375,
-      "sample_days": 16
+      "avg": -11.12857142857143,
+      "sample_days": 14
     },
     {
       "provider_id": "traders_light_light",
@@ -123,7 +123,7 @@
     {
       "provider_id": "traders_min_light",
       "name": "みんなのFX（LIGHT）",
-      "avg": -12.957142857142854,
+      "avg": -12.814285714285713,
       "sample_days": 14
     },
     {
@@ -160,7 +160,7 @@
       "provider_id": "gaitame",
       "name": "外為どっとコム",
       "avg": -16,
-      "sample_days": 16
+      "sample_days": 14
     },
     {
       "provider_id": "hirose",
@@ -177,14 +177,14 @@
     {
       "provider_id": "matsui",
       "name": "MATSUI FX",
-      "avg": -20.25,
-      "sample_days": 16
+      "avg": -20.214285714285715,
+      "sample_days": 14
     },
     {
       "provider_id": "invast",
       "name": "トライオートFX",
-      "avg": -29.300000000000008,
-      "sample_days": 16
+      "avg": -29.300000000000004,
+      "sample_days": 14
     }
   ]
 }

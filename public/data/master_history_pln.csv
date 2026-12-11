@@ -693,7 +693,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-11-30,gaitame,PLN/JPY,外為どっとコム,1.0,28.0,-38.0,None,success,2026/11/30
 2026-11-30,gmo_click,PLN/JPY,GMOクリック証券,1.0,28.0,-28.0,None,success,2026/11/30
 2026-11-30,hirose,PLN/JPY,ヒロセ通商,1.0,28.0,-38.0,None,success,2026/11/30
-2026-11-30,invast,PLN/JPY,トライオートFX,1.0,None,None,None,pending,2026/11/27
+2026-11-30,invast,PLN/JPY,トライオートFX,1.0,None,None,None,error,2026/11/27
 2026-11-30,matsui,PLN/JPY,MATSUI FX,1.0,21.0,-31.0,None,success,2026/11/30
 2026-11-30,sbi,PLN/JPY,SBI FXトレード,None,None,None,None,success,2026/11/30
 2026-11-30,traders_light,PLN/JPY,LIGHT FX,1.0,31.0,-31.0,None,success,2026/11/30
@@ -754,11 +754,19 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-09,sbi,PLN/JPY,SBI FXトレード,1.0,21.0,-31.0,12月11日,success,2026/12/09
 2026-12-09,traders_light,PLN/JPY,LIGHT FX,3.0,29.0,-29.0,None,success,2026/12/09
 2026-12-09,traders_min,PLN/JPY,みんなのFX,3.0,29.0,-29.0,None,success,2026/12/09
-2026-12-10,gaitame,PLN/JPY,外為どっとコム,3.0,None,None,None,pending,2026/12/09
+2026-12-10,gaitame,PLN/JPY,外為どっとコム,1.0,25.0,-35.0,None,success,2026/12/10
 2026-12-10,gmo_click,PLN/JPY,GMOクリック証券,1.0,28.0,-28.0,None,success,2026/12/10
 2026-12-10,hirose,PLN/JPY,ヒロセ通商,3.0,28.0,-38.0,None,success,2026/12/10
-2026-12-10,invast,PLN/JPY,トライオートFX,3.0,None,None,None,pending,2026/12/09
-2026-12-10,matsui,PLN/JPY,MATSUI FX,3.0,None,None,None,pending,2026/12/09
+2026-12-10,invast,PLN/JPY,トライオートFX,1.0,30.0,-42.0,None,success,2026/12/10
+2026-12-10,matsui,PLN/JPY,MATSUI FX,1.0,20.0,-30.0,None,success,2026/12/10
 2026-12-10,sbi,PLN/JPY,SBI FXトレード,3.0,21.0,-31.0,12月14日,success,2026/12/10
 2026-12-10,traders_light,PLN/JPY,LIGHT FX,1.0,29.0,-29.0,None,success,2026/12/10
 2026-12-10,traders_min,PLN/JPY,みんなのFX,1.0,29.0,-29.0,None,success,2026/12/10
+2026-12-11,gaitame,PLN/JPY,外為どっとコム,1.0,None,None,None,pending,2026/12/10
+2026-12-11,gmo_click,PLN/JPY,GMOクリック証券,1.0,28.0,-28.0,None,success,2026/12/11
+2026-12-11,hirose,PLN/JPY,ヒロセ通商,1.0,28.0,-38.0,None,success,2026/12/11
+2026-12-11,invast,PLN/JPY,トライオートFX,1.0,None,None,None,pending,2026/12/10
+2026-12-11,matsui,PLN/JPY,MATSUI FX,1.0,None,None,None,pending,2026/12/10
+2026-12-11,sbi,PLN/JPY,SBI FXトレード,1.0,21.0,-31.0,12月15日,success,2026/12/11
+2026-12-11,traders_light,PLN/JPY,LIGHT FX,1.0,29.0,-29.0,None,success,2026/12/11
+2026-12-11,traders_min,PLN/JPY,みんなのFX,1.0,29.0,-29.0,None,success,2026/12/11

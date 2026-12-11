@@ -1683,9 +1683,19 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-10,traders_light,EUR/USD,LIGHT FX,1,-76.1,76.0,,success,
 2026-12-10,central_tanshi,EUR/USD,セントラル短資FX,1,-80.5,64.4,,success,
 2026-12-10,gmo_click,EUR/USD,GMOクリック証券,1,-55.0,55.0,,success,
-2026-12-10,invast,EUR/USD,トライオートFX,3,,,,pending,2026/12/09
+2026-12-10,invast,EUR/USD,トライオートFX,1,-100.0,40.0,,success,2026/12/10
 2026-12-10,m2j,EUR/USD,マネースクエア,3.0,-87.0,53.0,,success,
 2026-12-10,hirose,EUR/USD,ヒロセ通商,3,-85.37,66.03,,success,2026/12/10
 2026-12-10,jfx,EUR/USD,JFX,3,-85.33,66.0,,success,2026/12/10
-2026-12-10,gaitame,EUR/USD,外為どっとコム,3,,,,pending,2026/12/09
+2026-12-10,gaitame,EUR/USD,外為どっとコム,1,-88.0,64.0,,success,2026/12/10
 2026-12-10,gmo,EUR/USD,GMO外貨,1,-72.0,72.0,,success,2026/12/10
+2026-12-11,dmm,EUR/USD,DMM FX,1,-79.0,76.0,,success,
+2026-12-11,sbi,EUR/USD,SBI FXトレード,1,-79.0,74.0,,success,
+2026-12-11,traders_light,EUR/USD,LIGHT FX,1,-75.9,75.8,,success,
+2026-12-11,gmo_click,EUR/USD,GMOクリック証券,1,-61.0,61.0,,success,
+2026-12-11,invast,EUR/USD,トライオートFX,1,,,,pending,2026/12/10
+2026-12-11,m2j,EUR/USD,マネースクエア,1.0,-88.0,54.0,,success,
+2026-12-11,hirose,EUR/USD,ヒロセ通商,1,-85.7,66.3,,success,2026/12/11
+2026-12-11,jfx,EUR/USD,JFX,1,-85.0,66.0,,success,2026/12/11
+2026-12-11,gaitame,EUR/USD,外為どっとコム,1,,,,pending,2026/12/10
+2026-12-11,gmo,EUR/USD,GMO外貨,1,-72.0,72.0,,success,2026/12/11

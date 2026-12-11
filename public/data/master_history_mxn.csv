@@ -2843,13 +2843,13 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-11-27,traders_min,MXN/JPY,みんなのFX,1.0,11.1,-11.1,None,success,2026/11/27
 2026-11-27,traders_min_light,MXN/JPY,みんなのFX（LIGHT）,1.0,14.1,-14.1,None,success,2026/11/27
 2026-11-30,central_tanshi,MXN/JPY,セントラル短資FX,1.0,13.0,-15.0,12/1,success,2026/11/30
-2026-11-30,click365_okasan,MXN/JPY,クリック365,1.0,None,None,None,pending,2026/10/30
+2026-11-30,click365_okasan,MXN/JPY,クリック365,1.0,None,None,None,error,2026/10/30
 2026-11-30,dmm,MXN/JPY,DMM FX,1.0,11.0,-14.0,None,success,2026/11/30
 2026-11-30,gaitame,MXN/JPY,外為どっとコム,1.0,11.0,-16.0,None,success,2026/11/30
 2026-11-30,gmo,MXN/JPY,GMO外貨,1.0,15.5,-15.5,None,success,2026/11/30
 2026-11-30,gmo_click,MXN/JPY,GMOクリック証券,1.0,14.0,-14.0,None,success,2026/11/30
 2026-11-30,hirose,MXN/JPY,ヒロセ通商,1.0,11.0,-16.0,None,success,2026/11/30
-2026-11-30,invast,MXN/JPY,トライオートFX,1.0,None,None,None,pending,2026/11/27
+2026-11-30,invast,MXN/JPY,トライオートFX,1.0,None,None,None,error,2026/11/27
 2026-11-30,jfx,MXN/JPY,JFX,1.0,13.0,-18.0,None,success,2026/11/30
 2026-11-30,matsui,MXN/JPY,MATSUI FX,1.0,11.0,-21.0,None,success,2026/11/30
 2026-11-30,sbi,MXN/JPY,SBI FXトレード,None,None,None,None,success,2026/11/30
@@ -2963,17 +2963,32 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-09,traders_min,MXN/JPY,みんなのFX,3.0,11.1,-11.1,None,success,2026/12/09
 2026-12-09,traders_min_light,MXN/JPY,みんなのFX（LIGHT）,3.0,12.1,-12.1,None,success,2026/12/09
 2026-12-10,central_tanshi,MXN/JPY,セントラル短資FX,1.0,13.0,-15.0,12/11,success,2026/12/10
-2026-12-10,click365_okasan,MXN/JPY,クリック365,3.0,None,None,None,pending,2026/12/09
+2026-12-10,click365_okasan,MXN/JPY,クリック365,1.0,10.8,-10.8,None,success,2026/12/10
 2026-12-10,dmm,MXN/JPY,DMM FX,3.0,11.0,-14.0,None,success,2026/12/10
-2026-12-10,gaitame,MXN/JPY,外為どっとコム,3.0,None,None,None,pending,2026/12/09
+2026-12-10,gaitame,MXN/JPY,外為どっとコム,1.0,11.0,-16.0,None,success,2026/12/10
 2026-12-10,gmo,MXN/JPY,GMO外貨,1.0,15.5,-15.5,None,success,2026/12/10
 2026-12-10,gmo_click,MXN/JPY,GMOクリック証券,1.0,45.0,-15.0,None,error,2026/12/10
 2026-12-10,hirose,MXN/JPY,ヒロセ通商,3.0,11.0,-16.0,None,success,2026/12/10
-2026-12-10,invast,MXN/JPY,トライオートFX,3.0,None,None,None,pending,2026/12/09
+2026-12-10,invast,MXN/JPY,トライオートFX,1.0,14.2,-29.3,None,success,2026/12/10
 2026-12-10,jfx,MXN/JPY,JFX,3.0,13.0,-18.0,None,success,2026/12/10
-2026-12-10,matsui,MXN/JPY,MATSUI FX,3.0,None,None,None,pending,2026/12/09
+2026-12-10,matsui,MXN/JPY,MATSUI FX,1.0,10.0,-20.0,None,success,2026/12/10
 2026-12-10,sbi,MXN/JPY,SBI FXトレード,3.0,11.0,-14.0,12月14日,success,2026/12/10
 2026-12-10,traders_light,MXN/JPY,LIGHT FX,1.0,11.1,-11.1,None,success,2026/12/10
 2026-12-10,traders_light_light,MXN/JPY,LIGHT FX（LIGHT）,1.0,11.2,-11.2,None,success,2026/12/10
 2026-12-10,traders_min,MXN/JPY,みんなのFX,1.0,11.1,-11.1,None,success,2026/12/10
 2026-12-10,traders_min_light,MXN/JPY,みんなのFX（LIGHT）,1.0,12.1,-12.1,None,success,2026/12/10
+2026-12-11,central_tanshi,MXN/JPY,セントラル短資FX,1.0,13.0,-15.0,12/14,success,2026/12/11
+2026-12-11,click365_okasan,MXN/JPY,クリック365,1.0,None,None,None,pending,2026/12/10
+2026-12-11,dmm,MXN/JPY,DMM FX,1.0,11.0,-14.0,None,success,2026/12/11
+2026-12-11,gaitame,MXN/JPY,外為どっとコム,1.0,None,None,None,pending,2026/12/10
+2026-12-11,gmo,MXN/JPY,GMO外貨,1.0,15.5,-15.5,None,success,2026/12/11
+2026-12-11,gmo_click,MXN/JPY,GMOクリック証券,1.0,14.0,-14.0,None,success,2026/12/11
+2026-12-11,hirose,MXN/JPY,ヒロセ通商,1.0,11.0,-16.0,None,success,2026/12/11
+2026-12-11,invast,MXN/JPY,トライオートFX,1.0,None,None,None,pending,2026/12/10
+2026-12-11,jfx,MXN/JPY,JFX,1.0,13.0,-18.0,None,success,2026/12/11
+2026-12-11,matsui,MXN/JPY,MATSUI FX,1.0,None,None,None,pending,2026/12/10
+2026-12-11,sbi,MXN/JPY,SBI FXトレード,1.0,11.0,-14.0,12月15日,success,2026/12/11
+2026-12-11,traders_light,MXN/JPY,LIGHT FX,1.0,11.1,-11.1,None,success,2026/12/11
+2026-12-11,traders_light_light,MXN/JPY,LIGHT FX（LIGHT）,1.0,11.2,-11.2,None,success,2026/12/11
+2026-12-11,traders_min,MXN/JPY,みんなのFX,1.0,11.1,-11.1,None,success,2026/12/11
+2026-12-11,traders_min_light,MXN/JPY,みんなのFX（LIGHT）,1.0,12.1,-12.1,None,success,2026/12/11
