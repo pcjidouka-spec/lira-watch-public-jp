@@ -1693,7 +1693,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-11,sbi,EUR/USD,SBI FXトレード,1,-79.0,74.0,,success,
 2026-12-11,traders_light,EUR/USD,LIGHT FX,1,-75.9,75.8,,success,
 2026-12-11,gmo_click,EUR/USD,GMOクリック証券,1,-61.0,61.0,,success,
-2026-12-11,invast,EUR/USD,トライオートFX,1,,,,pending,2026/12/10
+2026-12-11,invast,EUR/USD,トライオートFX,1,-100.0,40.0,,success,
 2026-12-11,m2j,EUR/USD,マネースクエア,1.0,-88.0,54.0,,success,
 2026-12-11,hirose,EUR/USD,ヒロセ通商,1,-85.7,66.3,,success,2026/12/11
 2026-12-11,jfx,EUR/USD,JFX,1,-85.0,66.0,,success,2026/12/11

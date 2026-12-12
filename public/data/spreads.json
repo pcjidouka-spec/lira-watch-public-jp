@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-13",
   "pairs": {
     "EUR/USD": {
       "central_tanshi": {
@@ -10,11 +10,7 @@
         "source": "https://www.central-tanshifx.com/fxdirectplus/spread/"
       },
       "dmm": {
-        "spread": 0.3,
-        "unit": "pips",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://fx.dmm.com/fx/aboutfx/spread/"
+        "mode": "unavailable"
       },
       "gaitame": {
         "spread": 0.3,
@@ -51,10 +47,7 @@
         "source": "https://www.invast.jp/triauto/spread/"
       },
       "jfx": {
-        "spread": 0.3,
-        "unit": "pips",
-        "mode": "fixed",
-        "source": "https://www.jfx.co.jp/trading_rule/spread_list/"
+        "mode": "unavailable"
       },
       "m2j": {
         "mode": "undisclosed"
@@ -83,11 +76,7 @@
         "source": "https://www.central-tanshifx.com/fxdirectplus/spread/"
       },
       "dmm": {
-        "spread": 0.6,
-        "unit": "pips",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://fx.dmm.com/fx/aboutfx/spread/"
+        "mode": "unavailable"
       },
       "gaitame": {
         "spread": 1.0,
@@ -111,11 +100,7 @@
         "source": "https://hirose-fx.co.jp/spread/"
       },
       "jfx": {
-        "spread": 0.6,
-        "unit": "pips",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.jfx.co.jp/trading_rule/spread_list/"
+        "mode": "unavailable"
       }
     },
     "HUF/JPY": {
@@ -153,11 +138,7 @@
         "mode": "variable"
       },
       "dmm": {
-        "spread": 0.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://fx.dmm.com/fx/aboutfx/spread/"
+        "mode": "unavailable"
       },
       "gaitame": {
         "spread": 0.2,
@@ -195,11 +176,7 @@
         "source": "https://www.invast.jp/triauto/spread/"
       },
       "jfx": {
-        "spread": 0.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.jfx.co.jp/trading_rule/spread_list/"
+        "mode": "unavailable"
       },
       "matsui": {
         "spread": 0.1,
@@ -242,11 +219,7 @@
         "source": "https://www.central-tanshifx.com/fxdirectplus/spread/"
       },
       "dmm": {
-        "spread": 0.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://fx.dmm.com/fx/aboutfx/spread/"
+        "mode": "unavailable"
       },
       "gaitame": {
         "spread": 0.2,
@@ -284,11 +257,7 @@
         "source": "https://www.invast.jp/triauto/spread/"
       },
       "jfx": {
-        "spread": 0.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.jfx.co.jp/trading_rule/spread_list/"
+        "mode": "unavailable"
       },
       "saxo": {
         "mode": "variable"
@@ -374,11 +343,7 @@
         "mode": "variable"
       },
       "dmm": {
-        "spread": 1.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://fx.dmm.com/fx/aboutfx/spread/"
+        "mode": "unavailable"
       },
       "gaitame": {
         "spread": 1.2,
@@ -416,11 +381,7 @@
         "source": "https://www.invast.jp/triauto/spread/"
       },
       "jfx": {
-        "spread": 1.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-18時",
-        "source": "https://www.jfx.co.jp/trading_rule/spread_list/"
+        "mode": "unavailable"
       },
       "m2j": {
         "mode": "undisclosed"
@@ -489,11 +450,7 @@
         "source": "https://www.central-tanshifx.com/fxdirectplus/spread/"
       },
       "dmm": {
-        "spread": 0.5,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://fx.dmm.com/fx/aboutfx/spread/"
+        "mode": "unavailable"
       },
       "gaitame": {
         "spread": 0.5,
