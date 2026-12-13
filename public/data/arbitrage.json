@@ -1,19 +1,14 @@
 {
-  "generated_at": "2026-12-13 05:28:36",
+  "generated_at": "2026-12-14 05:26:47",
   "leverage": 10,
   "threshold_pct": 20.0,
   "rate_stale": false,
-  "rate_as_of": "2026-12-13",
+  "rate_as_of": "2026-12-14",
   "baseline": false,
   "excluded_providers": [
     "saxo"
   ],
-  "excluded_pairs": [
-    {
-      "pair": "GBP/USD",
-      "reason": "G4: GBP/USD dmm のbuyが前回比 300% 変動 (-4.0 -> -16.0)。キャンペーンや金利改定なら翌日から自動的に通ります"
-    }
-  ],
+  "excluded_pairs": [],
   "top": [
     {
       "rank": 1,
@@ -33,14 +28,14 @@
         "actual_date": "2026-12-11"
       },
       "arb_per_day": 5.0,
-      "notional_2leg": 63008,
-      "capital": 6300.8,
+      "notional_2leg": 62973,
+      "capital": 6297.3,
       "annual_pct": 29.0,
       "meets_threshold": true,
       "history": {
         "recent": {
           "days": 20,
-          "min_pct": 12.7,
+          "min_pct": 12.8,
           "max_pct": 48.3,
           "avg_pct": 30.0,
           "median_pct": 29.0
@@ -48,7 +43,7 @@
         "all": {
           "days": 216,
           "min_pct": 1.9,
-          "max_pct": 185.4,
+          "max_pct": 185.5,
           "avg_pct": 23.3,
           "median_pct": 18.0
         },
@@ -129,17 +124,17 @@
         "actual_date": "2026-12-11"
       },
       "arb_per_day": 0.6,
-      "notional_2leg": 9460,
-      "capital": 946.0,
-      "annual_pct": 23.2,
+      "notional_2leg": 9464,
+      "capital": 946.4,
+      "annual_pct": 23.1,
       "meets_threshold": true,
       "history": {
         "recent": {
           "days": 20,
-          "min_pct": 23.2,
+          "min_pct": 23.1,
           "max_pct": 27.0,
           "avg_pct": 23.5,
-          "median_pct": 23.2
+          "median_pct": 23.1
         },
         "all": {
           "days": 148,
@@ -224,8 +219,8 @@
         "actual_date": "2026-12-10"
       },
       "arb_per_day": 4.7,
-      "notional_2leg": 162263,
-      "capital": 16226.3,
+      "notional_2leg": 162497,
+      "capital": 16249.7,
       "annual_pct": 10.6,
       "meets_threshold": false,
       "history": {
@@ -320,8 +315,8 @@
         "actual_date": "2026-12-11"
       },
       "arb_per_day": 5.0,
-      "notional_2leg": 184636,
-      "capital": 18463.6,
+      "notional_2leg": 184643,
+      "capital": 18464.3,
       "annual_pct": 9.9,
       "meets_threshold": false,
       "history": {
@@ -415,8 +410,8 @@
         "actual_date": "2026-12-10"
       },
       "arb_per_day": 94.33,
-      "notional_2leg": 3743916,
-      "capital": 374391.6,
+      "notional_2leg": 3743215,
+      "capital": 374321.5,
       "annual_pct": 9.2,
       "meets_threshold": false,
       "history": {
