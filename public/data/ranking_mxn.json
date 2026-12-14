@@ -1,8 +1,8 @@
 {
   "currency_pair": "MXN/JPY",
-  "target_date": "2026-12-11",
+  "target_date": "2026-12-14",
   "period_label": "直近約2週間",
-  "generated_at": "2026-12-13T20:30:33.905Z",
+  "generated_at": "2026-12-14T21:04:22.754Z",
   "buy_ranking": [
     {
       "provider_id": "gmo",
@@ -37,7 +37,7 @@
     {
       "provider_id": "traders_min_light",
       "name": "みんなのFX（LIGHT）",
-      "avg": 12.814285714285713,
+      "avg": 12.671428571428567,
       "sample_days": 14
     },
     {
@@ -49,19 +49,19 @@
     {
       "provider_id": "click365_okasan",
       "name": "クリック365",
-      "avg": 11.12857142857143,
+      "avg": 11.1,
       "sample_days": 14
     },
     {
       "provider_id": "traders_light",
       "name": "LIGHT FX",
-      "avg": 11.099999999999998,
+      "avg": 11.099999999999996,
       "sample_days": 14
     },
     {
       "provider_id": "traders_min",
       "name": "みんなのFX",
-      "avg": 11.099999999999998,
+      "avg": 11.099999999999996,
       "sample_days": 14
     },
     {
@@ -91,7 +91,7 @@
     {
       "provider_id": "matsui",
       "name": "MATSUI FX",
-      "avg": 10.214285714285714,
+      "avg": 10.142857142857142,
       "sample_days": 14
     }
   ],
@@ -99,19 +99,19 @@
     {
       "provider_id": "traders_light",
       "name": "LIGHT FX",
-      "avg": -11.099999999999998,
+      "avg": -11.099999999999996,
       "sample_days": 14
     },
     {
       "provider_id": "traders_min",
       "name": "みんなのFX",
-      "avg": -11.099999999999998,
+      "avg": -11.099999999999996,
       "sample_days": 14
     },
     {
       "provider_id": "click365_okasan",
       "name": "クリック365",
-      "avg": -11.12857142857143,
+      "avg": -11.1,
       "sample_days": 14
     },
     {
@@ -123,7 +123,7 @@
     {
       "provider_id": "traders_min_light",
       "name": "みんなのFX（LIGHT）",
-      "avg": -12.814285714285713,
+      "avg": -12.671428571428567,
       "sample_days": 14
     },
     {
@@ -177,13 +177,13 @@
     {
       "provider_id": "matsui",
       "name": "MATSUI FX",
-      "avg": -20.214285714285715,
+      "avg": -20.142857142857142,
       "sample_days": 14
     },
     {
       "provider_id": "invast",
       "name": "トライオートFX",
-      "avg": -29.300000000000004,
+      "avg": -29.300000000000008,
       "sample_days": 14
     }
   ]
