@@ -1,8 +1,8 @@
 {
   "currency_pair": "MXN/JPY",
-  "target_date": "2026-12-14",
+  "target_date": "2026-12-15",
   "period_label": "直近約2週間",
-  "generated_at": "2026-12-14T21:04:22.754Z",
+  "generated_at": "2026-12-15T21:07:02.508Z",
   "buy_ranking": [
     {
       "provider_id": "gmo",
@@ -37,31 +37,31 @@
     {
       "provider_id": "traders_min_light",
       "name": "みんなのFX（LIGHT）",
-      "avg": 12.671428571428567,
+      "avg": 12.528571428571427,
       "sample_days": 14
     },
     {
       "provider_id": "traders_light_light",
       "name": "LIGHT FX（LIGHT）",
-      "avg": 11.2,
-      "sample_days": 14
-    },
-    {
-      "provider_id": "click365_okasan",
-      "name": "クリック365",
-      "avg": 11.1,
+      "avg": 11.200000000000001,
       "sample_days": 14
     },
     {
       "provider_id": "traders_light",
       "name": "LIGHT FX",
-      "avg": 11.099999999999996,
+      "avg": 11.099999999999998,
       "sample_days": 14
     },
     {
       "provider_id": "traders_min",
       "name": "みんなのFX",
-      "avg": 11.099999999999996,
+      "avg": 11.099999999999998,
+      "sample_days": 14
+    },
+    {
+      "provider_id": "click365_okasan",
+      "name": "クリック365",
+      "avg": 11.078571428571427,
       "sample_days": 14
     },
     {
@@ -97,33 +97,33 @@
   ],
   "sell_ranking": [
     {
+      "provider_id": "click365_okasan",
+      "name": "クリック365",
+      "avg": -11.078571428571427,
+      "sample_days": 14
+    },
+    {
       "provider_id": "traders_light",
       "name": "LIGHT FX",
-      "avg": -11.099999999999996,
+      "avg": -11.099999999999998,
       "sample_days": 14
     },
     {
       "provider_id": "traders_min",
       "name": "みんなのFX",
-      "avg": -11.099999999999996,
-      "sample_days": 14
-    },
-    {
-      "provider_id": "click365_okasan",
-      "name": "クリック365",
-      "avg": -11.1,
+      "avg": -11.099999999999998,
       "sample_days": 14
     },
     {
       "provider_id": "traders_light_light",
       "name": "LIGHT FX（LIGHT）",
-      "avg": -11.2,
+      "avg": -11.200000000000001,
       "sample_days": 14
     },
     {
       "provider_id": "traders_min_light",
       "name": "みんなのFX（LIGHT）",
-      "avg": -12.671428571428567,
+      "avg": -12.528571428571427,
       "sample_days": 14
     },
     {
@@ -183,7 +183,7 @@
     {
       "provider_id": "invast",
       "name": "トライオートFX",
-      "avg": -29.300000000000008,
+      "avg": -29.300000000000004,
       "sample_days": 14
     }
   ]

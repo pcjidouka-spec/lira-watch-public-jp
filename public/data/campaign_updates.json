@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T04:00:21.279751",
+  "updated_at": "2026-12-16T04:00:25.433345",
   "providers": {
     "gmo_click": {
       "has_new": false,
@@ -10,8 +10,8 @@
       "updated_at": "2026-11-15T04:00:03.639901"
     },
     "central_tanshi": {
-      "has_new": false,
-      "updated_at": "2026-10-29T04:00:02.182533"
+      "has_new": true,
+      "updated_at": "2026-12-16T04:00:08.416949"
     },
     "jfx": {
       "has_new": false,

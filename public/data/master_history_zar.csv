@@ -962,11 +962,20 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-11,traders_light,ZAR/JPY,LIGHT FX,2.0,13.1,-13.1,None,success,2026/12/11
 2026-12-11,traders_min,ZAR/JPY,みんなのFX,2.0,13.1,-13.1,None,success,2026/12/11
 2026-12-14,central_tanshi,ZAR/JPY,セントラル短資FX,1.0,15.1,-15.1,12/15,success,2026/12/14
-2026-12-14,gaitame,ZAR/JPY,外為どっとコム,2.0,None,None,None,pending,2026/12/11
+2026-12-14,gaitame,ZAR/JPY,外為どっとコム,1.0,13.0,-18.0,None,success,2026/12/14
 2026-12-14,gmo,ZAR/JPY,GMO外貨,1.0,15.1,-15.1,None,success,2026/12/14
 2026-12-14,gmo_click,ZAR/JPY,GMOクリック証券,1.0,17.0,-17.0,None,success,2026/12/14
-2026-12-14,invast,ZAR/JPY,トライオートFX,2.0,None,None,None,pending,2026/12/11
+2026-12-14,invast,ZAR/JPY,トライオートFX,1.0,15.1,-29.7,None,success,2026/12/14
 2026-12-14,sbi,ZAR/JPY,SBI FXトレード,None,None,None,None,success,2026/12/14
-2026-12-14,sony,ZAR/JPY,ソニーバンクFX,2.0,None,None,None,pending,2026/12/11
+2026-12-14,sony,ZAR/JPY,ソニーバンクFX,1.0,8.0,-14.0,None,success,2026/12/14
 2026-12-14,traders_light,ZAR/JPY,LIGHT FX,1.0,13.1,-13.1,None,success,2026/12/14
 2026-12-14,traders_min,ZAR/JPY,みんなのFX,1.0,13.1,-13.1,None,success,2026/12/14
+2026-12-15,central_tanshi,ZAR/JPY,セントラル短資FX,None,None,None,None,success,2026/12/15
+2026-12-15,gaitame,ZAR/JPY,外為どっとコム,1.0,None,None,None,pending,2026/12/14
+2026-12-15,gmo,ZAR/JPY,GMO外貨,None,None,None,None,success,2026/12/15
+2026-12-15,gmo_click,ZAR/JPY,GMOクリック証券,None,None,None,None,success,2026/12/15
+2026-12-15,invast,ZAR/JPY,トライオートFX,1.0,None,None,None,pending,2026/12/14
+2026-12-15,sbi,ZAR/JPY,SBI FXトレード,1.0,12.0,-12.0,12月18日,success,2026/12/15
+2026-12-15,sony,ZAR/JPY,ソニーバンクFX,1.0,None,None,None,pending,2026/12/14
+2026-12-15,traders_light,ZAR/JPY,LIGHT FX,None,None,None,None,success,2026/12/15
+2026-12-15,traders_min,ZAR/JPY,みんなのFX,None,None,None,None,success,2026/12/15
