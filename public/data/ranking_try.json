@@ -1,62 +1,62 @@
 {
   "currency_pair": "TRY/JPY",
-  "target_date": "2026-12-16",
+  "target_date": "2026-12-17",
   "period_label": "直近約2週間",
-  "generated_at": "2026-12-16T21:04:40.775Z",
+  "generated_at": "2026-12-17T21:10:19.477Z",
   "buy_ranking": [
     {
       "provider_id": "gmo_click",
       "name": "GMOクリック証券",
-      "avg": 29.1875,
-      "sample_days": 16
+      "avg": 29.214285714285715,
+      "sample_days": 14
     },
     {
       "provider_id": "traders_min_light",
       "name": "みんなのFX（LIGHT）",
-      "avg": 26.47142857142858,
+      "avg": 26.514285714285712,
       "sample_days": 14
     },
     {
       "provider_id": "gmo",
       "name": "GMO外貨",
-      "avg": 26.41428571428571,
+      "avg": 26.435714285714283,
       "sample_days": 14
     },
     {
       "provider_id": "central_tanshi",
       "name": "セントラル短資FX",
-      "avg": 26.185714285714283,
+      "avg": 26.24285714285714,
       "sample_days": 14
     },
     {
       "provider_id": "traders_light_light",
       "name": "LIGHT FX（LIGHT）",
-      "avg": 26.171428571428574,
+      "avg": 26.24285714285714,
       "sample_days": 14
     },
     {
       "provider_id": "gaitame",
       "name": "外為どっとコム",
       "avg": 26,
-      "sample_days": 12
+      "sample_days": 16
     },
     {
       "provider_id": "invast",
       "name": "トライオートFX",
       "avg": 26,
-      "sample_days": 12
+      "sample_days": 16
     },
     {
       "provider_id": "matsui",
       "name": "MATSUI FX",
-      "avg": 25.5,
-      "sample_days": 12
+      "avg": 25.75,
+      "sample_days": 16
     },
     {
       "provider_id": "click365_okasan",
       "name": "クリック365",
-      "avg": 25.25,
-      "sample_days": 12
+      "avg": 25.1875,
+      "sample_days": 16
     },
     {
       "provider_id": "m2j",
@@ -67,7 +67,7 @@
     {
       "provider_id": "jfx",
       "name": "JFX",
-      "avg": 24.214285714285715,
+      "avg": 24.428571428571427,
       "sample_days": 14
     },
     {
@@ -103,8 +103,8 @@
     {
       "provider_id": "ig",
       "name": "IG証券",
-      "avg": 20.235714214285714,
-      "sample_days": 14
+      "avg": 19.275000000000002,
+      "sample_days": 12
     }
   ],
   "sell_ranking": [
@@ -123,37 +123,37 @@
     {
       "provider_id": "click365_okasan",
       "name": "クリック365",
-      "avg": -25.25,
-      "sample_days": 12
+      "avg": -25.1875,
+      "sample_days": 16
     },
     {
       "provider_id": "matsui",
       "name": "MATSUI FX",
-      "avg": -25.5,
-      "sample_days": 12
-    },
-    {
-      "provider_id": "traders_light_light",
-      "name": "LIGHT FX（LIGHT）",
-      "avg": -26.171428571428574,
-      "sample_days": 14
+      "avg": -25.75,
+      "sample_days": 16
     },
     {
       "provider_id": "central_tanshi",
       "name": "セントラル短資FX",
-      "avg": -26.185714285714283,
+      "avg": -26.24285714285714,
+      "sample_days": 14
+    },
+    {
+      "provider_id": "traders_light_light",
+      "name": "LIGHT FX（LIGHT）",
+      "avg": -26.24285714285714,
       "sample_days": 14
     },
     {
       "provider_id": "gmo",
       "name": "GMO外貨",
-      "avg": -26.41428571428571,
+      "avg": -26.435714285714283,
       "sample_days": 14
     },
     {
       "provider_id": "traders_min_light",
       "name": "みんなのFX（LIGHT）",
-      "avg": -26.47142857142858,
+      "avg": -26.514285714285712,
       "sample_days": 14
     },
     {
@@ -171,8 +171,8 @@
     {
       "provider_id": "gmo_click",
       "name": "GMOクリック証券",
-      "avg": -29.1875,
-      "sample_days": 16
+      "avg": -29.214285714285715,
+      "sample_days": 14
     },
     {
       "provider_id": "sbi",
@@ -183,20 +183,20 @@
     {
       "provider_id": "jfx",
       "name": "JFX",
-      "avg": -31.214285714285715,
+      "avg": -31.428571428571427,
       "sample_days": 14
     },
     {
       "provider_id": "gaitame",
       "name": "外為どっとコム",
       "avg": -36,
-      "sample_days": 12
+      "sample_days": 16
     },
     {
       "provider_id": "invast",
       "name": "トライオートFX",
       "avg": -39,
-      "sample_days": 12
+      "sample_days": 16
     },
     {
       "provider_id": "m2j",
@@ -207,8 +207,8 @@
     {
       "provider_id": "ig",
       "name": "IG証券",
-      "avg": -41.25,
-      "sample_days": 14
+      "avg": -40.45833325,
+      "sample_days": 12
     }
   ]
 }

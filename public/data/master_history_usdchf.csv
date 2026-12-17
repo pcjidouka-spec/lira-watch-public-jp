@@ -1053,10 +1053,10 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-15,gmo_click,USD/CHF,GMOクリック証券,1,175.0,-175.0,,success,
 2026-12-15,ig,USD/CHF,IG証券,1.0,169.9,-231.51,,success,2026/12/15
 2026-12-15,gmo,USD/CHF,GMO外貨,1,132.0,-132.0,,success,
-2026-12-16,gaitame,USD/CHF,外為どっとコム,1,,,,pending,2026/12/15
+2026-12-16,gaitame,USD/CHF,外為どっとコム,3,174.33,-202.33,,success,2026/12/16
 2026-12-16,hirose,USD/CHF,ヒロセ通商,1,111.9,-223.8,,success,
 2026-12-16,jfx,USD/CHF,JFX,1,111.0,-223.0,,success,2026/12/16
-2026-12-16,invast,USD/CHF,トライオートFX,1,,,,pending,2026/12/15
+2026-12-16,invast,USD/CHF,トライオートFX,3,105.0,-135.0,,success,2026/12/16
 2026-12-16,dmm,USD/CHF,DMM FX,1,157.0,-160.0,,success,
 2026-12-16,sbi,USD/CHF,SBI FXトレード,1,191.0,-196.0,,success,
 2026-12-16,traders_light,USD/CHF,LIGHT FX,3,174.63,-174.67,,success,
@@ -1064,4 +1064,16 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-16,central_tanshi,USD/CHF,セントラル短資FX,3,178.53,-178.53,,success,
 2026-12-16,gmo_click,USD/CHF,GMOクリック証券,3,173.0,-173.0,,success,
 2026-12-16,gmo,USD/CHF,GMO外貨,3,132.0,-132.0,,success,
-2026-12-16,ig,USD/CHF,IG証券,,,,,pending,
+2026-12-16,ig,USD/CHF,IG証券,1.0,169.68,-231.21,,success,2026/12/16
+2026-12-17,gaitame,USD/CHF,外為どっとコム,3,,,,pending,2026/12/16
+2026-12-17,hirose,USD/CHF,ヒロセ通商,3,111.47,-222.97,,success,
+2026-12-17,jfx,USD/CHF,JFX,3,111.33,-222.67,,success,2026/12/17
+2026-12-17,invast,USD/CHF,トライオートFX,3,,,,pending,2026/12/16
+2026-12-17,dmm,USD/CHF,DMM FX,3,162.0,-165.0,,success,
+2026-12-17,sbi,USD/CHF,SBI FXトレード,3,191.0,-196.0,,success,
+2026-12-17,traders_light,USD/CHF,LIGHT FX,1,175.1,-175.2,,success,
+2026-12-17,traders_min,USD/CHF,みんなのFX,1,175.1,-175.2,,success,
+2026-12-17,central_tanshi,USD/CHF,セントラル短資FX,1,178.2,-178.2,,success,
+2026-12-17,gmo_click,USD/CHF,GMOクリック証券,1,172.0,-172.0,,success,
+2026-12-17,gmo,USD/CHF,GMO外貨,1,131.0,-131.0,,success,
+2026-12-17,ig,USD/CHF,IG証券,,,,,pending,
