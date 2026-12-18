@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:00:23.275893",
+  "updated_at": "2026-12-19T04:00:22.515481",
   "providers": {
     "gmo_click": {
       "has_new": false,
@@ -38,8 +38,8 @@
       "updated_at": "2026-12-05T04:00:18.499700"
     },
     "gaitame": {
-      "has_new": false,
-      "updated_at": "2026-11-28T12:00:44.815044"
+      "has_new": true,
+      "updated_at": "2026-12-19T04:00:18.635200"
     },
     "click365_okasan": {
       "has_new": false,

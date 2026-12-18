@@ -1,9 +1,58 @@
 {
- "generated_at": "2026-12-17 06:01:37",
- "as_of": "2026-12-14",
+ "generated_at": "2026-12-19 06:04:58",
+ "as_of": "2026-12-16",
  "stale_currencies": [],
  "stale_after_days": 12,
- "gaps": [],
+ "gaps": [
+  {
+   "from": "2026-12-14",
+   "to": "2026-12-16",
+   "days": 2,
+   "code": "USD"
+  },
+  {
+   "from": "2026-12-14",
+   "to": "2026-12-16",
+   "days": 2,
+   "code": "JPY"
+  },
+  {
+   "from": "2026-12-14",
+   "to": "2026-12-16",
+   "days": 2,
+   "code": "EUR"
+  },
+  {
+   "from": "2026-12-14",
+   "to": "2026-12-16",
+   "days": 2,
+   "code": "GBP"
+  },
+  {
+   "from": "2026-12-14",
+   "to": "2026-12-16",
+   "days": 2,
+   "code": "CHF"
+  },
+  {
+   "from": "2026-12-14",
+   "to": "2026-12-16",
+   "days": 2,
+   "code": "AUD"
+  },
+  {
+   "from": "2026-12-14",
+   "to": "2026-12-16",
+   "days": 2,
+   "code": "ZAR"
+  },
+  {
+   "from": "2026-12-14",
+   "to": "2026-12-16",
+   "days": 2,
+   "code": "MXN"
+  }
+ ],
  "cadence": "weekly",
  "source": "CFTC Commitments of Traders (Legacy, futures only)",
  "source_url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
@@ -2530,6 +2579,14 @@
      "s": "none",
      "dir": 0,
      "p": 125.1602
+    },
+    {
+     "d": "2026-12-16",
+     "v": 0.327,
+     "z": 0.52,
+     "s": "none",
+     "dir": 0,
+     "p": null
     }
    ],
    "episodes": [
@@ -2749,14 +2806,14 @@
    "current": {
     "stage": "none",
     "dir": 0,
-    "z": 0.13,
-    "date": "2026-12-14",
+    "z": 0.52,
+    "date": "2026-12-16",
     "active": false
    },
    "stats": {
-    "weeks": 311,
+    "weeks": 312,
     "first": "2021-01-05",
-    "mean_open_interest": 41800
+    "mean_open_interest": 41839
    }
   },
   {
@@ -5250,6 +5307,14 @@
      "s": "warning",
      "dir": -1,
      "p": 0.006198
+    },
+    {
+     "d": "2026-12-16",
+     "v": 0.0129,
+     "z": -2.15,
+     "s": "warning",
+     "dir": -1,
+     "p": null
     }
    ],
    "episodes": [
@@ -5285,12 +5350,12 @@
     },
     {
      "start": "2026-12-01",
-     "end": "2026-12-01",
+     "end": "2026-12-08",
      "detected": "2026-12-14",
      "stage": "warning",
-     "z": -2.04,
+     "z": -2.15,
      "dir": -1,
-     "weeks": 1,
+     "weeks": 2,
      "reversal": true
     }
    ],
@@ -5425,24 +5490,24 @@
     },
     {
      "start": "2026-12-01",
-     "end": "2026-12-01",
+     "end": "2026-12-08",
      "stage": "warning",
      "dir": -1,
-     "z": -2.04,
-     "weeks": 1
+     "z": -2.15,
+     "weeks": 2
     }
    ],
    "current": {
     "stage": "warning",
     "dir": -1,
-    "z": -2.04,
-    "date": "2026-12-14",
+    "z": -2.15,
+    "date": "2026-12-16",
     "active": true
    },
    "stats": {
-    "weeks": 311,
+    "weeks": 312,
     "first": "2021-01-05",
-    "mean_open_interest": 274257
+    "mean_open_interest": 274575
    }
   },
   {
@@ -7936,6 +8001,14 @@
      "s": "none",
      "dir": 0,
      "p": 1.079
+    },
+    {
+     "d": "2026-12-16",
+     "v": -0.0948,
+     "z": 1.17,
+     "s": "none",
+     "dir": 0,
+     "p": null
     }
    ],
    "episodes": [
@@ -8309,14 +8382,14 @@
    "current": {
     "stage": "none",
     "dir": 0,
-    "z": 1.49,
-    "date": "2026-12-14",
+    "z": 1.17,
+    "date": "2026-12-16",
     "active": false
    },
    "stats": {
-    "weeks": 311,
+    "weeks": 312,
     "first": "2021-01-05",
-    "mean_open_interest": 737560
+    "mean_open_interest": 737910
    }
   },
   {
@@ -10810,6 +10883,14 @@
      "s": "none",
      "dir": 0,
      "p": 1.2918
+    },
+    {
+     "d": "2026-12-16",
+     "v": -0.0408,
+     "z": 0.98,
+     "s": "none",
+     "dir": 0,
+     "p": null
     }
    ],
    "episodes": [
@@ -11209,14 +11290,14 @@
    "current": {
     "stage": "none",
     "dir": 0,
-    "z": 1.23,
-    "date": "2026-12-14",
+    "z": 0.98,
+    "date": "2026-12-16",
     "active": false
    },
    "stats": {
-    "weeks": 311,
+    "weeks": 312,
     "first": "2021-01-05",
-    "mean_open_interest": 223910
+    "mean_open_interest": 223986
    }
   },
   {
@@ -13710,6 +13791,14 @@
      "s": "caution",
      "dir": -1,
      "p": 1.160631
+    },
+    {
+     "d": "2026-12-16",
+     "v": -0.2103,
+     "z": -2.85,
+     "s": "warning",
+     "dir": -1,
+     "p": null
     }
    ],
    "episodes": [
@@ -13732,6 +13821,16 @@
      "dir": 1,
      "weeks": 1,
      "reversal": false
+    },
+    {
+     "start": "2026-12-08",
+     "end": "2026-12-08",
+     "detected": "2026-12-16",
+     "stage": "warning",
+     "z": -2.85,
+     "dir": -1,
+     "weeks": 1,
+     "reversal": true
     }
    ],
    "bands": [
@@ -13854,19 +13953,27 @@
      "dir": -1,
      "z": -1.82,
      "weeks": 1
+    },
+    {
+     "start": "2026-12-08",
+     "end": "2026-12-08",
+     "stage": "warning",
+     "dir": -1,
+     "z": -2.85,
+     "weeks": 1
     }
    ],
    "current": {
-    "stage": "caution",
+    "stage": "warning",
     "dir": -1,
-    "z": -1.82,
-    "date": "2026-12-14",
-    "active": false
+    "z": -2.85,
+    "date": "2026-12-16",
+    "active": true
    },
    "stats": {
-    "weeks": 311,
+    "weeks": 312,
     "first": "2021-01-05",
-    "mean_open_interest": 67999
+    "mean_open_interest": 68099
    }
   },
   {
@@ -16360,6 +16467,14 @@
      "s": "caution",
      "dir": 1,
      "p": 0.6528
+    },
+    {
+     "d": "2026-12-16",
+     "v": -0.3019,
+     "z": 1.38,
+     "s": "none",
+     "dir": 0,
+     "p": null
     }
    ],
    "episodes": [
@@ -16689,16 +16804,16 @@
     }
    ],
    "current": {
-    "stage": "caution",
-    "dir": 1,
-    "z": 1.83,
-    "date": "2026-12-14",
+    "stage": "none",
+    "dir": 0,
+    "z": 1.38,
+    "date": "2026-12-16",
     "active": false
    },
    "stats": {
-    "weeks": 311,
+    "weeks": 312,
     "first": "2021-01-05",
-    "mean_open_interest": 196455
+    "mean_open_interest": 196764
    }
   },
   {
@@ -19192,6 +19307,14 @@
      "s": "none",
      "dir": 0,
      "p": 0.057298
+    },
+    {
+     "d": "2026-12-16",
+     "v": -0.0119,
+     "z": -0.17,
+     "s": "none",
+     "dir": 0,
+     "p": null
     }
    ],
    "episodes": [
@@ -19507,14 +19630,14 @@
    "current": {
     "stage": "none",
     "dir": 0,
-    "z": 0.54,
-    "date": "2026-12-14",
+    "z": -0.17,
+    "date": "2026-12-16",
     "active": false
    },
    "stats": {
-    "weeks": 311,
+    "weeks": 312,
     "first": "2021-01-05",
-    "mean_open_interest": 25091
+    "mean_open_interest": 25149
    }
   },
   {
@@ -22008,6 +22131,14 @@
      "s": "none",
      "dir": 0,
      "p": 0.050406
+    },
+    {
+     "d": "2026-12-16",
+     "v": -0.158,
+     "z": -1.64,
+     "s": "caution",
+     "dir": -1,
+     "p": null
     }
    ],
    "episodes": [
@@ -22336,19 +22467,27 @@
      "dir": -1,
      "z": -1.71,
      "weeks": 1
+    },
+    {
+     "start": "2026-12-08",
+     "end": "2026-12-08",
+     "stage": "caution",
+     "dir": -1,
+     "z": -1.64,
+     "weeks": 1
     }
    ],
    "current": {
-    "stage": "none",
-    "dir": 0,
-    "z": -0.11,
-    "date": "2026-12-14",
+    "stage": "caution",
+    "dir": -1,
+    "z": -1.64,
+    "date": "2026-12-16",
     "active": false
    },
    "stats": {
-    "weeks": 311,
+    "weeks": 312,
     "first": "2021-01-05",
-    "mean_open_interest": 203581
+    "mean_open_interest": 203436
    }
   }
  ],
