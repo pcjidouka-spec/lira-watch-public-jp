@@ -1077,10 +1077,10 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-17,gmo_click,USD/CHF,GMOクリック証券,1,172.0,-172.0,,success,
 2026-12-17,gmo,USD/CHF,GMO外貨,1,131.0,-131.0,,success,
 2026-12-17,ig,USD/CHF,IG証券,3.0,182.69,-209.32,,success,2026/12/17
-2026-12-18,gaitame,USD/CHF,外為どっとコム,1,,,,pending,2026/12/17
+2026-12-18,gaitame,USD/CHF,外為どっとコム,1,174.0,-202.0,,success,
 2026-12-18,hirose,USD/CHF,ヒロセ通商,1,111.8,-223.6,,success,
 2026-12-18,jfx,USD/CHF,JFX,1,111.0,-223.0,,success,2026/12/18
-2026-12-18,invast,USD/CHF,トライオートFX,1,,,,pending,2026/12/17
+2026-12-18,invast,USD/CHF,トライオートFX,1,105.0,-135.0,,success,
 2026-12-18,dmm,USD/CHF,DMM FX,1,162.0,-165.0,,success,
 2026-12-18,sbi,USD/CHF,SBI FXトレード,1,191.0,-196.0,,success,
 2026-12-18,gmo_click,USD/CHF,GMOクリック証券,1,173.0,-173.0,,success,
