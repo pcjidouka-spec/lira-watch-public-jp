@@ -1605,7 +1605,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-11-30,gmo,EUR/USD,GMO外貨,1,-72.0,72.0,,success,2026/11/30
 2026-12-01,dmm,EUR/USD,DMM FX,1,-71.0,68.0,,success,
 2026-12-01,sbi,EUR/USD,SBI FXトレード,1,-69.0,64.0,,success,
-2026-12-01,traders_light,EUR/USD,LIGHT FX,1,-75.7,75.6,,success,
+2026-12-01,traders_light,EUR/USD,LIGHT FX,1,-75.6,75.6,,success,
 2026-12-01,central_tanshi,EUR/USD,セントラル短資FX,1,-87.8,71.8,,success,
 2026-12-01,gmo_click,EUR/USD,GMOクリック証券,1,-67.0,67.0,,success,
 2026-12-01,m2j,EUR/USD,マネースクエア,1.0,-85.0,51.0,,success,
@@ -1616,7 +1616,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-01,invast,EUR/USD,トライオートFX,1.0,,,,error,
 2026-12-02,dmm,EUR/USD,DMM FX,1,-71.0,68.0,,success,
 2026-12-02,sbi,EUR/USD,SBI FXトレード,1,-69.0,64.0,,success,
-2026-12-02,traders_light,EUR/USD,LIGHT FX,3,-75.6,75.57,,success,
+2026-12-02,traders_light,EUR/USD,LIGHT FX,3,-75.5,75.5,,success,
 2026-12-02,central_tanshi,EUR/USD,セントラル短資FX,3,-88.4,72.3,,success,
 2026-12-02,gmo_click,EUR/USD,GMOクリック証券,3,-70.0,70.0,,success,
 2026-12-02,invast,EUR/USD,トライオートFX,3,-100.0,40.0,,success,2026/12/02
@@ -1627,7 +1627,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-02,gmo,EUR/USD,GMO外貨,3,-72.0,72.0,,success,2026/12/02
 2026-12-03,dmm,EUR/USD,DMM FX,3,-71.0,68.0,,success,
 2026-12-03,sbi,EUR/USD,SBI FXトレード,3,-69.0,64.0,,success,
-2026-12-03,traders_light,EUR/USD,LIGHT FX,1,-75.7,75.6,,success,
+2026-12-03,traders_light,EUR/USD,LIGHT FX,1,-75.4,75.4,,success,
 2026-12-03,central_tanshi,EUR/USD,セントラル短資FX,1,-88.5,72.4,,success,
 2026-12-03,gmo_click,EUR/USD,GMOクリック証券,1,-65.0,65.0,,success,
 2026-12-03,invast,EUR/USD,トライオートFX,1,-100.0,40.0,,success,2026/12/03
@@ -1638,7 +1638,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-03,gmo,EUR/USD,GMO外貨,1,-72.0,72.0,,success,2026/12/03
 2026-12-04,dmm,EUR/USD,DMM FX,1,-71.0,68.0,,success,
 2026-12-04,sbi,EUR/USD,SBI FXトレード,1,-69.0,64.0,,success,
-2026-12-04,traders_light,EUR/USD,LIGHT FX,1,-75.6,75.5,,success,
+2026-12-04,traders_light,EUR/USD,LIGHT FX,1,-75.6,75.6,,success,
 2026-12-04,gmo_click,EUR/USD,GMOクリック証券,1,-61.0,61.0,,success,
 2026-12-04,invast,EUR/USD,トライオートFX,1,-100.0,40.0,,success,
 2026-12-04,m2j,EUR/USD,マネースクエア,1.0,-85.0,51.0,,success,
@@ -1647,7 +1647,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-04,gaitame,EUR/USD,外為どっとコム,1,-86.0,62.0,,success,2026/12/04
 2026-12-04,gmo,EUR/USD,GMO外貨,1,-72.0,72.0,,success,2026/12/04
 2026-12-07,dmm,EUR/USD,DMM FX,1,-71.0,68.0,,success,
-2026-12-07,traders_light,EUR/USD,LIGHT FX,1,-75.4,75.3,,success,
+2026-12-07,traders_light,EUR/USD,LIGHT FX,1,-75.7,75.7,,success,
 2026-12-07,central_tanshi,EUR/USD,セントラル短資FX,1,-88.4,72.3,,success,
 2026-12-07,gmo_click,EUR/USD,GMOクリック証券,1,-57.0,57.0,,success,
 2026-12-07,invast,EUR/USD,トライオートFX,1,-100.0,40.0,,success,2026/12/07
@@ -1658,7 +1658,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-07,gmo,EUR/USD,GMO外貨,1,-72.0,72.0,,success,2026/12/07
 2026-12-08,dmm,EUR/USD,DMM FX,1,-71.0,68.0,,success,
 2026-12-08,sbi,EUR/USD,SBI FXトレード,1,-69.0,64.0,,success,
-2026-12-08,traders_light,EUR/USD,LIGHT FX,1,-75.6,75.5,,success,
+2026-12-08,traders_light,EUR/USD,LIGHT FX,1,-76.0,76.0,,success,
 2026-12-08,central_tanshi,EUR/USD,セントラル短資FX,1,-80.2,64.1,,success,
 2026-12-08,gmo_click,EUR/USD,GMOクリック証券,1,-53.0,53.0,,success,
 2026-12-08,invast,EUR/USD,トライオートFX,1,-100.0,40.0,,success,2026/12/08
@@ -1669,7 +1669,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-08,gmo,EUR/USD,GMO外貨,1,-72.0,72.0,,success,2026/12/08
 2026-12-09,dmm,EUR/USD,DMM FX,1,-71.0,68.0,,success,
 2026-12-09,sbi,EUR/USD,SBI FXトレード,1,-79.0,74.0,,success,
-2026-12-09,traders_light,EUR/USD,LIGHT FX,3,-75.73,75.7,,success,
+2026-12-09,traders_light,EUR/USD,LIGHT FX,3,-75.9,75.9,,success,
 2026-12-09,central_tanshi,EUR/USD,セントラル短資FX,3,-80.4,64.33,,success,
 2026-12-09,gmo_click,EUR/USD,GMOクリック証券,3,-51.0,51.0,,success,
 2026-12-09,invast,EUR/USD,トライオートFX,3,-100.0,40.0,,success,2026/12/09
@@ -1680,7 +1680,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-09,gmo,EUR/USD,GMO外貨,3,-72.0,72.0,,success,2026/12/09
 2026-12-10,dmm,EUR/USD,DMM FX,3,-71.0,68.0,,success,
 2026-12-10,sbi,EUR/USD,SBI FXトレード,3,-79.0,74.0,,success,
-2026-12-10,traders_light,EUR/USD,LIGHT FX,1,-76.1,76.0,,success,
+2026-12-10,traders_light,EUR/USD,LIGHT FX,1,-76.0,76.0,,success,
 2026-12-10,central_tanshi,EUR/USD,セントラル短資FX,1,-80.5,64.4,,success,
 2026-12-10,gmo_click,EUR/USD,GMOクリック証券,1,-55.0,55.0,,success,
 2026-12-10,invast,EUR/USD,トライオートFX,1,-100.0,40.0,,success,2026/12/10
@@ -1691,7 +1691,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-10,gmo,EUR/USD,GMO外貨,1,-72.0,72.0,,success,2026/12/10
 2026-12-11,dmm,EUR/USD,DMM FX,1,-79.0,76.0,,success,
 2026-12-11,sbi,EUR/USD,SBI FXトレード,1,-79.0,74.0,,success,
-2026-12-11,traders_light,EUR/USD,LIGHT FX,1,-75.9,75.8,,success,
+2026-12-11,traders_light,EUR/USD,LIGHT FX,1,-76.0,76.0,,success,
 2026-12-11,gmo_click,EUR/USD,GMOクリック証券,1,-61.0,61.0,,success,
 2026-12-11,invast,EUR/USD,トライオートFX,1,-100.0,40.0,,success,
 2026-12-11,m2j,EUR/USD,マネースクエア,1.0,-88.0,54.0,,success,
@@ -1700,7 +1700,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-11,gaitame,EUR/USD,外為どっとコム,1,-88.0,64.0,,success,2026/12/11
 2026-12-11,gmo,EUR/USD,GMO外貨,1,-72.0,72.0,,success,2026/12/11
 2026-12-14,dmm,EUR/USD,DMM FX,1,-79.0,76.0,,success,
-2026-12-14,traders_light,EUR/USD,LIGHT FX,1,-76.1,76.0,,success,
+2026-12-14,traders_light,EUR/USD,LIGHT FX,1,-76.2,76.2,,success,
 2026-12-14,central_tanshi,EUR/USD,セントラル短資FX,1,-80.7,64.5,,success,
 2026-12-14,gmo_click,EUR/USD,GMOクリック証券,1,-66.0,66.0,,success,
 2026-12-14,invast,EUR/USD,トライオートFX,1,-100.0,40.0,,success,2026/12/14
@@ -1711,7 +1711,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-14,gmo,EUR/USD,GMO外貨,1,-72.0,72.0,,success,2026/12/14
 2026-12-15,dmm,EUR/USD,DMM FX,1,-79.0,76.0,,success,
 2026-12-15,sbi,EUR/USD,SBI FXトレード,1,-81.0,76.0,,success,
-2026-12-15,traders_light,EUR/USD,LIGHT FX,1,-82.6,82.5,,success,
+2026-12-15,traders_light,EUR/USD,LIGHT FX,1,-82.4,82.4,,success,
 2026-12-15,central_tanshi,EUR/USD,セントラル短資FX,1,-80.8,64.7,,success,
 2026-12-15,gmo_click,EUR/USD,GMOクリック証券,1,-71.0,71.0,,success,
 2026-12-15,invast,EUR/USD,トライオートFX,1,-100.0,40.0,,success,2026/12/15
@@ -1722,7 +1722,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-15,gmo,EUR/USD,GMO外貨,1,-72.0,72.0,,success,2026/12/15
 2026-12-16,dmm,EUR/USD,DMM FX,1,-82.0,79.0,,success,
 2026-12-16,sbi,EUR/USD,SBI FXトレード,1,-81.0,76.0,,success,
-2026-12-16,traders_light,EUR/USD,LIGHT FX,3,-82.73,82.7,,success,
+2026-12-16,traders_light,EUR/USD,LIGHT FX,3,-82.5,82.5,,success,
 2026-12-16,central_tanshi,EUR/USD,セントラル短資FX,3,-80.97,64.77,,success,
 2026-12-16,gmo_click,EUR/USD,GMOクリック証券,3,-79.0,79.0,,success,
 2026-12-16,invast,EUR/USD,トライオートFX,3,-100.0,40.0,,success,2026/12/16
@@ -1733,7 +1733,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-16,gmo,EUR/USD,GMO外貨,3,-77.0,77.0,,success,2026/12/16
 2026-12-17,dmm,EUR/USD,DMM FX,3,-82.0,79.0,,success,
 2026-12-17,sbi,EUR/USD,SBI FXトレード,3,-78.0,73.0,,success,
-2026-12-17,traders_light,EUR/USD,LIGHT FX,1,-82.4,82.3,,success,
+2026-12-17,traders_light,EUR/USD,LIGHT FX,1,-82.5,82.5,,success,
 2026-12-17,central_tanshi,EUR/USD,セントラル短資FX,1,-81.0,64.8,,success,
 2026-12-17,gmo_click,EUR/USD,GMOクリック証券,1,-79.0,79.0,,success,
 2026-12-17,invast,EUR/USD,トライオートFX,1,-100.0,40.0,,success,2026/12/17
@@ -1749,5 +1749,14 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-18,m2j,EUR/USD,マネースクエア,1.0,-88.0,54.0,,success,
 2026-12-18,hirose,EUR/USD,ヒロセ通商,1,-85.6,66.2,,success,2026/12/18
 2026-12-18,jfx,EUR/USD,JFX,1,-85.0,66.0,,success,2026/12/18
-2026-12-18,gaitame,EUR/USD,外為どっとコム,1,,,,pending,2026/12/17
+2026-12-18,gaitame,EUR/USD,外為どっとコム,1,-88.0,64.0,,success,2026/12/18
 2026-12-18,gmo,EUR/USD,GMO外貨,1,-78.0,78.0,,success,2026/12/18
+2026-12-21,dmm,EUR/USD,DMM FX,1,-81.0,78.0,,success,
+2026-12-21,central_tanshi,EUR/USD,セントラル短資FX,1,-80.8,64.7,,success,
+2026-12-21,gmo_click,EUR/USD,GMOクリック証券,1,-75.0,75.0,,success,
+2026-12-21,invast,EUR/USD,トライオートFX,1,,,,pending,2026/12/18
+2026-12-21,m2j,EUR/USD,マネースクエア,1.0,-87.0,53.0,,success,
+2026-12-21,hirose,EUR/USD,ヒロセ通商,1,-85.8,66.3,,success,2026/12/21
+2026-12-21,jfx,EUR/USD,JFX,1,-85.0,66.0,,success,2026/12/21
+2026-12-21,gaitame,EUR/USD,外為どっとコム,1,,,,pending,2026/12/18
+2026-12-21,gmo,EUR/USD,GMO外貨,1,-78.0,78.0,,success,2026/12/21

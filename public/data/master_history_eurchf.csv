@@ -623,8 +623,8 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-01,jfx,EUR/CHF,JFX,1,75.0,-151.0,,success,2026/12/01
 2026-12-01,dmm,EUR/CHF,DMM FX,1,113.0,-116.0,,success,
 2026-12-01,sbi,EUR/CHF,SBI FXトレード,1,124.0,-129.0,,success,
-2026-12-01,traders_light,EUR/CHF,LIGHT FX,1,89.2,-89.3,,success,
-2026-12-01,traders_min,EUR/CHF,みんなのFX,1,89.2,-89.3,,success,
+2026-12-01,traders_light,EUR/CHF,LIGHT FX,1,88.7,-88.7,,success,
+2026-12-01,traders_min,EUR/CHF,みんなのFX,1,88.7,-88.7,,success,
 2026-12-01,central_tanshi,EUR/CHF,セントラル短資FX,1,123.4,-151.9,,success,
 2026-12-01,gmo_click,EUR/CHF,GMOクリック証券,1,105.0,-105.0,,success,
 2026-12-01,ig,EUR/CHF,IG証券,1.0,104.37,-165.09,,success,2026/12/01
@@ -633,8 +633,8 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-02,jfx,EUR/CHF,JFX,1,75.0,-151.0,,success,2026/12/02
 2026-12-02,dmm,EUR/CHF,DMM FX,1,113.0,-116.0,,success,
 2026-12-02,sbi,EUR/CHF,SBI FXトレード,1,124.0,-129.0,,success,
-2026-12-02,traders_light,EUR/CHF,LIGHT FX,3,88.97,-89.0,,success,
-2026-12-02,traders_min,EUR/CHF,みんなのFX,3,88.97,-89.0,,success,
+2026-12-02,traders_light,EUR/CHF,LIGHT FX,3,88.6,-88.6,,success,
+2026-12-02,traders_min,EUR/CHF,みんなのFX,3,88.6,-88.6,,success,
 2026-12-02,central_tanshi,EUR/CHF,セントラル短資FX,3,123.33,-151.8,,success,
 2026-12-02,gmo_click,EUR/CHF,GMOクリック証券,3,103.0,-103.0,,success,
 2026-12-02,ig,EUR/CHF,IG証券,1.0,104.43,-165.19,,success,2026/12/02
@@ -643,8 +643,8 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-03,jfx,EUR/CHF,JFX,3,75.67,-151.33,,success,2026/12/03
 2026-12-03,dmm,EUR/CHF,DMM FX,3,113.0,-116.0,,success,
 2026-12-03,sbi,EUR/CHF,SBI FXトレード,3,124.0,-129.0,,success,
-2026-12-03,traders_light,EUR/CHF,LIGHT FX,1,88.6,-88.8,,success,
-2026-12-03,traders_min,EUR/CHF,みんなのFX,1,88.6,-88.8,,success,
+2026-12-03,traders_light,EUR/CHF,LIGHT FX,1,88.4,-88.4,,success,
+2026-12-03,traders_min,EUR/CHF,みんなのFX,1,88.4,-88.4,,success,
 2026-12-03,central_tanshi,EUR/CHF,セントラル短資FX,1,122.8,-151.2,,success,
 2026-12-03,gmo_click,EUR/CHF,GMOクリック証券,1,109.0,-109.0,,success,
 2026-12-03,ig,EUR/CHF,IG証券,3.0,121.19,-143.91,,success,2026/12/03
@@ -653,16 +653,16 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-04,jfx,EUR/CHF,JFX,1,75.0,-150.0,,success,2026/12/04
 2026-12-04,dmm,EUR/CHF,DMM FX,1,113.0,-116.0,,success,
 2026-12-04,sbi,EUR/CHF,SBI FXトレード,1,123.0,-128.0,,success,
-2026-12-04,traders_light,EUR/CHF,LIGHT FX,1,88.6,-88.7,,success,
-2026-12-04,traders_min,EUR/CHF,みんなのFX,1,88.6,-88.7,,success,
+2026-12-04,traders_light,EUR/CHF,LIGHT FX,1,88.3,-88.3,,success,
+2026-12-04,traders_min,EUR/CHF,みんなのFX,1,88.3,-88.3,,success,
 2026-12-04,gmo_click,EUR/CHF,GMOクリック証券,1,104.0,-104.0,,success,
 2026-12-04,ig,EUR/CHF,IG証券,1.0,102.0,-162.0,,success,2026/12/04
 2026-12-07,gaitame,EUR/CHF,外為どっとコム,1,88.0,-116.0,,success,2026/12/07
 2026-12-07,hirose,EUR/CHF,ヒロセ通商,1,75.4,-150.8,,success,
 2026-12-07,jfx,EUR/CHF,JFX,1,75.0,-150.0,,success,2026/12/07
 2026-12-07,dmm,EUR/CHF,DMM FX,1,109.0,-112.0,,success,
-2026-12-07,traders_light,EUR/CHF,LIGHT FX,1,88.3,-88.4,,success,
-2026-12-07,traders_min,EUR/CHF,みんなのFX,1,88.3,-88.4,,success,
+2026-12-07,traders_light,EUR/CHF,LIGHT FX,1,88.7,-88.7,,success,
+2026-12-07,traders_min,EUR/CHF,みんなのFX,1,88.7,-88.7,,success,
 2026-12-07,central_tanshi,EUR/CHF,セントラル短資FX,1,122.5,-150.7,,success,
 2026-12-07,gmo_click,EUR/CHF,GMOクリック証券,1,105.0,-105.0,,success,
 2026-12-07,ig,EUR/CHF,IG証券,1.0,47.14,-220.64,,success,2026/12/07
@@ -671,8 +671,8 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-08,jfx,EUR/CHF,JFX,1,75.0,-150.0,,success,2026/12/08
 2026-12-08,dmm,EUR/CHF,DMM FX,1,109.0,-112.0,,success,
 2026-12-08,sbi,EUR/CHF,SBI FXトレード,1,124.0,-129.0,,success,
-2026-12-08,traders_light,EUR/CHF,LIGHT FX,1,88.2,-88.3,,success,
-2026-12-08,traders_min,EUR/CHF,みんなのFX,1,88.2,-88.3,,success,
+2026-12-08,traders_light,EUR/CHF,LIGHT FX,1,87.8,-87.8,,success,
+2026-12-08,traders_min,EUR/CHF,みんなのFX,1,87.8,-87.8,,success,
 2026-12-08,central_tanshi,EUR/CHF,セントラル短資FX,1,124.1,-152.3,,success,
 2026-12-08,gmo_click,EUR/CHF,GMOクリック証券,1,106.0,-106.0,,success,
 2026-12-08,ig,EUR/CHF,IG証券,1.0,105.0,-165.0,,success,2026/12/08
@@ -681,8 +681,8 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-09,jfx,EUR/CHF,JFX,1,75.0,-150.0,,success,2026/12/09
 2026-12-09,dmm,EUR/CHF,DMM FX,1,109.0,-112.0,,success,
 2026-12-09,sbi,EUR/CHF,SBI FXトレード,1,124.0,-129.0,,success,
-2026-12-09,traders_light,EUR/CHF,LIGHT FX,3,88.7,-88.73,,success,
-2026-12-09,traders_min,EUR/CHF,みんなのFX,3,88.7,-88.73,,success,
+2026-12-09,traders_light,EUR/CHF,LIGHT FX,3,87.9,-87.9,,success,
+2026-12-09,traders_min,EUR/CHF,みんなのFX,3,87.9,-87.9,,success,
 2026-12-09,central_tanshi,EUR/CHF,セントラル短資FX,3,124.07,-152.27,,success,
 2026-12-09,gmo_click,EUR/CHF,GMOクリック証券,3,105.0,-105.0,,success,
 2026-12-09,ig,EUR/CHF,IG証券,1.0,103.29,-163.39,,success,2026/12/09
@@ -691,8 +691,8 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-10,jfx,EUR/CHF,JFX,3,75.33,-151.0,,success,2026/12/10
 2026-12-10,dmm,EUR/CHF,DMM FX,3,109.0,-112.0,,success,
 2026-12-10,sbi,EUR/CHF,SBI FXトレード,3,124.0,-129.0,,success,
-2026-12-10,traders_light,EUR/CHF,LIGHT FX,1,87.7,-87.8,,success,
-2026-12-10,traders_min,EUR/CHF,みんなのFX,1,87.7,-87.8,,success,
+2026-12-10,traders_light,EUR/CHF,LIGHT FX,1,87.7,-87.7,,success,
+2026-12-10,traders_min,EUR/CHF,みんなのFX,1,87.7,-87.7,,success,
 2026-12-10,central_tanshi,EUR/CHF,セントラル短資FX,1,124.7,-153.1,,success,
 2026-12-10,gmo_click,EUR/CHF,GMOクリック証券,1,105.0,-105.0,,success,
 2026-12-10,ig,EUR/CHF,IG証券,3.0,119.0,-141.67,,success,2026/12/10
@@ -701,16 +701,16 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-11,jfx,EUR/CHF,JFX,1,74.0,-149.0,,success,2026/12/11
 2026-12-11,dmm,EUR/CHF,DMM FX,1,109.0,-112.0,,success,
 2026-12-11,sbi,EUR/CHF,SBI FXトレード,1,122.0,-127.0,,success,
-2026-12-11,traders_light,EUR/CHF,LIGHT FX,1,87.8,-87.9,,success,
-2026-12-11,traders_min,EUR/CHF,みんなのFX,1,87.8,-87.9,,success,
+2026-12-11,traders_light,EUR/CHF,LIGHT FX,1,87.6,-87.6,,success,
+2026-12-11,traders_min,EUR/CHF,みんなのFX,1,87.6,-87.6,,success,
 2026-12-11,gmo_click,EUR/CHF,GMOクリック証券,1,105.0,-105.0,,success,
 2026-12-11,ig,EUR/CHF,IG証券,1.0,98.99,-158.76,,success,2026/12/11
 2026-12-14,gaitame,EUR/CHF,外為どっとコム,1,87.0,-115.0,,success,2026/12/14
 2026-12-14,hirose,EUR/CHF,ヒロセ通商,1,74.8,-149.7,,success,
 2026-12-14,jfx,EUR/CHF,JFX,1,74.0,-149.0,,success,2026/12/14
 2026-12-14,dmm,EUR/CHF,DMM FX,1,109.0,-112.0,,success,
-2026-12-14,traders_light,EUR/CHF,LIGHT FX,1,110.1,-110.2,,success,
-2026-12-14,traders_min,EUR/CHF,みんなのFX,1,110.1,-110.2,,success,
+2026-12-14,traders_light,EUR/CHF,LIGHT FX,1,109.6,-109.6,,success,
+2026-12-14,traders_min,EUR/CHF,みんなのFX,1,109.6,-109.6,,success,
 2026-12-14,central_tanshi,EUR/CHF,セントラル短資FX,1,123.3,-151.4,,success,
 2026-12-14,gmo_click,EUR/CHF,GMOクリック証券,1,107.0,-107.0,,success,
 2026-12-14,ig,EUR/CHF,IG証券,1.0,44.88,-220.66,,success,2026/12/14
@@ -719,8 +719,8 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-15,jfx,EUR/CHF,JFX,1,74.0,-149.0,,success,2026/12/15
 2026-12-15,dmm,EUR/CHF,DMM FX,1,109.0,-112.0,,success,
 2026-12-15,sbi,EUR/CHF,SBI FXトレード,1,125.0,-130.0,,success,
-2026-12-15,traders_light,EUR/CHF,LIGHT FX,1,110.0,-110.1,,success,
-2026-12-15,traders_min,EUR/CHF,みんなのFX,1,110.0,-110.1,,success,
+2026-12-15,traders_light,EUR/CHF,LIGHT FX,1,109.9,-109.9,,success,
+2026-12-15,traders_min,EUR/CHF,みんなのFX,1,109.9,-109.9,,success,
 2026-12-15,central_tanshi,EUR/CHF,セントラル短資FX,1,126.8,-154.8,,success,
 2026-12-15,gmo_click,EUR/CHF,GMOクリック証券,1,110.0,-110.0,,success,
 2026-12-15,ig,EUR/CHF,IG証券,1.0,106.42,-166.17,,success,2026/12/15
@@ -729,8 +729,8 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-16,jfx,EUR/CHF,JFX,1,74.0,-149.0,,success,2026/12/16
 2026-12-16,dmm,EUR/CHF,DMM FX,1,109.0,-112.0,,success,
 2026-12-16,sbi,EUR/CHF,SBI FXトレード,1,128.0,-133.0,,success,
-2026-12-16,traders_light,EUR/CHF,LIGHT FX,3,109.6,-109.63,,success,
-2026-12-16,traders_min,EUR/CHF,みんなのFX,3,109.6,-109.63,,success,
+2026-12-16,traders_light,EUR/CHF,LIGHT FX,3,109.8,-109.8,,success,
+2026-12-16,traders_min,EUR/CHF,みんなのFX,3,109.8,-109.8,,success,
 2026-12-16,central_tanshi,EUR/CHF,セントラル短資FX,3,126.43,-154.33,,success,
 2026-12-16,gmo_click,EUR/CHF,GMOクリック証券,3,111.0,-111.0,,success,
 2026-12-16,ig,EUR/CHF,IG証券,1.0,106.28,-165.95,,success,2026/12/16
@@ -739,17 +739,26 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-17,jfx,EUR/CHF,JFX,3,74.0,-148.33,,success,2026/12/17
 2026-12-17,dmm,EUR/CHF,DMM FX,3,109.0,-112.0,,success,
 2026-12-17,sbi,EUR/CHF,SBI FXトレード,3,128.0,-133.0,,success,
-2026-12-17,traders_light,EUR/CHF,LIGHT FX,1,109.9,-110.0,,success,
-2026-12-17,traders_min,EUR/CHF,みんなのFX,1,109.9,-110.0,,success,
+2026-12-17,traders_light,EUR/CHF,LIGHT FX,1,109.8,-109.8,,success,
+2026-12-17,traders_min,EUR/CHF,みんなのFX,1,109.8,-109.8,,success,
 2026-12-17,central_tanshi,EUR/CHF,セントラル短資FX,1,126.2,-154.1,,success,
 2026-12-17,gmo_click,EUR/CHF,GMOクリック証券,1,109.0,-109.0,,success,
 2026-12-17,ig,EUR/CHF,IG証券,3.0,122.62,-144.92,,success,2026/12/17
-2026-12-18,ig,EUR/CHF,IG証券,,,,,pending,
+2026-12-18,ig,EUR/CHF,IG証券,1.0,104.33,-163.94,,success,2026/12/18
 2026-12-18,gaitame,EUR/CHF,外為どっとコム,1,109.0,-137.0,,success,
 2026-12-18,hirose,EUR/CHF,ヒロセ通商,1,74.5,-148.9,,success,
 2026-12-18,jfx,EUR/CHF,JFX,1,74.0,-149.0,,success,2026/12/18
 2026-12-18,dmm,EUR/CHF,DMM FX,1,109.0,-112.0,,success,
 2026-12-18,sbi,EUR/CHF,SBI FXトレード,1,128.0,-133.0,,success,
 2026-12-18,gmo_click,EUR/CHF,GMOクリック証券,1,110.0,-110.0,,success,
-2026-12-18,traders_light,EUR/CHF,LIGHT FX,1.0,,,,error,
-2026-12-18,traders_min,EUR/CHF,みんなのFX,1.0,,,,error,
+2026-12-18,traders_light,EUR/CHF,LIGHT FX,1,109.8,-109.8,,success,
+2026-12-18,traders_min,EUR/CHF,みんなのFX,1,109.8,-109.8,,success,
+2026-12-21,gaitame,EUR/CHF,外為どっとコム,1,,,,pending,2026/12/18
+2026-12-21,hirose,EUR/CHF,ヒロセ通商,1,74.5,-148.9,,success,
+2026-12-21,jfx,EUR/CHF,JFX,1,74.0,-148.0,,success,2026/12/21
+2026-12-21,dmm,EUR/CHF,DMM FX,1,109.0,-112.0,,success,
+2026-12-21,traders_light,EUR/CHF,LIGHT FX,1,109.81,-109.82,,success,
+2026-12-21,traders_min,EUR/CHF,みんなのFX,1,109.81,-109.82,,success,
+2026-12-21,central_tanshi,EUR/CHF,セントラル短資FX,1,126.7,-154.7,,success,
+2026-12-21,gmo_click,EUR/CHF,GMOクリック証券,1,109.0,-109.0,,success,
+2026-12-21,ig,EUR/CHF,IG証券,,,,,pending,

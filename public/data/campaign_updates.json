@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-21T04:00:22.565411",
+  "updated_at": "2026-12-22T04:00:22.379607",
   "providers": {
     "gmo_click": {
-      "has_new": false,
-      "updated_at": "2026-10-21T04:00:02.707515"
+      "has_new": true,
+      "updated_at": "2026-12-22T04:00:02.632098"
     },
     "gmo": {
       "has_new": false,
       "updated_at": "2026-11-15T04:00:03.639901"
     },
     "central_tanshi": {
-      "has_new": true,
+      "has_new": false,
       "updated_at": "2026-12-16T04:00:08.416949"
     },
     "jfx": {
@@ -30,8 +30,8 @@
       "updated_at": "2026-12-01T15:00:33.647987"
     },
     "sbi": {
-      "has_new": false,
-      "updated_at": "2026-12-15T04:00:16.807261"
+      "has_new": true,
+      "updated_at": "2026-12-22T04:00:18.516830"
     },
     "matsui": {
       "has_new": false,
@@ -62,8 +62,8 @@
       "updated_at": "2026-12-01T15:00:34.079020"
     },
     "hirose": {
-      "has_new": false,
-      "updated_at": "2026-12-01T12:00:42.227468"
+      "has_new": true,
+      "updated_at": "2026-12-22T04:00:19.718214"
     },
     "saxo": {
       "has_new": false,
