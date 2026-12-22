@@ -1088,14 +1088,26 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-18,gmo,USD/CHF,GMO外貨,1,131.0,-131.0,,success,
 2026-12-18,traders_light,USD/CHF,LIGHT FX,1,175.0,-175.0,,success,
 2026-12-18,traders_min,USD/CHF,みんなのFX,1,175.0,-175.0,,success,
-2026-12-21,gaitame,USD/CHF,外為どっとコム,1,,,,pending,2026/12/18
+2026-12-21,gaitame,USD/CHF,外為どっとコム,1,175.0,-203.0,,success,2026/12/21
 2026-12-21,hirose,USD/CHF,ヒロセ通商,1,111.7,-223.4,,success,
 2026-12-21,jfx,USD/CHF,JFX,1,111.0,-223.0,,success,2026/12/21
-2026-12-21,invast,USD/CHF,トライオートFX,1,,,,pending,2026/12/18
+2026-12-21,invast,USD/CHF,トライオートFX,1,105.0,-135.0,,success,2026/12/21
 2026-12-21,dmm,USD/CHF,DMM FX,1,172.0,-175.0,,success,
 2026-12-21,traders_light,USD/CHF,LIGHT FX,1,174.95,-174.96,,success,
 2026-12-21,traders_min,USD/CHF,みんなのFX,1,174.95,-174.96,,success,
 2026-12-21,central_tanshi,USD/CHF,セントラル短資FX,1,178.9,-178.9,,success,
 2026-12-21,gmo_click,USD/CHF,GMOクリック証券,1,172.0,-172.0,,success,
 2026-12-21,gmo,USD/CHF,GMO外貨,1,131.0,-131.0,,success,
-2026-12-21,ig,USD/CHF,IG証券,,,,,pending,
+2026-12-21,ig,USD/CHF,IG証券,1.0,109.82,-279.2,,success,2026/12/21
+2026-12-22,gaitame,USD/CHF,外為どっとコム,1,,,,pending,2026/12/21
+2026-12-22,hirose,USD/CHF,ヒロセ通商,1,112.0,-223.9,,success,
+2026-12-22,jfx,USD/CHF,JFX,1,111.0,-223.0,,success,2026/12/22
+2026-12-22,invast,USD/CHF,トライオートFX,1,,,,pending,2026/12/21
+2026-12-22,dmm,USD/CHF,DMM FX,1,172.0,-175.0,,success,
+2026-12-22,sbi,USD/CHF,SBI FXトレード,1,191.0,-196.0,,success,
+2026-12-22,traders_light,USD/CHF,LIGHT FX,4,175.45,-175.45,,success,
+2026-12-22,traders_min,USD/CHF,みんなのFX,4,175.45,-175.45,,success,
+2026-12-22,central_tanshi,USD/CHF,セントラル短資FX,4,179.15,-179.18,,success,
+2026-12-22,gmo_click,USD/CHF,GMOクリック証券,4,172.0,-172.0,,success,
+2026-12-22,gmo,USD/CHF,GMO外貨,4,127.0,-127.0,,success,
+2026-12-22,ig,USD/CHF,IG証券,,,,,pending,
