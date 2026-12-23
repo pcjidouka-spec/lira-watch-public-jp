@@ -1,17 +1,21 @@
 {
-  "generated_at": "2026-12-23 06:08:06",
+  "generated_at": "2026-12-24 06:06:20",
   "leverage": 10,
   "threshold_pct": 20.0,
   "rate_stale": false,
-  "rate_as_of": "2026-12-23",
+  "rate_as_of": "2026-12-24",
   "baseline": false,
   "excluded_providers": [
     "saxo"
   ],
   "excluded_pairs": [
     {
+      "pair": "EUR/USD",
+      "reason": "G5: EUR/USD で前回採用した売側 traders_light の売スワップが欠損"
+    },
+    {
       "pair": "GBP/USD",
-      "reason": "G4: GBP/USD gmo_click のbuyが前回比 55% 変動 (-11.0 -> -17.0)。キャンペーンや金利改定なら翌日から自動的に通ります"
+      "reason": "G4: GBP/USD dmm のbuyが前回比 143% 変動 (-7.0 -> -17.0)。キャンペーンや金利改定なら翌日から自動的に通ります"
     }
   ],
   "top": [
@@ -28,27 +32,27 @@
       "sell": {
         "provider_id": "click365_okasan",
         "name": "クリック365",
-        "swap": -19.0,
-        "as_of": "2026-12-21",
-        "actual_date": "2026-12-21"
+        "swap": -23.5,
+        "as_of": "2026-12-22",
+        "actual_date": "2026-12-22"
       },
-      "arb_per_day": 10.0,
-      "notional_2leg": 62843,
-      "capital": 6284.3,
-      "annual_pct": 58.1,
+      "arb_per_day": 5.5,
+      "notional_2leg": 62799,
+      "capital": 6279.9,
+      "annual_pct": 32.0,
       "meets_threshold": true,
       "history": {
         "recent": {
           "days": 20,
           "min_pct": 12.8,
           "max_pct": 58.1,
-          "avg_pct": 32.4,
-          "median_pct": 29.0
+          "avg_pct": 32.5,
+          "median_pct": 29.4
         },
         "all": {
           "days": 223,
           "min_pct": 1.9,
-          "max_pct": 185.9,
+          "max_pct": 186.0,
           "avg_pct": 23.7,
           "median_pct": 18.0
         },
@@ -87,17 +91,17 @@
           {
             "date": "2026-12-22",
             "side": "sell",
-            "provider_id": "traders_light",
-            "name": "LIGHT FX",
-            "change_pct": 26.3
+            "provider_id": "click365_okasan",
+            "name": "クリック365",
+            "change_pct": 23.7
           }
         ],
         "last_step": {
           "date": "2026-12-22",
           "side": "sell",
-          "provider_id": "traders_light",
-          "name": "LIGHT FX",
-          "change_pct": 26.3
+          "provider_id": "click365_okasan",
+          "name": "クリック365",
+          "change_pct": 23.7
         },
         "quiet_median_pct": 0.0
       },
@@ -129,24 +133,24 @@
         "actual_date": "2026-12-22"
       },
       "arb_per_day": 0.6,
-      "notional_2leg": 9465,
-      "capital": 946.5,
-      "annual_pct": 23.1,
+      "notional_2leg": 9431,
+      "capital": 943.1,
+      "annual_pct": 23.2,
       "meets_threshold": true,
       "history": {
         "recent": {
           "days": 20,
-          "min_pct": 23.1,
-          "max_pct": 23.1,
-          "avg_pct": 23.1,
-          "median_pct": 23.1
+          "min_pct": 23.2,
+          "max_pct": 23.2,
+          "avg_pct": 23.2,
+          "median_pct": 23.2
         },
         "all": {
           "days": 155,
-          "min_pct": 15.4,
-          "max_pct": 61.7,
-          "avg_pct": 28.3,
-          "median_pct": 27.0
+          "min_pct": 15.5,
+          "max_pct": 61.9,
+          "avg_pct": 28.4,
+          "median_pct": 27.1
         },
         "first_date": "2026-04-10",
         "last_date": "2026-12-22",
@@ -220,12 +224,12 @@
         "provider_id": "traders_light",
         "name": "LIGHT FX",
         "swap": -10.1,
-        "as_of": "2026-12-22",
-        "actual_date": "2026-12-22"
+        "as_of": "2026-12-23",
+        "actual_date": "2026-12-23"
       },
       "arb_per_day": 5.9,
-      "notional_2leg": 161956,
-      "capital": 16195.6,
+      "notional_2leg": 161925,
+      "capital": 16192.5,
       "annual_pct": 13.3,
       "meets_threshold": false,
       "history": {
@@ -237,14 +241,14 @@
           "median_pct": 10.1
         },
         "all": {
-          "days": 191,
+          "days": 192,
           "min_pct": 0.9,
           "max_pct": 13.3,
-          "avg_pct": 4.6,
+          "avg_pct": 4.7,
           "median_pct": 3.2
         },
         "first_date": "2026-02-16",
-        "last_date": "2026-12-22",
+        "last_date": "2026-12-23",
         "step_count": 34,
         "steps": [
           {
@@ -309,38 +313,38 @@
         "provider_id": "gmo_click",
         "name": "GMOクリック証券",
         "swap": 17.0,
-        "as_of": "2026-12-22",
-        "actual_date": "2026-12-22"
+        "as_of": "2026-12-23",
+        "actual_date": "2026-12-23"
       },
       "sell": {
         "provider_id": "sbi",
         "name": "SBI FXトレード",
         "swap": -12.0,
-        "as_of": "2026-12-22",
-        "actual_date": "2026-12-22"
+        "as_of": "2026-12-23",
+        "actual_date": "2026-12-23"
       },
       "arb_per_day": 5.0,
-      "notional_2leg": 182437,
-      "capital": 18243.7,
-      "annual_pct": 10.0,
+      "notional_2leg": 181409,
+      "capital": 18140.9,
+      "annual_pct": 10.1,
       "meets_threshold": false,
       "history": {
         "recent": {
           "days": 20,
-          "min_pct": 5.8,
-          "max_pct": 12.0,
-          "avg_pct": 8.6,
+          "min_pct": 6.0,
+          "max_pct": 12.1,
+          "avg_pct": 8.8,
           "median_pct": 8.0
         },
         "all": {
-          "days": 101,
+          "days": 102,
           "min_pct": 1.0,
-          "max_pct": 14.2,
-          "avg_pct": 7.9,
+          "max_pct": 14.3,
+          "avg_pct": 8.0,
           "median_pct": 8.0
         },
         "first_date": "2026-07-16",
-        "last_date": "2026-12-22",
+        "last_date": "2026-12-23",
         "step_count": 48,
         "steps": [
           {
@@ -403,39 +407,39 @@
       "buy": {
         "provider_id": "traders_min",
         "name": "みんなのFX",
-        "swap": -1601.65,
-        "as_of": "2026-12-22",
+        "swap": -1569.75,
+        "as_of": "2026-12-23",
         "actual_date": null
       },
       "sell": {
-        "provider_id": "hirose",
-        "name": "ヒロセ通商",
-        "swap": 1700.8,
+        "provider_id": "ig",
+        "name": "IG証券",
+        "swap": 1627.66,
         "as_of": "2026-12-22",
-        "actual_date": null
+        "actual_date": "2026-12-22"
       },
-      "arb_per_day": 99.15,
-      "notional_2leg": 3732040,
-      "capital": 373204.0,
-      "annual_pct": 9.7,
+      "arb_per_day": 57.91,
+      "notional_2leg": 3737619,
+      "capital": 373761.9,
+      "annual_pct": 5.7,
       "meets_threshold": false,
       "history": {
         "recent": {
           "days": 20,
           "min_pct": 3.2,
-          "max_pct": 78.9,
-          "avg_pct": 21.6,
-          "median_pct": 11.2
+          "max_pct": 78.8,
+          "avg_pct": 21.3,
+          "median_pct": 10.7
         },
         "all": {
-          "days": 104,
+          "days": 105,
           "min_pct": 0.5,
-          "max_pct": 83.1,
-          "avg_pct": 36.2,
-          "median_pct": 31.6
+          "max_pct": 83.0,
+          "avg_pct": 35.8,
+          "median_pct": 31.3
         },
         "first_date": "2026-07-22",
-        "last_date": "2026-12-22",
+        "last_date": "2026-12-23",
         "step_count": 29,
         "steps": [
           {
@@ -488,7 +492,7 @@
         "missing": [
           {
             "side": "sell",
-            "provider_id": "hirose"
+            "provider_id": "ig"
           }
         ]
       }

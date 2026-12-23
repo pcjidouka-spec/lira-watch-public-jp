@@ -1349,7 +1349,14 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-22,dmm,GBP/USD,DMM FX,1,-17.0,14.0,,success,
 2026-12-22,central_tanshi,GBP/USD,セントラル短資FX,5,-8.08,4.84,,success,
 2026-12-22,gmo_click,GBP/USD,GMOクリック証券,5,-20.0,20.0,,success,
-2026-12-22,invast,GBP/USD,トライオートFX,1,,,,pending,2026/12/21
+2026-12-22,invast,GBP/USD,トライオートFX,5,-26.5,0.5,,success,2026/12/22
 2026-12-22,hirose,GBP/USD,ヒロセ通商,1,-8.1,1.6,,success,2026/12/22
 2026-12-22,jfx,GBP/USD,JFX,1,-8.0,1.0,,success,2026/12/22
-2026-12-22,gaitame,GBP/USD,外為どっとコム,1,,,,pending,2026/12/21
+2026-12-22,gaitame,GBP/USD,外為どっとコム,5,-25.8,9.6,,success,2026/12/22
+2026-12-23,dmm,GBP/USD,DMM FX,5,-15.0,12.0,,success,
+2026-12-23,central_tanshi,GBP/USD,セントラル短資FX,1,-12.9,9.6,,success,
+2026-12-23,gmo_click,GBP/USD,GMOクリック証券,1,-20.0,20.0,,success,
+2026-12-23,invast,GBP/USD,トライオートFX,5,,,,pending,2026/12/22
+2026-12-23,hirose,GBP/USD,ヒロセ通商,5,-8.08,1.62,,success,2026/12/23
+2026-12-23,jfx,GBP/USD,JFX,5,-8.0,1.6,,success,2026/12/23
+2026-12-23,gaitame,GBP/USD,外為どっとコム,5,,,,pending,2026/12/22
