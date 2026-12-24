@@ -1,19 +1,19 @@
 {
   "currency_pair": "USD/JPY",
-  "target_date": "2026-12-23",
+  "target_date": "2026-12-24",
   "period_label": "直近約2週間",
-  "generated_at": "2026-12-23T21:09:57.870Z",
+  "generated_at": "2026-12-24T21:10:11.624Z",
   "buy_ranking": [
     {
       "provider_id": "invast",
       "name": "トライオートFX",
-      "avg": 150.8,
-      "sample_days": 10
+      "avg": 152,
+      "sample_days": 8
     },
     {
       "provider_id": "gmo",
       "name": "GMO外貨",
-      "avg": 150.77777777777777,
+      "avg": 150.88888888888889,
       "sample_days": 9
     },
     {
@@ -23,78 +23,78 @@
       "sample_days": 9
     },
     {
+      "provider_id": "hirose",
+      "name": "ヒロセ通商",
+      "avg": 146.88888888888889,
+      "sample_days": 9
+    },
+    {
+      "provider_id": "jfx",
+      "name": "JFX",
+      "avg": 146.88888888888889,
+      "sample_days": 9
+    },
+    {
       "provider_id": "traders_min",
       "name": "みんなのFX",
       "avg": 146.66666666666666,
       "sample_days": 9
     },
     {
-      "provider_id": "hirose",
-      "name": "ヒロセ通商",
-      "avg": 146.2,
-      "sample_days": 10
-    },
-    {
-      "provider_id": "jfx",
-      "name": "JFX",
-      "avg": 146.2,
-      "sample_days": 10
-    },
-    {
       "provider_id": "gmo_click",
       "name": "GMOクリック証券",
-      "avg": 141.44444444444446,
+      "avg": 141.11111111111111,
       "sample_days": 9
     },
     {
       "provider_id": "central_tanshi",
       "name": "セントラル短資FX",
-      "avg": 139,
+      "avg": 140,
       "sample_days": 10
     },
     {
       "provider_id": "gaitame",
       "name": "外為どっとコム",
-      "avg": 137.9,
-      "sample_days": 10
+      "avg": 139.25,
+      "sample_days": 8
     },
     {
       "provider_id": "dmm",
       "name": "DMM FX",
-      "avg": 136.8,
-      "sample_days": 10
+      "avg": 137.11111111111111,
+      "sample_days": 9
     },
     {
       "provider_id": "sbi",
       "name": "SBI FXトレード",
-      "avg": 133.375,
-      "sample_days": 8
+      "avg": 133.42857142857142,
+      "sample_days": 7
     }
   ],
   "sell_ranking": [
     {
       "provider_id": "central_tanshi",
       "name": "セントラル短資FX",
-      "avg": -139,
+      "avg": -140,
       "sample_days": 10
     },
     {
       "provider_id": "dmm",
       "name": "DMM FX",
-      "avg": -139.8,
-      "sample_days": 10
-    },
-    {
-      "provider_id": "sbi",
-      "name": "SBI FXトレード",
-      "avg": -141.375,
-      "sample_days": 8
+      "avg": -140.11111111111111,
+      "sample_days": 9
     },
     {
       "provider_id": "gmo_click",
       "name": "GMOクリック証券",
-      "avg": -141.44444444444446,
+      "avg": -141.11111111111111,
       "sample_days": 9
+    },
+    {
+      "provider_id": "sbi",
+      "name": "SBI FXトレード",
+      "avg": -141.42857142857142,
+      "sample_days": 7
     },
     {
       "provider_id": "traders_min",
@@ -111,32 +111,32 @@
     {
       "provider_id": "gmo",
       "name": "GMO外貨",
-      "avg": -150.77777777777777,
+      "avg": -150.88888888888889,
       "sample_days": 9
     },
     {
       "provider_id": "gaitame",
       "name": "外為どっとコム",
-      "avg": -162.9,
-      "sample_days": 10
+      "avg": -164.25,
+      "sample_days": 8
     },
     {
       "provider_id": "hirose",
       "name": "ヒロセ通商",
-      "avg": -176.2,
-      "sample_days": 10
+      "avg": -176.88888888888889,
+      "sample_days": 9
     },
     {
       "provider_id": "jfx",
       "name": "JFX",
-      "avg": -176.2,
-      "sample_days": 10
+      "avg": -176.88888888888889,
+      "sample_days": 9
     },
     {
       "provider_id": "invast",
       "name": "トライオートFX",
-      "avg": -225.8,
-      "sample_days": 10
+      "avg": -227,
+      "sample_days": 8
     }
   ]
 }

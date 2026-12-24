@@ -2291,12 +2291,23 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-22,traders_min,USD/JPY,みんなのFX,1.0,140.0,-140.0,None,success,2026/12/22
 2026-12-23,central_tanshi,USD/JPY,セントラル短資FX,1.0,0.0,0.0,None,error,2026/12/23
 2026-12-23,dmm,USD/JPY,DMM FX,1.0,137.0,-140.0,None,success,2026/12/23
-2026-12-23,gaitame,USD/JPY,外為どっとコム,4.0,None,None,None,pending,2026/12/22
+2026-12-23,gaitame,USD/JPY,外為どっとコム,None,None,None,None,success,2026/12/23
 2026-12-23,gmo,USD/JPY,GMO外貨,None,None,None,None,success,2026/12/23
 2026-12-23,gmo_click,USD/JPY,GMOクリック証券,None,None,None,None,success,2026/12/23
 2026-12-23,hirose,USD/JPY,ヒロセ通商,1.0,136.0,-166.0,None,success,2026/12/23
-2026-12-23,invast,USD/JPY,トライオートFX,4.0,None,None,None,pending,2026/12/22
+2026-12-23,invast,USD/JPY,トライオートFX,None,None,None,None,success,2026/12/23
 2026-12-23,jfx,USD/JPY,JFX,1.0,136.0,-166.0,None,success,2026/12/23
 2026-12-23,sbi,USD/JPY,SBI FXトレード,1.0,134.0,-142.0,12月28日,success,2026/12/23
 2026-12-23,traders_light,USD/JPY,LIGHT FX,None,None,None,None,success,2026/12/23
 2026-12-23,traders_min,USD/JPY,みんなのFX,None,None,None,None,success,2026/12/23
+2026-12-24,central_tanshi,USD/JPY,セントラル短資FX,1.0,140.0,-140.0,12/25,success,2026/12/24
+2026-12-24,dmm,USD/JPY,DMM FX,None,None,None,None,success,2026/12/24
+2026-12-24,gaitame,USD/JPY,外為どっとコム,1.0,None,None,None,error,None
+2026-12-24,gmo,USD/JPY,GMO外貨,1.0,151.0,-151.0,None,success,2026/12/24
+2026-12-24,gmo_click,USD/JPY,GMOクリック証券,1.0,135.0,-135.0,None,success,2026/12/24
+2026-12-24,hirose,USD/JPY,ヒロセ通商,None,None,None,None,success,2026/12/24
+2026-12-24,invast,USD/JPY,トライオートFX,1.0,None,None,None,pending,2026/12/23
+2026-12-24,jfx,USD/JPY,JFX,None,None,None,None,success,2026/12/24
+2026-12-24,sbi,USD/JPY,SBI FXトレード,None,None,None,12月28日,success,2026/12/24
+2026-12-24,traders_light,USD/JPY,LIGHT FX,1.0,141.0,-141.0,None,success,2026/12/24
+2026-12-24,traders_min,USD/JPY,みんなのFX,1.0,140.0,-140.0,None,success,2026/12/24
