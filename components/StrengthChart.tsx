@@ -7,7 +7,7 @@ import { StrengthToday } from '@/components/StrengthToday';
 import { COLORS, DISPLAY_CODES } from '@/components/strengthStyle';
 import { provisionalPoint, type StrengthLive } from '@/lib/strengthLive';
 import { useLiveTicker } from '@/hooks/useLiveTicker';
-import { CURRENCY_LABELS, REFERENCE_NOTE_COMMON, referenceNotes, priceProxyNotes } from '@/lib/strengthCurrencies';
+import { CURRENCY_LABELS, meanLabel, REFERENCE_NOTE_COMMON, referenceNotes, priceProxyNotes } from '@/lib/strengthCurrencies';
 import {
   allSeriesCodes, effectiveHidden, nextHidden,
   loadHidden, presetHidden, saveHidden, strengthView, toggleHidden, type SelectionPreset,
@@ -21,6 +21,8 @@ export type StrengthPeriod = {
   insufficient: string[];
   /** 通貨ではない参照系列のコード。バスケットの平均計算には入っていない */
   references?: string[];
+  /** 平均の重み (通貨ごとの世界の取引量)。古いデータには無い */
+  weights?: Record<string, number>;
   requested_from: string;
   /** 要求した窓がデータ開始より前まで遡っている (タブ名より実期間が短い) */
   data_limited: boolean;
@@ -398,7 +400,7 @@ export const StrengthChart: React.FC<Props> = ({ data }) => {
       <p className="strength-note">
         各通貨を1万通貨（ハンガリーフォリントは10万通貨）ぶん、レバレッジ1倍で買って
         持ち続けた場合の損益を、為替の値動きとスワップの両方を含めて指数にしています。
-        グラフに載せている通貨（凡例で隠した通貨も含む）の平均が1.0になるよう揃えているため、日本円も上下します。
+        グラフに載せている通貨（凡例で隠した通貨も含む）の{meanLabel(p.weights)}が1.0になるよう揃えているため、日本円も上下します。
         凡例で線を隠しても揃え直しはしないので、残した線の値は変わりません。
         円はスワップを受け取れないので、円の線が下がるほど他通貨が優位という読み方になります。
       </p>

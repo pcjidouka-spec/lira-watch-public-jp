@@ -5,7 +5,7 @@ import Head from 'next/head';
 import Link from 'next/link';
 import type { GetStaticProps } from 'next';
 import { StrengthChart, StrengthData } from '@/components/StrengthChart';
-import { strengthCurrencies, strengthCurrencyNames } from '@/lib/strengthCurrencies';
+import { meanLabel, strengthCurrencies, strengthCurrencyNames } from '@/lib/strengthCurrencies';
 
 interface Props {
   data: StrengthData | null;
@@ -62,7 +62,7 @@ export default function StrengthPage({ data }: Props) {
                   スワップの受け取りも含んだ数字です。
                 </li>
                 <li>
-                  グラフに載せている通貨（凡例で隠した通貨も含む）の平均が1.0になるよう揃えているので、
+                  グラフに載せている通貨（凡例で隠した通貨も含む）の{meanLabel(data?.periods['1w']?.weights)}が1.0になるよう揃えているので、
                   <strong>日本円も上下します</strong>。円の線が下がっている期間は、
                   他の通貨を持っていたほうが有利だったという意味です。
                 </li>

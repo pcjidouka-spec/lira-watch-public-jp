@@ -6,7 +6,7 @@
  * 対象の通貨は strength.json の live.series (上流の Python が決めたもの) だけから取り、
  * ここに通貨と銘柄の一覧を写さない。
  */
-import { tradingDate, type LivePeriod } from '@/lib/strengthLive';
+import { basketMean, tradingDate, type LivePeriod } from '@/lib/strengthLive';
 
 export const MAX_SYMBOLS = 12;
 const SYMBOL_RE = /^[A-Z]{3}_JPY$/;
@@ -90,12 +90,12 @@ export function parseIntradayResponse(json: unknown, symbols: readonly string[])
 /**
  * 点の列 (REQ-TODAY-005)。先頭は最初の足の開始時刻で全通貨 1.0。
  * 各点: 通貨ごとに 終値 ÷ その通貨の最初の足の始値 (足が無い時刻は直前の終値、最初の足より前は 1.0)、
- * 円は 1.0。それを円を含む全通貨の算術平均で割る。スワップは足さない。
+ * 円は 1.0。それを円を含む全通貨の加重平均 (weights = 取引量) で割る。スワップは足さない。
  * 点の時刻は足の終わり。まだ終わっていない足はサーバーの時刻 (分で切り捨て) に置く。
  * どれか 1 つの銘柄の足が無ければ null (REQ-TODAY-006)。
  */
 export function buildIntraday(
-  d: IntradayData, members: Record<string, string>, base: string,
+  d: IntradayData, members: Record<string, string>, base: string, weights?: Record<string, number>,
 ): IntradayPoint[] | null {
   const codes = Object.keys(members).filter((c) => c !== base);
   if (codes.length === 0) return null;
@@ -118,7 +118,7 @@ export function buildIntraday(
       cursor[c] = i;
       raw[c] = i < 0 ? 1 : bars[i].close / bars[0].open;
     }
-    const m = all.reduce((s, c) => s + raw[c], 0) / all.length;
+    const m = basketMean(raw, weights);
     const values: Record<string, number> = {};
     for (const c of all) values[c] = raw[c] / m;
     points.push({ ms: Math.min(t + BAR_MS, Math.max(cap, t)), values });

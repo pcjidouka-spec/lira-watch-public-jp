@@ -135,6 +135,17 @@ describe('buildIntraday (REQ-TODAY-005)', () => {
     expect(pts[1].values.TRY).toBeCloseTo(0.95 / m, 12);
   });
 
+  it('weights があれば加重平均で割る', () => {
+    const d = data({
+      USD_JPY: [{ t: T0, open: 100, close: 102 }],
+      TRY_JPY: [{ t: T0, open: 4, close: 3.8 }],
+    }, T0 + 10 * 60_000);
+    const v = buildIntraday(d, members, 'JPY', { JPY: 20, USD: 79, TRY: 1, EUR: 50 })![1].values;
+    const m = (20 * 1 + 79 * 1.02 + 1 * 0.95) / 100;
+    expect(v.JPY).toBeCloseTo(1 / m, 12);
+    expect(v.TRY).toBeCloseTo(0.95 / m, 12);
+  });
+
   it('足が無い時刻は直前の終値で埋め、最初の足より前は 1.0', () => {
     const d = data({
       USD_JPY: [{ t: T0, open: 100, close: 101 }, { t: T0 + M5, open: 101, close: 103 }],

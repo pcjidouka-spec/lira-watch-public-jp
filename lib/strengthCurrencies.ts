@@ -111,3 +111,8 @@ export function strengthCurrencies(data: StrengthCurrencySource): string[] {
 export function strengthCurrencyNames(codes: string[]): string[] {
   return codes.map((c) => CURRENCY_LABELS[c] ?? c);
 }
+
+/** 注記に出す平均の呼び方。weights の無い古いデータは単純平均で作られている */
+export function meanLabel(weights?: Record<string, number>): string {
+  return weights ? '加重平均（重みは国際決済銀行 BIS の 2025 年調査による通貨別の取引量）' : '平均';
+}

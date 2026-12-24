@@ -41,8 +41,25 @@ export type StrengthLive = {
 export type LivePeriod = {
   series: Record<string, (number | null)[]>;
   references?: string[];
+  /** 平均の重み (通貨ごとの世界の取引量)。上流が series の計算に使った値。古いデータには無い */
+  weights?: Record<string, number>;
   live?: StrengthLive;
 };
+
+/**
+ * values の通貨だけで取った加重平均。weights の無い (重みを足す前に作られた) データは単純平均で
+ * 割られているので、続きの点も単純平均で割る。
+ */
+export function basketMean(values: Record<string, number>, weights?: Record<string, number>): number {
+  let sum = 0;
+  let total = 0;
+  for (const [c, v] of Object.entries(values)) {
+    const w = weights ? weights[c] : 1;
+    sum += w * v;
+    total += w;
+  }
+  return sum / total;
+}
 
 const MAX_AGE_MS = 10 * 60_000;
 const MAX_FUTURE_MS = 60_000;
@@ -106,7 +123,7 @@ export function requiredSymbols(live: StrengthLive): string[] {
 }
 
 /**
- * 暫定の点の値。円を含む参加通貨の平均で割る (参照系列は割らない)。
+ * 暫定の点の値。円を含む参加通貨の加重平均で割る (参照系列は割らない)。
  * 必要な銘柄のレートが欠けていれば null。
  */
 export function computeProvisional(
@@ -119,11 +136,11 @@ export function computeProvisional(
   const refs = new Set(period.references ?? []);
   const members = Object.keys(period.series).filter((c) => !refs.has(c));
   const raw: Record<string, number | null> = {};
-  const basket: number[] = [];
+  const basket: Record<string, number> = {};
   for (const c of members) {
     if (c === base) {
       raw[c] = 1.0;
-      basket.push(1.0);
+      basket[c] = 1.0;
       continue;
     }
     const e = live.series[c];
@@ -148,9 +165,9 @@ export function computeProvisional(
       }
     }
     raw[c] = v;
-    basket.push(v ?? e.level);
+    basket[c] = v ?? e.level;
   }
-  const mean = basket.length ? basket.reduce((a, b) => a + b, 0) / basket.length : null;
+  const mean = Object.keys(basket).length ? basketMean(basket, period.weights) : null;
 
   const out: Record<string, number | null> = {};
   for (const c of members) {

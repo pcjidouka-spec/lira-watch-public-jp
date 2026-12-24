@@ -6,7 +6,7 @@ import { CurrencyFlag } from '@/components/CurrencyFlag';
 import { COLORS, DISPLAY_CODES } from '@/components/strengthStyle';
 import type { StrengthData } from '@/components/StrengthChart';
 import { useIntraday } from '@/hooks/useIntraday';
-import { CURRENCY_LABELS } from '@/lib/strengthCurrencies';
+import { CURRENCY_LABELS, meanLabel } from '@/lib/strengthCurrencies';
 import { buildIntraday, fmtJstHm, intradayHeading, intradayMembers } from '@/lib/strengthIntraday';
 import { effectiveHidden, presetHidden, strengthView, toggleHidden } from '@/lib/strengthSelection';
 
@@ -28,9 +28,10 @@ export const StrengthToday: React.FC<Props> = ({ data, stored, allCodes, changeH
   const members = useMemo(() => intradayMembers(data.periods['1w'], data.base), [data]);
   const symbols = useMemo(() => Object.values(members), [members]);
   const { data: raw, loading } = useIntraday(symbols);
+  const weights = data.periods['1w']?.weights;
   const points = useMemo(
-    () => (raw ? buildIntraday(raw, members, data.base) : null),
-    [raw, members, data.base],
+    () => (raw ? buildIntraday(raw, members, data.base, weights) : null),
+    [raw, members, data.base, weights],
   );
 
   const codes = useMemo(() => [data.base, ...Object.keys(members)], [data.base, members]);
@@ -140,7 +141,7 @@ export const StrengthToday: React.FC<Props> = ({ data, stored, allCodes, changeH
       <p className="strength-note">{NOTE}</p>
       <p className="strength-note">
         価格は GMO コインの 5 分足（BID）で、取引日の最初の 5 分足の始値を 1.0 にしています。
-        グラフに載せている通貨（凡例で隠した通貨も含む）の平均が 1.0 になるよう揃えているため、日本円も上下します。
+        グラフに載せている通貨（凡例で隠した通貨も含む）の{meanLabel(weights)}が 1.0 になるよう揃えているため、日本円も上下します。
       </p>
     </>
   );
