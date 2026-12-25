@@ -1131,6 +1131,15 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-24,sbi,USD/CHF,SBI FXトレード,1,191.0,-196.0,,success,
 2026-12-24,traders_light,USD/CHF,LIGHT FX,1,,,,pending,2026/12/23
 2026-12-24,traders_min,USD/CHF,みんなのFX,1,,,,pending,2026/12/23
-2026-12-24,ig,USD/CHF,IG証券,,,,,pending,
+2026-12-24,ig,USD/CHF,IG証券,1.0,168.31,-230.03,,success,2026/12/24
 2026-12-24,gmo_click,USD/CHF,GMOクリック証券,1.0,,,,success,
 2026-12-24,gmo,USD/CHF,GMO外貨,1.0,,,,success,
+2026-12-25,gaitame,USD/CHF,外為どっとコム,1,,,,pending,2026/12/23
+2026-12-25,hirose,USD/CHF,ヒロセ通商,1.0,,,,error,
+2026-12-25,jfx,USD/CHF,JFX,1.0,,,,success,
+2026-12-25,invast,USD/CHF,トライオートFX,1,,,,pending,2026/12/23
+2026-12-25,traders_light,USD/CHF,LIGHT FX,1,176.45,-176.46,,success,
+2026-12-25,traders_min,USD/CHF,みんなのFX,1,176.45,-176.46,,success,
+2026-12-25,gmo_click,USD/CHF,GMOクリック証券,1,177.0,-177.0,,success,
+2026-12-25,gmo,USD/CHF,GMO外貨,1,127.0,-127.0,,success,
+2026-12-25,ig,USD/CHF,IG証券,,,,,pending,

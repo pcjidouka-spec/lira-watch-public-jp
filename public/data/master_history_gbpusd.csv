@@ -1366,3 +1366,8 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-24,jfx,GBP/USD,JFX,1,-8.0,1.0,,success,2026/12/24
 2026-12-24,gaitame,GBP/USD,外為どっとコム,1,,,,pending,2026/12/23
 2026-12-24,gmo_click,GBP/USD,GMOクリック証券,1.0,,,,success,
+2026-12-25,gmo_click,GBP/USD,GMOクリック証券,1.0,,,,success,
+2026-12-25,invast,GBP/USD,トライオートFX,1,,,,pending,2026/12/23
+2026-12-25,hirose,GBP/USD,ヒロセ通商,1.0,,,,success,2026/12/25
+2026-12-25,jfx,GBP/USD,JFX,1.0,,,,success,2026/12/25
+2026-12-25,gaitame,GBP/USD,外為どっとコム,1.0,,,,error,

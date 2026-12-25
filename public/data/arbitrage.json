@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-25 06:06:27",
+  "generated_at": "2026-12-26 06:07:24",
   "leverage": 10,
   "threshold_pct": 20.0,
   "rate_stale": false,
-  "rate_as_of": "2026-12-25",
+  "rate_as_of": "2026-12-26",
   "baseline": false,
   "excluded_providers": [
     "saxo"
   ],
   "excluded_pairs": [
     {
-      "pair": "MXN/JPY",
-      "reason": "G5: MXN/JPY で前回採用した買側 gmo の買スワップが欠損"
+      "pair": "HUF/JPY",
+      "reason": "G5: HUF/JPY の脚数が 7 -> 5 に減少"
     },
     {
-      "pair": "GBP/USD",
-      "reason": "G4: GBP/USD central_tanshi のbuyが前回比 60% 変動 (-8.08 -> -12.9)。キャンペーンや金利改定なら翌日から自動的に通ります"
+      "pair": "PLN/JPY",
+      "reason": "G5: PLN/JPY の脚数が 8 -> 5 に減少"
     }
   ],
   "top": [
@@ -26,54 +26,40 @@
         "provider_id": "gmo_click",
         "name": "GMOクリック証券",
         "swap": 29.0,
-        "as_of": "2026-12-24",
-        "actual_date": "2026-12-24"
+        "as_of": "2026-12-25",
+        "actual_date": "2026-12-25"
       },
       "sell": {
         "provider_id": "click365_okasan",
         "name": "クリック365",
-        "swap": -23.5,
-        "as_of": "2026-12-22",
-        "actual_date": "2026-12-22"
+        "swap": -19.0,
+        "as_of": "2026-12-24",
+        "actual_date": "2026-12-24"
       },
-      "arb_per_day": 5.5,
-      "notional_2leg": 62759,
-      "capital": 6275.9,
-      "annual_pct": 32.0,
+      "arb_per_day": 10.0,
+      "notional_2leg": 62738,
+      "capital": 6273.8,
+      "annual_pct": 58.2,
       "meets_threshold": true,
       "history": {
         "recent": {
           "days": 20,
           "min_pct": 12.8,
           "max_pct": 58.2,
-          "avg_pct": 31.6,
-          "median_pct": 29.1
+          "avg_pct": 33.3,
+          "median_pct": 30.1
         },
         "all": {
-          "days": 224,
+          "days": 225,
           "min_pct": 1.9,
-          "max_pct": 186.1,
-          "avg_pct": 23.7,
-          "median_pct": 18.6
+          "max_pct": 186.2,
+          "avg_pct": 23.9,
+          "median_pct": 19.2
         },
         "first_date": "2025-12-01",
-        "last_date": "2026-12-24",
-        "step_count": 81,
+        "last_date": "2026-12-25",
+        "step_count": 83,
         "steps": [
-          {
-            "date": "2026-11-26",
-            "side": "buy",
-            "provider_id": "traders_min_light",
-            "name": "みんなのFX（LIGHT）",
-            "change_pct": -10.3
-          },
-          {
-            "date": "2026-12-03",
-            "side": "buy",
-            "provider_id": "gmo",
-            "name": "GMO外貨",
-            "change_pct": -10.7
-          },
           {
             "date": "2026-12-04",
             "side": "buy",
@@ -94,14 +80,28 @@
             "provider_id": "click365_okasan",
             "name": "クリック365",
             "change_pct": 23.7
+          },
+          {
+            "date": "2026-12-24",
+            "side": "sell",
+            "provider_id": "click365_okasan",
+            "name": "クリック365",
+            "change_pct": -19.1
+          },
+          {
+            "date": "2026-12-25",
+            "side": "sell",
+            "provider_id": "traders_light",
+            "name": "LIGHT FX",
+            "change_pct": 21.1
           }
         ],
         "last_step": {
-          "date": "2026-12-22",
+          "date": "2026-12-25",
           "side": "sell",
-          "provider_id": "click365_okasan",
-          "name": "クリック365",
-          "change_pct": 23.7
+          "provider_id": "traders_light",
+          "name": "LIGHT FX",
+          "change_pct": 21.1
         },
         "quiet_median_pct": 0.0
       },
@@ -117,108 +117,13 @@
     },
     {
       "rank": 2,
-      "pair": "HUF/JPY",
-      "buy": {
-        "provider_id": "gmo_click",
-        "name": "GMOクリック証券",
-        "swap": 1.2,
-        "as_of": "2026-12-22",
-        "actual_date": "2026-12-22"
-      },
-      "sell": {
-        "provider_id": "central_tanshi",
-        "name": "セントラル短資FX",
-        "swap": -0.6,
-        "as_of": "2026-12-22",
-        "actual_date": "2026-12-22"
-      },
-      "arb_per_day": 0.6,
-      "notional_2leg": 9423,
-      "capital": 942.3,
-      "annual_pct": 23.2,
-      "meets_threshold": true,
-      "history": {
-        "recent": {
-          "days": 20,
-          "min_pct": 23.2,
-          "max_pct": 23.2,
-          "avg_pct": 23.2,
-          "median_pct": 23.2
-        },
-        "all": {
-          "days": 155,
-          "min_pct": 15.5,
-          "max_pct": 62.0,
-          "avg_pct": 28.4,
-          "median_pct": 27.1
-        },
-        "first_date": "2026-04-10",
-        "last_date": "2026-12-22",
-        "step_count": 34,
-        "steps": [
-          {
-            "date": "2026-10-23",
-            "side": "sell",
-            "provider_id": "traders_light_light",
-            "name": "LIGHT FX（LIGHT）",
-            "change_pct": -25.0
-          },
-          {
-            "date": "2026-10-30",
-            "side": "buy",
-            "provider_id": "gmo_click",
-            "name": "GMOクリック証券",
-            "change_pct": -8.3
-          },
-          {
-            "date": "2026-11-03",
-            "side": "buy",
-            "provider_id": "invast",
-            "name": "トライオートFX",
-            "change_pct": 9.1
-          },
-          {
-            "date": "2026-11-13",
-            "side": "buy",
-            "provider_id": "invast",
-            "name": "トライオートFX",
-            "change_pct": 8.3
-          },
-          {
-            "date": "2026-11-17",
-            "side": "buy",
-            "provider_id": "gmo_click",
-            "name": "GMOクリック証券",
-            "change_pct": -7.7
-          }
-        ],
-        "last_step": {
-          "date": "2026-11-17",
-          "side": "buy",
-          "provider_id": "gmo_click",
-          "name": "GMOクリック証券",
-          "change_pct": -7.7
-        },
-        "quiet_median_pct": 0.0
-      },
-      "spread": {
-        "available": true,
-        "cost_jpy": 110.0,
-        "days": 183.3,
-        "missing": [],
-        "has_manual": false,
-        "manual_as_of": null
-      }
-    },
-    {
-      "rank": 3,
       "pair": "ZAR/JPY",
       "buy": {
         "provider_id": "gmo_click",
         "name": "GMOクリック証券",
         "swap": 17.0,
-        "as_of": "2026-12-23",
-        "actual_date": "2026-12-23"
+        "as_of": "2026-12-25",
+        "actual_date": "2026-12-25"
       },
       "sell": {
         "provider_id": "sbi",
@@ -228,36 +133,29 @@
         "actual_date": "2026-12-24"
       },
       "arb_per_day": 7.0,
-      "notional_2leg": 181911,
-      "capital": 18191.1,
+      "notional_2leg": 182542,
+      "capital": 18254.2,
       "annual_pct": 14.0,
       "meets_threshold": false,
       "history": {
         "recent": {
           "days": 20,
           "min_pct": 6.0,
-          "max_pct": 12.0,
-          "avg_pct": 8.8,
+          "max_pct": 13.8,
+          "avg_pct": 9.2,
           "median_pct": 8.0
         },
         "all": {
-          "days": 102,
+          "days": 103,
           "min_pct": 1.0,
           "max_pct": 14.2,
-          "avg_pct": 7.9,
+          "avg_pct": 8.0,
           "median_pct": 8.0
         },
         "first_date": "2026-07-16",
-        "last_date": "2026-12-23",
-        "step_count": 48,
+        "last_date": "2026-12-25",
+        "step_count": 49,
         "steps": [
-          {
-            "date": "2026-12-17",
-            "side": "buy",
-            "provider_id": "central_tanshi",
-            "name": "セントラル短資FX",
-            "change_pct": -11.2
-          },
           {
             "date": "2026-12-17",
             "side": "sell",
@@ -285,14 +183,21 @@
             "provider_id": "sbi",
             "name": "SBI FXトレード",
             "change_pct": -7.7
+          },
+          {
+            "date": "2026-12-25",
+            "side": "sell",
+            "provider_id": "traders_light",
+            "name": "LIGHT FX",
+            "change_pct": -15.8
           }
         ],
         "last_step": {
-          "date": "2026-12-22",
+          "date": "2026-12-25",
           "side": "sell",
-          "provider_id": "sbi",
-          "name": "SBI FXトレード",
-          "change_pct": -7.7
+          "provider_id": "traders_light",
+          "name": "LIGHT FX",
+          "change_pct": -15.8
         },
         "quiet_median_pct": 0.0
       },
@@ -306,41 +211,137 @@
       }
     },
     {
+      "rank": 3,
+      "pair": "MXN/JPY",
+      "buy": {
+        "provider_id": "gmo",
+        "name": "GMO外貨",
+        "swap": 16.0,
+        "as_of": "2026-12-25",
+        "actual_date": "2026-12-25"
+      },
+      "sell": {
+        "provider_id": "traders_light",
+        "name": "LIGHT FX",
+        "swap": -10.1,
+        "as_of": "2026-12-25",
+        "actual_date": "2026-12-25"
+      },
+      "arb_per_day": 5.9,
+      "notional_2leg": 162901,
+      "capital": 16290.1,
+      "annual_pct": 13.2,
+      "meets_threshold": false,
+      "history": {
+        "recent": {
+          "days": 20,
+          "min_pct": 8.7,
+          "max_pct": 13.2,
+          "avg_pct": 10.5,
+          "median_pct": 10.2
+        },
+        "all": {
+          "days": 193,
+          "min_pct": 0.9,
+          "max_pct": 13.2,
+          "avg_pct": 4.7,
+          "median_pct": 3.1
+        },
+        "first_date": "2026-02-16",
+        "last_date": "2026-12-25",
+        "step_count": 35,
+        "steps": [
+          {
+            "date": "2026-12-17",
+            "side": "sell",
+            "provider_id": "click365_okasan",
+            "name": "クリック365",
+            "change_pct": -5.3
+          },
+          {
+            "date": "2026-12-18",
+            "side": "buy",
+            "provider_id": "gmo_click",
+            "name": "GMOクリック証券",
+            "change_pct": -9.7
+          },
+          {
+            "date": "2026-12-21",
+            "side": "buy",
+            "provider_id": "gmo",
+            "name": "GMO外貨",
+            "change_pct": 14.3
+          },
+          {
+            "date": "2026-12-22",
+            "side": "buy",
+            "provider_id": "gmo_click",
+            "name": "GMOクリック証券",
+            "change_pct": -12.5
+          },
+          {
+            "date": "2026-12-25",
+            "side": "buy",
+            "provider_id": "gmo",
+            "name": "GMO外貨",
+            "change_pct": 14.3
+          }
+        ],
+        "last_step": {
+          "date": "2026-12-25",
+          "side": "buy",
+          "provider_id": "gmo",
+          "name": "GMO外貨",
+          "change_pct": 14.3
+        },
+        "quiet_median_pct": 0.0
+      },
+      "spread": {
+        "available": false,
+        "missing": [
+          {
+            "side": "sell",
+            "provider_id": "traders_light"
+          }
+        ]
+      }
+    },
+    {
       "rank": 4,
       "pair": "CHF/TRY",
       "buy": {
         "provider_id": "traders_min",
         "name": "みんなのFX",
-        "swap": -1569.75,
-        "as_of": "2026-12-23",
+        "swap": -1499.73,
+        "as_of": "2026-12-25",
         "actual_date": null
       },
       "sell": {
-        "provider_id": "ig",
-        "name": "IG証券",
-        "swap": 1653.52,
-        "as_of": "2026-12-23",
-        "actual_date": "2026-12-23"
+        "provider_id": "hirose",
+        "name": "ヒロセ通商",
+        "swap": 1611.4,
+        "as_of": "2026-12-24",
+        "actual_date": null
       },
-      "arb_per_day": 83.77,
-      "notional_2leg": 3736921,
-      "capital": 373692.1,
-      "annual_pct": 8.2,
+      "arb_per_day": 111.67,
+      "notional_2leg": 3750938,
+      "capital": 375093.8,
+      "annual_pct": 10.9,
       "meets_threshold": false,
       "history": {
         "recent": {
           "days": 20,
           "min_pct": 3.2,
-          "max_pct": 78.8,
-          "avg_pct": 21.5,
+          "max_pct": 78.5,
+          "avg_pct": 21.4,
           "median_pct": 10.7
         },
         "all": {
           "days": 105,
           "min_pct": 0.5,
-          "max_pct": 83.0,
-          "avg_pct": 35.8,
-          "median_pct": 31.3
+          "max_pct": 82.7,
+          "avg_pct": 35.7,
+          "median_pct": 31.2
         },
         "first_date": "2026-07-22",
         "last_date": "2026-12-23",
@@ -396,7 +397,7 @@
         "missing": [
           {
             "side": "sell",
-            "provider_id": "ig"
+            "provider_id": "hirose"
           }
         ]
       }
@@ -408,8 +409,8 @@
         "provider_id": "gmo",
         "name": "GMO外貨",
         "swap": -43.0,
-        "as_of": "2026-12-23",
-        "actual_date": "2026-12-23"
+        "as_of": "2026-12-25",
+        "actual_date": "2026-12-25"
       },
       "sell": {
         "provider_id": "click365_okasan",
@@ -419,43 +420,29 @@
         "actual_date": "2026-12-23"
       },
       "arb_per_day": 38.0,
-      "notional_2leg": 3736921,
-      "capital": 373692.1,
+      "notional_2leg": 3750938,
+      "capital": 375093.8,
       "annual_pct": 3.7,
       "meets_threshold": false,
       "history": {
         "recent": {
           "days": 20,
-          "min_pct": 2.0,
+          "min_pct": 1.8,
           "max_pct": 3.7,
-          "avg_pct": 2.5,
+          "avg_pct": 2.4,
           "median_pct": 2.3
         },
         "all": {
-          "days": 98,
+          "days": 99,
           "min_pct": 1.4,
           "max_pct": 4.9,
-          "avg_pct": 3.1,
+          "avg_pct": 3.0,
           "median_pct": 3.0
         },
         "first_date": "2026-08-03",
-        "last_date": "2026-12-24",
-        "step_count": 51,
+        "last_date": "2026-12-25",
+        "step_count": 53,
         "steps": [
-          {
-            "date": "2026-12-15",
-            "side": "sell",
-            "provider_id": "click365_okasan",
-            "name": "クリック365",
-            "change_pct": -8.3
-          },
-          {
-            "date": "2026-12-17",
-            "side": "sell",
-            "provider_id": "click365_okasan",
-            "name": "クリック365",
-            "change_pct": 7.5
-          },
           {
             "date": "2026-12-22",
             "side": "sell",
@@ -476,14 +463,28 @@
             "provider_id": "sbi",
             "name": "SBI FXトレード",
             "change_pct": -9.9
+          },
+          {
+            "date": "2026-12-25",
+            "side": "buy",
+            "provider_id": "gmo",
+            "name": "GMO外貨",
+            "change_pct": -12.2
+          },
+          {
+            "date": "2026-12-25",
+            "side": "sell",
+            "provider_id": "gmo_click",
+            "name": "GMOクリック証券",
+            "change_pct": -16.4
           }
         ],
         "last_step": {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "side": "sell",
-          "provider_id": "sbi",
-          "name": "SBI FXトレード",
-          "change_pct": -9.9
+          "provider_id": "gmo_click",
+          "name": "GMOクリック証券",
+          "change_pct": -16.4
         },
         "quiet_median_pct": 0.0
       },

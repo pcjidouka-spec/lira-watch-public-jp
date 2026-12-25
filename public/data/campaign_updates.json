@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:00:21.436429",
+  "updated_at": "2026-12-26T04:00:20.950393",
   "providers": {
     "gmo_click": {
       "has_new": true,
@@ -18,8 +18,8 @@
       "updated_at": "2026-12-01T12:00:30.188574"
     },
     "invast": {
-      "has_new": false,
-      "updated_at": "2026-12-01T12:00:40.032475"
+      "has_new": true,
+      "updated_at": "2026-12-26T04:00:16.649655"
     },
     "traders_min": {
       "has_new": false,
@@ -39,7 +39,7 @@
     },
     "gaitame": {
       "has_new": true,
-      "updated_at": "2026-12-25T04:00:17.444166"
+      "updated_at": "2026-12-26T04:00:17.680057"
     },
     "click365_okasan": {
       "has_new": false,
