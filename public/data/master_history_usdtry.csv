@@ -486,7 +486,7 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-24,hirose,USD/TRY,ヒロセ通商,4,-1392.4,1204.67,,success,
 2026-12-24,jfx,USD/TRY,JFX,4,-1392.25,1204.5,,success,2026/12/24
 2026-12-24,ig,USD/TRY,IG証券,4.0,-1224.79,1173.86,,success,2026/12/24
-2026-12-25,gaitame,USD/TRY,外為どっとコム,1,-1349.0,1161.0,,success,
 2026-12-25,ig,USD/TRY,IG証券,,,,,pending,
+2026-12-25,gaitame,USD/TRY,外為どっとコム,1,-1349.0,1161.0,,success,
 2026-12-25,hirose,USD/TRY,ヒロセ通商,1,-1363.3,1175.3,,success,
-2026-12-25,jfx,USD/TRY,JFX,4.0,,,,success,
+2026-12-25,jfx,USD/TRY,JFX,1.0,,,,success,
