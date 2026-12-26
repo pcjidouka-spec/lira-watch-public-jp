@@ -2,7 +2,7 @@
   "currency_pair": "MXN/JPY",
   "target_date": "2026-12-25",
   "period_label": "直近約2週間",
-  "generated_at": "2026-12-25T21:18:53.532Z",
+  "generated_at": "2026-12-26T20:38:55.901Z",
   "buy_ranking": [
     {
       "provider_id": "gmo",
@@ -85,8 +85,8 @@
     {
       "provider_id": "gaitame",
       "name": "外為どっとコム",
-      "avg": 10.384615384615385,
-      "sample_days": 13
+      "avg": 10.357142857142858,
+      "sample_days": 14
     },
     {
       "provider_id": "matsui",
@@ -153,8 +153,8 @@
     {
       "provider_id": "gaitame",
       "name": "外為どっとコム",
-      "avg": -15.384615384615385,
-      "sample_days": 13
+      "avg": -15.357142857142858,
+      "sample_days": 14
     },
     {
       "provider_id": "hirose",

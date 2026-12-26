@@ -1251,7 +1251,6 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-25,central_tanshi,CHF/JPY,セントラル短資FX,1.0,-70.0,60.0,12/28,success,2026/12/25
 2026-12-25,click365_okasan,CHF/JPY,クリック365,1.0,None,None,None,pending,2026/12/24
 2026-12-25,dmm,CHF/JPY,DMM FX,None,None,None,None,success,2026/12/25
-2026-12-25,gaitame,CHF/JPY,外為どっとコム,1.0,None,None,None,error,None
 2026-12-25,gmo,CHF/JPY,GMO外貨,1.0,-43.0,43.0,None,success,2026/12/25
 2026-12-25,gmo_click,CHF/JPY,GMOクリック証券,1.0,-61.0,61.0,None,success,2026/12/25
 2026-12-25,hirose,CHF/JPY,ヒロセ通商,None,None,None,None,success,2026/12/25
@@ -1262,3 +1261,4 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-25,sony,CHF/JPY,ソニーバンクFX,1.0,None,None,None,pending,2026/12/23
 2026-12-25,traders_light,CHF/JPY,LIGHT FX,1.0,-55.0,55.0,None,success,2026/12/25
 2026-12-25,traders_min,CHF/JPY,みんなのFX,1.0,-55.0,55.0,None,success,2026/12/25
+2026-12-25,gaitame,CHF/JPY,外為どっとコム,1.0,-50.0,30.0,None,success,2026/12/25

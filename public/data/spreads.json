@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-27",
   "pairs": {
     "EUR/USD": {
       "central_tanshi": {
@@ -17,25 +17,17 @@
         "source": "https://fx.dmm.com/fx/aboutfx/spread/"
       },
       "gaitame": {
-        "spread": 0.3,
+        "spread": 0.4,
         "unit": "pips",
         "mode": "fixed",
         "condition": "9-3時",
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo": {
-        "spread": 0.1,
-        "unit": "pips",
-        "mode": "fixed",
-        "condition": "〜1万通貨/8-3時",
-        "source": "https://www.gaikaex.com/gaikaex/spread/"
+        "mode": "unavailable"
       },
       "gmo_click": {
-        "spread": 0.3,
-        "unit": "pips",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       },
       "hirose": {
         "spread": 0.3,
@@ -44,11 +36,7 @@
         "source": "https://hirose-fx.co.jp/spread/"
       },
       "invast": {
-        "spread": 0.3,
-        "unit": "pips",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://www.invast.jp/triauto/spread/"
+        "mode": "unavailable"
       },
       "jfx": {
         "spread": 0.3,
@@ -67,7 +55,11 @@
         "source": "https://www.sbifxt.co.jp/service/detailedspread.html"
       },
       "traders_light": {
-        "mode": "unavailable"
+        "spread": 0.3,
+        "unit": "pips",
+        "mode": "fixed",
+        "condition": "8-5時",
+        "source": "https://lightfx.jp/service/spread/"
       }
     },
     "GBP/USD": {
@@ -93,24 +85,18 @@
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo_click": {
-        "spread": 0.6,
-        "unit": "pips",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       },
       "hirose": {
         "spread": 0.6,
         "unit": "pips",
         "mode": "fixed",
-        "condition": "9-3時",
         "source": "https://hirose-fx.co.jp/spread/"
       },
       "jfx": {
         "spread": 0.6,
         "unit": "pips",
         "mode": "fixed",
-        "condition": "9-3時",
         "source": "https://www.jfx.co.jp/trading_rule/spread_list/"
       }
     },
@@ -130,11 +116,7 @@
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo_click": {
-        "spread": 0.6,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       }
     },
     "MXN/JPY": {
@@ -163,38 +145,24 @@
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo": {
-        "spread": 0.1,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "〜1万通貨/8-3時",
-        "source": "https://www.gaikaex.com/gaikaex/spread/"
+        "mode": "unavailable"
       },
       "gmo_click": {
-        "spread": 0.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       },
       "hirose": {
         "spread": 0.2,
         "unit": "銭",
         "mode": "fixed",
-        "condition": "9-3時",
         "source": "https://hirose-fx.co.jp/spread/"
       },
       "invast": {
-        "spread": 0.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://www.invast.jp/triauto/spread/"
+        "mode": "unavailable"
       },
       "jfx": {
         "spread": 0.2,
         "unit": "銭",
         "mode": "fixed",
-        "condition": "9-3時",
         "source": "https://www.jfx.co.jp/trading_rule/spread_list/"
       },
       "matsui": {
@@ -215,10 +183,18 @@
         "source": "https://www.sbifxt.co.jp/service/detailedspread.html"
       },
       "traders_light_light": {
-        "mode": "unavailable"
+        "spread": 0.18,
+        "unit": "銭",
+        "mode": "fixed",
+        "condition": "8-5時",
+        "source": "https://lightfx.jp/service/spread/"
       },
       "traders_min": {
-        "mode": "unavailable"
+        "spread": 0.3,
+        "unit": "銭",
+        "mode": "fixed",
+        "condition": "8-5時",
+        "source": "https://min-fx.jp/lineup/fx/service/spread/"
       }
     },
     "USD/JPY": {
@@ -244,38 +220,24 @@
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo": {
-        "spread": 0.1,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "〜1万通貨/8-3時",
-        "source": "https://www.gaikaex.com/gaikaex/spread/"
+        "mode": "unavailable"
       },
       "gmo_click": {
-        "spread": 0.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       },
       "hirose": {
         "spread": 0.2,
         "unit": "銭",
         "mode": "fixed",
-        "condition": "9-3時",
         "source": "https://hirose-fx.co.jp/spread/"
       },
       "invast": {
-        "spread": 0.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://www.invast.jp/triauto/spread/"
+        "mode": "unavailable"
       },
       "jfx": {
         "spread": 0.2,
         "unit": "銭",
         "mode": "fixed",
-        "condition": "9-3時",
         "source": "https://www.jfx.co.jp/trading_rule/spread_list/"
       },
       "saxo": {
@@ -289,10 +251,18 @@
         "source": "https://www.sbifxt.co.jp/service/detailedspread.html"
       },
       "traders_light": {
-        "mode": "unavailable"
+        "spread": 0.2,
+        "unit": "銭",
+        "mode": "fixed",
+        "condition": "8-5時",
+        "source": "https://lightfx.jp/service/spread/"
       },
       "traders_min": {
-        "mode": "unavailable"
+        "spread": 0.2,
+        "unit": "銭",
+        "mode": "fixed",
+        "condition": "8-5時",
+        "source": "https://min-fx.jp/lineup/fx/service/spread/"
       }
     },
     "ZAR/JPY": {
@@ -304,32 +274,20 @@
         "source": "https://www.central-tanshifx.com/fxdirectplus/spread/"
       },
       "gaitame": {
-        "spread": 0.3,
+        "spread": 0.9,
         "unit": "銭",
         "mode": "fixed",
         "condition": "9-3時",
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo": {
-        "spread": 0.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "〜1万通貨/8-3時",
-        "source": "https://www.gaikaex.com/gaikaex/spread/"
+        "mode": "unavailable"
       },
       "gmo_click": {
-        "spread": 0.8,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       },
       "invast": {
-        "spread": 1.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://www.invast.jp/triauto/spread/"
+        "mode": "unavailable"
       },
       "sbi": {
         "spread": 0.78,
@@ -342,7 +300,11 @@
         "mode": "variable"
       },
       "traders_min": {
-        "mode": "unavailable"
+        "spread": 0.8,
+        "unit": "銭",
+        "mode": "fixed",
+        "condition": "8-5時",
+        "source": "https://min-fx.jp/lineup/fx/service/spread/"
       }
     },
     "TRY/JPY": {
@@ -357,45 +319,31 @@
         "source": "https://fx.dmm.com/fx/aboutfx/spread/"
       },
       "gaitame": {
-        "spread": 1.2,
+        "spread": 1.7,
         "unit": "銭",
         "mode": "fixed",
         "condition": "9-3時",
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo": {
-        "spread": 0.6,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "〜1万通貨/8-3時",
-        "source": "https://www.gaikaex.com/gaikaex/spread/"
+        "mode": "unavailable"
       },
       "gmo_click": {
-        "spread": 1.2,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       },
       "hirose": {
         "spread": 1.2,
         "unit": "銭",
         "mode": "fixed",
-        "condition": "9-18時",
         "source": "https://hirose-fx.co.jp/spread/"
       },
       "invast": {
-        "spread": 1.5,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://www.invast.jp/triauto/spread/"
+        "mode": "unavailable"
       },
       "jfx": {
         "spread": 1.2,
         "unit": "銭",
         "mode": "fixed",
-        "condition": "9-18時",
         "source": "https://www.jfx.co.jp/trading_rule/spread_list/"
       },
       "m2j": {
@@ -419,7 +367,11 @@
         "source": "https://www.sbifxt.co.jp/service/detailedspread.html"
       },
       "traders_min": {
-        "mode": "unavailable"
+        "spread": 1.2,
+        "unit": "銭",
+        "mode": "fixed",
+        "condition": "8-5時",
+        "source": "https://min-fx.jp/lineup/fx/service/spread/"
       },
       "central_tanshi": {
         "spread": 0.8,
@@ -441,11 +393,7 @@
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo_click": {
-        "spread": 2.8,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       },
       "matsui": {
         "spread": 2.7,
@@ -478,32 +426,23 @@
         "source": "https://fx.dmm.com/fx/aboutfx/spread/"
       },
       "gaitame": {
-        "spread": 0.5,
+        "spread": 0.7,
         "unit": "銭",
         "mode": "fixed",
         "condition": "9-3時",
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo_click": {
-        "spread": 0.5,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       },
       "hirose": {
         "spread": 0.5,
         "unit": "銭",
         "mode": "fixed",
-        "condition": "9-3時",
         "source": "https://hirose-fx.co.jp/spread/"
       },
       "invast": {
-        "spread": 0.5,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://www.invast.jp/triauto/spread/"
+        "mode": "unavailable"
       },
       "sbi": {
         "spread": 0.48,
@@ -513,13 +452,25 @@
         "source": "https://www.sbifxt.co.jp/service/detailedspread.html"
       },
       "traders_light": {
-        "mode": "unavailable"
+        "spread": 0.5,
+        "unit": "銭",
+        "mode": "fixed",
+        "condition": "8-5時",
+        "source": "https://lightfx.jp/service/spread/"
       },
       "traders_light_light": {
-        "mode": "unavailable"
+        "spread": 0.48,
+        "unit": "銭",
+        "mode": "fixed",
+        "condition": "8-5時",
+        "source": "https://lightfx.jp/service/spread/"
       },
       "traders_min": {
-        "mode": "unavailable"
+        "spread": 0.5,
+        "unit": "銭",
+        "mode": "fixed",
+        "condition": "8-5時",
+        "source": "https://min-fx.jp/lineup/fx/service/spread/"
       }
     },
     "CHF/JPY": {
@@ -541,38 +492,25 @@
         "source": "https://fx.dmm.com/fx/aboutfx/spread/"
       },
       "gaitame": {
-        "spread": 0.8,
+        "spread": 1.8,
         "unit": "銭",
         "mode": "fixed",
         "condition": "9-3時",
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo": {
-        "spread": 0.6,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "〜1万通貨/8-3時",
-        "source": "https://www.gaikaex.com/gaikaex/spread/"
+        "mode": "unavailable"
       },
       "gmo_click": {
-        "spread": 0.8,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       },
       "hirose": {
-        "spread": 0.8,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://hirose-fx.co.jp/spread/"
+        "mode": "unavailable"
       },
       "jfx": {
         "spread": 0.8,
         "unit": "銭",
         "mode": "fixed",
-        "condition": "9-3時",
         "source": "https://www.jfx.co.jp/trading_rule/spread_list/"
       },
       "matsui": {
@@ -616,11 +554,7 @@
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo_click": {
-        "spread": 1.6,
-        "unit": "pips",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       },
       "ig": {
         "mode": "undisclosed"
@@ -642,45 +576,31 @@
         "source": "https://fx.dmm.com/fx/aboutfx/spread/"
       },
       "gaitame": {
-        "spread": 0.4,
+        "spread": 0.5,
         "unit": "銭",
         "mode": "fixed",
         "condition": "9-3時",
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo": {
-        "spread": 0.1,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "〜1万通貨/8-3時",
-        "source": "https://www.gaikaex.com/gaikaex/spread/"
+        "mode": "unavailable"
       },
       "gmo_click": {
-        "spread": 0.4,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       },
       "hirose": {
         "spread": 0.4,
         "unit": "銭",
         "mode": "fixed",
-        "condition": "9-3時",
         "source": "https://hirose-fx.co.jp/spread/"
       },
       "invast": {
-        "spread": 0.4,
-        "unit": "銭",
-        "mode": "fixed",
-        "condition": "9-5時",
-        "source": "https://www.invast.jp/triauto/spread/"
+        "mode": "unavailable"
       },
       "jfx": {
         "spread": 0.4,
         "unit": "銭",
         "mode": "fixed",
-        "condition": "9-3時",
         "source": "https://www.jfx.co.jp/trading_rule/spread_list/"
       },
       "sbi": {
@@ -691,10 +611,18 @@
         "source": "https://www.sbifxt.co.jp/service/detailedspread.html"
       },
       "traders_light": {
-        "mode": "unavailable"
+        "spread": 0.4,
+        "unit": "銭",
+        "mode": "fixed",
+        "condition": "8-5時",
+        "source": "https://lightfx.jp/service/spread/"
       },
       "traders_min": {
-        "mode": "unavailable"
+        "spread": 0.4,
+        "unit": "銭",
+        "mode": "fixed",
+        "condition": "8-5時",
+        "source": "https://min-fx.jp/lineup/fx/service/spread/"
       }
     },
     "USD/CHF": {
@@ -720,11 +648,7 @@
         "source": "https://www.gaitame.com/service/fx/spread.html"
       },
       "gmo_click": {
-        "spread": 1.6,
-        "unit": "pips",
-        "mode": "fixed",
-        "condition": "9-3時",
-        "source": "https://www.click-sec.com/corp/guide/fxneo/commission_list/"
+        "mode": "unavailable"
       },
       "ig": {
         "mode": "undisclosed"
