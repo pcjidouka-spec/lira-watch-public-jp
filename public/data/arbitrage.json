@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27 05:35:26",
+  "generated_at": "2026-12-28 05:32:45",
   "leverage": 10,
   "threshold_pct": 20.0,
   "rate_stale": false,
-  "rate_as_of": "2026-12-27",
+  "rate_as_of": "2026-12-28",
   "baseline": false,
   "excluded_providers": [
     "saxo"
@@ -28,8 +28,8 @@
         "actual_date": "2026-12-24"
       },
       "arb_per_day": 10.0,
-      "notional_2leg": 62714,
-      "capital": 6271.4,
+      "notional_2leg": 62705,
+      "capital": 6270.5,
       "annual_pct": 58.2,
       "meets_threshold": true,
       "history": {
@@ -43,7 +43,7 @@
         "all": {
           "days": 225,
           "min_pct": 1.9,
-          "max_pct": 186.2,
+          "max_pct": 186.3,
           "avg_pct": 23.9,
           "median_pct": 19.2
         },
@@ -124,8 +124,8 @@
         "actual_date": "2026-12-25"
       },
       "arb_per_day": 0.7,
-      "notional_2leg": 9469,
-      "capital": 946.9,
+      "notional_2leg": 9475,
+      "capital": 947.5,
       "annual_pct": 27.0,
       "meets_threshold": true,
       "history": {
@@ -139,7 +139,7 @@
         "all": {
           "days": 156,
           "min_pct": 15.4,
-          "max_pct": 61.7,
+          "max_pct": 61.6,
           "avg_pct": 28.2,
           "median_pct": 27.0
         },
@@ -219,8 +219,8 @@
         "actual_date": "2026-12-24"
       },
       "arb_per_day": 7.0,
-      "notional_2leg": 182480,
-      "capital": 18248.0,
+      "notional_2leg": 182537,
+      "capital": 18253.7,
       "annual_pct": 14.0,
       "meets_threshold": false,
       "history": {
@@ -314,8 +314,8 @@
         "actual_date": "2026-12-25"
       },
       "arb_per_day": 5.9,
-      "notional_2leg": 162943,
-      "capital": 16294.3,
+      "notional_2leg": 163046,
+      "capital": 16304.6,
       "annual_pct": 13.2,
       "meets_threshold": false,
       "history": {
@@ -410,8 +410,8 @@
         "actual_date": null
       },
       "arb_per_day": 116.27,
-      "notional_2leg": 3750234,
-      "capital": 375023.4,
+      "notional_2leg": 3751641,
+      "capital": 375164.1,
       "annual_pct": 11.3,
       "meets_threshold": false,
       "history": {
@@ -480,7 +480,7 @@
       },
       "spread": {
         "available": true,
-        "cost_jpy": 5644.2,
+        "cost_jpy": 5643.4,
         "days": 48.5,
         "missing": [],
         "has_manual": true,
