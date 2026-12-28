@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28T04:00:21.215292",
+  "updated_at": "2026-12-29T04:00:22.203612",
   "providers": {
     "gmo_click": {
-      "has_new": false,
-      "updated_at": "2026-12-22T04:00:02.632098"
+      "has_new": true,
+      "updated_at": "2026-12-29T04:00:02.809114"
     },
     "gmo": {
       "has_new": false,

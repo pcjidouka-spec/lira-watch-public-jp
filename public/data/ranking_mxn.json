@@ -1,78 +1,60 @@
 {
   "currency_pair": "MXN/JPY",
-  "target_date": "2026-12-25",
+  "target_date": "2026-12-28",
   "period_label": "直近約2週間",
-  "generated_at": "2026-12-27T20:41:51.872Z",
+  "generated_at": "2026-12-28T21:10:49.614Z",
   "buy_ranking": [
     {
       "provider_id": "gmo",
       "name": "GMO外貨",
-      "avg": 15.681818181818182,
-      "sample_days": 11
+      "avg": 15.633333333333333,
+      "sample_days": 15
     },
     {
       "provider_id": "invast",
       "name": "トライオートFX",
-      "avg": 14.107692307692306,
-      "sample_days": 13
+      "avg": 14.085714285714285,
+      "sample_days": 14
     },
     {
       "provider_id": "gmo_click",
       "name": "GMOクリック証券",
       "avg": 14,
-      "sample_days": 14
+      "sample_days": 18
     },
     {
       "provider_id": "central_tanshi",
       "name": "セントラル短資FX",
       "avg": 13,
-      "sample_days": 15
+      "sample_days": 19
     },
     {
       "provider_id": "jfx",
       "name": "JFX",
-      "avg": 12.928571428571429,
+      "avg": 12.857142857142858,
       "sample_days": 14
     },
     {
       "provider_id": "traders_min_light",
       "name": "みんなのFX（LIGHT）",
-      "avg": 11.599999999999998,
-      "sample_days": 14
+      "avg": 11.433333333333332,
+      "sample_days": 18
     },
     {
       "provider_id": "traders_light_light",
       "name": "LIGHT FX（LIGHT）",
-      "avg": 10.628571428571428,
-      "sample_days": 14
+      "avg": 10.477777777777776,
+      "sample_days": 18
     },
     {
       "provider_id": "traders_min",
       "name": "みんなのFX",
-      "avg": 10.599999999999998,
-      "sample_days": 14
-    },
-    {
-      "provider_id": "traders_light",
-      "name": "LIGHT FX",
-      "avg": 10.528571428571427,
-      "sample_days": 14
+      "avg": 10.433333333333332,
+      "sample_days": 18
     },
     {
       "provider_id": "hirose",
       "name": "ヒロセ通商",
-      "avg": 10.5,
-      "sample_days": 14
-    },
-    {
-      "provider_id": "click365_okasan",
-      "name": "クリック365",
-      "avg": 10.453846153846152,
-      "sample_days": 13
-    },
-    {
-      "provider_id": "dmm",
-      "name": "DMM FX",
       "avg": 10.428571428571429,
       "sample_days": 14
     },
@@ -83,47 +65,71 @@
       "sample_days": 12
     },
     {
+      "provider_id": "click365_okasan",
+      "name": "クリック365",
+      "avg": 10.385714285714284,
+      "sample_days": 14
+    },
+    {
+      "provider_id": "traders_light",
+      "name": "LIGHT FX",
+      "avg": 10.377777777777776,
+      "sample_days": 18
+    },
+    {
+      "provider_id": "dmm",
+      "name": "DMM FX",
+      "avg": 10.357142857142858,
+      "sample_days": 14
+    },
+    {
       "provider_id": "gaitame",
       "name": "外為どっとコム",
-      "avg": 10.357142857142858,
+      "avg": 10.285714285714286,
       "sample_days": 14
     },
     {
       "provider_id": "matsui",
       "name": "MATSUI FX",
-      "avg": 9.533333333333333,
+      "avg": 9.466666666666667,
       "sample_days": 15
     }
   ],
   "sell_ranking": [
     {
-      "provider_id": "click365_okasan",
-      "name": "クリック365",
-      "avg": -10.453846153846152,
-      "sample_days": 13
-    },
-    {
       "provider_id": "traders_light",
       "name": "LIGHT FX",
-      "avg": -10.528571428571427,
+      "avg": -10.377777777777776,
+      "sample_days": 18
+    },
+    {
+      "provider_id": "click365_okasan",
+      "name": "クリック365",
+      "avg": -10.385714285714284,
       "sample_days": 14
     },
     {
       "provider_id": "traders_min",
       "name": "みんなのFX",
-      "avg": -10.599999999999998,
-      "sample_days": 14
+      "avg": -10.433333333333332,
+      "sample_days": 18
     },
     {
       "provider_id": "traders_light_light",
       "name": "LIGHT FX（LIGHT）",
-      "avg": -10.628571428571428,
-      "sample_days": 14
+      "avg": -10.477777777777776,
+      "sample_days": 18
     },
     {
       "provider_id": "traders_min_light",
       "name": "みんなのFX（LIGHT）",
-      "avg": -11.599999999999998,
+      "avg": -11.433333333333332,
+      "sample_days": 18
+    },
+    {
+      "provider_id": "dmm",
+      "name": "DMM FX",
+      "avg": -13.357142857142858,
       "sample_days": 14
     },
     {
@@ -133,58 +139,52 @@
       "sample_days": 12
     },
     {
-      "provider_id": "dmm",
-      "name": "DMM FX",
-      "avg": -13.428571428571429,
-      "sample_days": 14
-    },
-    {
       "provider_id": "gmo_click",
       "name": "GMOクリック証券",
       "avg": -14,
-      "sample_days": 14
+      "sample_days": 18
     },
     {
       "provider_id": "central_tanshi",
       "name": "セントラル短資FX",
       "avg": -15,
-      "sample_days": 15
+      "sample_days": 19
     },
     {
       "provider_id": "gaitame",
       "name": "外為どっとコム",
-      "avg": -15.357142857142858,
+      "avg": -15.285714285714286,
       "sample_days": 14
     },
     {
       "provider_id": "hirose",
       "name": "ヒロセ通商",
-      "avg": -15.5,
+      "avg": -15.428571428571429,
       "sample_days": 14
     },
     {
       "provider_id": "gmo",
       "name": "GMO外貨",
-      "avg": -15.681818181818182,
-      "sample_days": 11
+      "avg": -15.633333333333333,
+      "sample_days": 15
     },
     {
       "provider_id": "matsui",
       "name": "MATSUI FX",
-      "avg": -16.866666666666667,
+      "avg": -16.466666666666665,
       "sample_days": 15
     },
     {
       "provider_id": "jfx",
       "name": "JFX",
-      "avg": -17.928571428571427,
+      "avg": -17.857142857142858,
       "sample_days": 14
     },
     {
       "provider_id": "invast",
       "name": "トライオートFX",
-      "avg": -29.207692307692312,
-      "sample_days": 13
+      "avg": -29.18571428571429,
+      "sample_days": 14
     }
   ]
 }
