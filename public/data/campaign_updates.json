@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:00:35.917305",
+  "updated_at": "2027-01-01T04:00:21.599558",
   "providers": {
     "gmo_click": {
       "has_new": true,
@@ -70,8 +70,8 @@
       "updated_at": "2026-10-15T04:00:48.865590"
     },
     "m2j": {
-      "has_new": false,
-      "updated_at": "2026-12-01T12:00:42.909989"
+      "has_new": true,
+      "updated_at": "2027-01-01T04:00:18.544595"
     },
     "ig": {
       "has_new": false,

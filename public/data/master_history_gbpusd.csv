@@ -1390,4 +1390,10 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-30,invast,GBP/USD,トライオートFX,4,,,,pending,2026/12/29
 2026-12-30,hirose,GBP/USD,ヒロセ通商,4,-8.15,1.62,,success,2026/12/30
 2026-12-30,jfx,GBP/USD,JFX,4,-8.0,1.5,,success,2026/12/30
-2026-12-30,gaitame,GBP/USD,外為どっとコム,4,,,,pending,2026/12/29
+2026-12-30,gaitame,GBP/USD,外為どっとコム,1,-16.0,0.0,,success,2026/12/30
+2026-12-31,dmm,GBP/USD,DMM FX,1,-17.0,14.0,,success,
+2026-12-31,gmo_click,GBP/USD,GMOクリック証券,1,-22.0,22.0,,success,
+2026-12-31,invast,GBP/USD,トライオートFX,1.0,,,,error,
+2026-12-31,hirose,GBP/USD,ヒロセ通商,1,-8.1,1.6,,success,2026/12/31
+2026-12-31,jfx,GBP/USD,JFX,1,-8.0,1.0,,success,2026/12/31
+2026-12-31,gaitame,GBP/USD,外為どっとコム,1,,,,pending,2026/12/30

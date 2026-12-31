@@ -1,73 +1,73 @@
 {
   "currency_pair": "USD/JPY",
-  "target_date": "2026-12-30",
+  "target_date": "2026-12-31",
   "period_label": "直近約2週間",
-  "generated_at": "2026-12-31T06:00:40.470Z",
+  "generated_at": "2026-12-31T21:12:14.338Z",
   "buy_ranking": [
     {
       "provider_id": "invast",
       "name": "トライオートFX",
-      "avg": 155.11111111111111,
+      "avg": 155.77777777777777,
       "sample_days": 9
     },
     {
       "provider_id": "gmo",
       "name": "GMO外貨",
-      "avg": 151.5,
+      "avg": 152,
       "sample_days": 8
     },
     {
       "provider_id": "traders_light",
       "name": "LIGHT FX",
-      "avg": 149.75,
+      "avg": 150.375,
       "sample_days": 8
     },
     {
       "provider_id": "traders_min",
       "name": "みんなのFX",
-      "avg": 148.75,
+      "avg": 149.375,
       "sample_days": 8
-    },
-    {
-      "provider_id": "hirose",
-      "name": "ヒロセ通商",
-      "avg": 146.33333333333334,
-      "sample_days": 9
-    },
-    {
-      "provider_id": "jfx",
-      "name": "JFX",
-      "avg": 146.33333333333334,
-      "sample_days": 9
     },
     {
       "provider_id": "central_tanshi",
       "name": "セントラル短資FX",
-      "avg": 145.5,
+      "avg": 146.5,
       "sample_days": 10
-    },
-    {
-      "provider_id": "gaitame",
-      "name": "外為どっとコム",
-      "avg": 144.875,
-      "sample_days": 8
     },
     {
       "provider_id": "sbi",
       "name": "SBI FXトレード",
-      "avg": 144.42857142857142,
-      "sample_days": 7
+      "avg": 146,
+      "sample_days": 6
+    },
+    {
+      "provider_id": "hirose",
+      "name": "ヒロセ通商",
+      "avg": 145.875,
+      "sample_days": 8
+    },
+    {
+      "provider_id": "jfx",
+      "name": "JFX",
+      "avg": 145.875,
+      "sample_days": 8
     },
     {
       "provider_id": "dmm",
       "name": "DMM FX",
-      "avg": 142.55555555555554,
-      "sample_days": 9
+      "avg": 142.875,
+      "sample_days": 8
+    },
+    {
+      "provider_id": "gaitame",
+      "name": "外為どっとコム",
+      "avg": 142.33333333333334,
+      "sample_days": 6
     },
     {
       "provider_id": "gmo_click",
       "name": "GMOクリック証券",
-      "avg": 138,
+      "avg": 137.75,
       "sample_days": 8
     }
   ],
@@ -75,67 +75,67 @@
     {
       "provider_id": "gmo_click",
       "name": "GMOクリック証券",
-      "avg": -138,
+      "avg": -137.75,
+      "sample_days": 8
+    },
+    {
+      "provider_id": "dmm",
+      "name": "DMM FX",
+      "avg": -145.875,
       "sample_days": 8
     },
     {
       "provider_id": "central_tanshi",
       "name": "セントラル短資FX",
-      "avg": -145.5,
+      "avg": -146.5,
       "sample_days": 10
-    },
-    {
-      "provider_id": "dmm",
-      "name": "DMM FX",
-      "avg": -145.55555555555554,
-      "sample_days": 9
     },
     {
       "provider_id": "traders_min",
       "name": "みんなのFX",
-      "avg": -148.75,
+      "avg": -149.375,
       "sample_days": 8
     },
     {
       "provider_id": "traders_light",
       "name": "LIGHT FX",
-      "avg": -149.75,
+      "avg": -150.375,
       "sample_days": 8
     },
     {
       "provider_id": "gmo",
       "name": "GMO外貨",
-      "avg": -151.5,
+      "avg": -152,
       "sample_days": 8
     },
     {
       "provider_id": "sbi",
       "name": "SBI FXトレード",
-      "avg": -153.57142857142858,
-      "sample_days": 7
+      "avg": -155.33333333333334,
+      "sample_days": 6
     },
     {
       "provider_id": "gaitame",
       "name": "外為どっとコム",
-      "avg": -169.875,
-      "sample_days": 8
+      "avg": -167.33333333333334,
+      "sample_days": 6
     },
     {
       "provider_id": "hirose",
       "name": "ヒロセ通商",
-      "avg": -176.33333333333334,
-      "sample_days": 9
+      "avg": -175.875,
+      "sample_days": 8
     },
     {
       "provider_id": "jfx",
       "name": "JFX",
-      "avg": -176.33333333333334,
-      "sample_days": 9
+      "avg": -175.875,
+      "sample_days": 8
     },
     {
       "provider_id": "invast",
       "name": "トライオートFX",
-      "avg": -230.11111111111111,
+      "avg": -230.77777777777777,
       "sample_days": 9
     }
   ]
