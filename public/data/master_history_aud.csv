@@ -1153,3 +1153,14 @@ target_date,provider_id,currency_pair,name,days,swap_buy,swap_sell,settlement_da
 2026-12-31,traders_light_light,AUD/JPY,LIGHT FX（LIGHT）,1.0,96.0,-96.0,None,success,2026/12/31
 2026-12-31,traders_min,AUD/JPY,みんなのFX,1.0,95.0,-95.0,None,success,2026/12/31
 2026-12-31,traders_min_light,AUD/JPY,みんなのFX（LIGHT）,1.0,95.0,-95.0,None,success,2026/12/31
+2027-01-01,central_tanshi,AUD/JPY,セントラル短資FX,1.0,None,None,None,error,None
+2027-01-01,dmm,AUD/JPY,DMM FX,1.0,None,None,None,error,None
+2027-01-01,gaitame,AUD/JPY,外為どっとコム,1.0,None,None,None,pending,2026/12/31
+2027-01-01,gmo_click,AUD/JPY,GMOクリック証券,None,None,None,None,success,2027/01/01
+2027-01-01,hirose,AUD/JPY,ヒロセ通商,1.0,86.0,-98.0,None,success,2027/01/01
+2027-01-01,invast,AUD/JPY,トライオートFX,1.0,None,None,None,error,None
+2027-01-01,sbi,AUD/JPY,SBI FXトレード,1.0,None,None,None,error,None
+2027-01-01,traders_light,AUD/JPY,LIGHT FX,1.0,None,None,None,error,None
+2027-01-01,traders_light_light,AUD/JPY,LIGHT FX（LIGHT）,1.0,None,None,None,error,None
+2027-01-01,traders_min,AUD/JPY,みんなのFX,1.0,None,None,None,error,None
+2027-01-01,traders_min_light,AUD/JPY,みんなのFX（LIGHT）,1.0,None,None,None,error,None

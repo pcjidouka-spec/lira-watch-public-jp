@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 06:08:55",
+  "generated_at": "2027-01-02 06:07:55",
   "units": 10000,
   "units_note": "全通貨 1万通貨あたりに正規化",
   "day_count": 365,
@@ -30,14 +30,14 @@
         "as_of": "2026-12-31"
       },
       "payout_ratio_pct": 217.6,
-      "median_swap": 0.6,
+      "median_swap": 0.6499999999999999,
       "second": {
-        "provider_id": "invast",
-        "name": "トライオートFX",
-        "group": "invast",
-        "swap": 1.2
+        "provider_id": "traders_min_light",
+        "name": "みんなのFX（LIGHT）",
+        "group": "traders",
+        "swap": 0.7
       },
-      "provider_count": 7,
+      "provider_count": 4,
       "outlier": true,
       "payback": {
         "days": 50.0,
@@ -68,14 +68,14 @@
         "as_of": "2026-12-31"
       },
       "payout_ratio_pct": 139.2,
-      "median_swap": 10.1,
+      "median_swap": 10.2,
       "second": {
         "provider_id": "gmo_click",
         "name": "GMOクリック証券",
         "group": "gmo_click",
         "swap": 14.0
       },
-      "provider_count": 15,
+      "provider_count": 11,
       "outlier": true,
       "payback": {
         "days": 0.6,
@@ -87,7 +87,7 @@
         "min_pct": 125.9,
         "max_pct": 145.2,
         "avg_pct": 140.0,
-        "median_pct": 139.5
+        "median_pct": 139.4
       },
       "rank": 2
     },
@@ -99,32 +99,32 @@
       "fx_rate": 162.46953696181967,
       "policy_implied_carry": 127.97,
       "best": {
-        "provider_id": "invast",
-        "name": "トライオートFX",
-        "group": "invast",
-        "swap": 162.0,
-        "as_of": "2026-12-29"
+        "provider_id": "jfx",
+        "name": "JFX",
+        "group": "hirose",
+        "swap": 160.0,
+        "as_of": "2026-12-30"
       },
-      "payout_ratio_pct": 126.6,
+      "payout_ratio_pct": 125.0,
       "median_swap": 155.0,
       "second": {
-        "provider_id": "hirose",
-        "name": "ヒロセ通商",
-        "group": "hirose",
-        "swap": 160.0
+        "provider_id": "sbi",
+        "name": "SBI FXトレード",
+        "group": "sbi",
+        "swap": 159.0
       },
-      "provider_count": 11,
+      "provider_count": 9,
       "outlier": false,
       "payback": {
         "days": 0.1,
         "reason": null,
-        "condition": "9-5時"
+        "condition": ""
       },
       "history": {
         "days": 20,
         "min_pct": 118.3,
         "max_pct": 146.0,
-        "avg_pct": 123.6,
+        "avg_pct": 123.4,
         "median_pct": 121.0
       },
       "rank": 3
@@ -144,14 +144,14 @@
         "as_of": "2026-12-31"
       },
       "payout_ratio_pct": 114.3,
-      "median_swap": 9.05,
+      "median_swap": 9.1,
       "second": {
         "provider_id": "central_tanshi",
         "name": "セントラル短資FX",
         "group": "central_tanshi",
         "swap": 15.1
       },
-      "provider_count": 8,
+      "provider_count": 7,
       "outlier": true,
       "payback": {
         "days": 4.7,
@@ -161,8 +161,8 @@
       "history": {
         "days": 20,
         "min_pct": 111.9,
-        "max_pct": 114.0,
-        "avg_pct": 113.1,
+        "max_pct": 114.3,
+        "avg_pct": 113.2,
         "median_pct": 113.3
       },
       "rank": 4
@@ -189,7 +189,7 @@
         "group": "gmo_click",
         "swap": 65.0
       },
-      "provider_count": 11,
+      "provider_count": 9,
       "outlier": false,
       "payback": {
         "days": 0.6,
@@ -220,14 +220,14 @@
         "as_of": "2026-12-31"
       },
       "payout_ratio_pct": 105.4,
-      "median_swap": 22.0,
+      "median_swap": 28.0,
       "second": {
         "provider_id": "traders_light",
         "name": "LIGHT FX",
         "group": "traders",
         "swap": 28.0
       },
-      "provider_count": 8,
+      "provider_count": 5,
       "outlier": false,
       "payback": {
         "days": 10.0,
@@ -238,8 +238,8 @@
         "days": 20,
         "min_pct": 104.4,
         "max_pct": 112.7,
-        "avg_pct": 109.9,
-        "median_pct": 111.7
+        "avg_pct": 109.7,
+        "median_pct": 110.4
       },
       "rank": 6
     },
@@ -276,7 +276,7 @@
         "days": 20,
         "min_pct": 86.3,
         "max_pct": 104.0,
-        "avg_pct": 98.4,
+        "avg_pct": 99.2,
         "median_pct": 103.3
       },
       "rank": 7
@@ -303,7 +303,7 @@
         "group": "central_tanshi",
         "swap": 100.0
       },
-      "provider_count": 11,
+      "provider_count": 9,
       "outlier": false,
       "payback": {
         "days": 0.5,
@@ -314,7 +314,7 @@
         "days": 20,
         "min_pct": 98.0,
         "max_pct": 117.3,
-        "avg_pct": 103.4,
+        "avg_pct": 103.2,
         "median_pct": 103.0
       },
       "rank": 8
@@ -341,7 +341,7 @@
         "group": "traders",
         "swap": 25.2
       },
-      "provider_count": 17,
+      "provider_count": 13,
       "outlier": false,
       "payback": {
         "days": 4.1,
@@ -352,7 +352,7 @@
         "days": 20,
         "min_pct": 96.4,
         "max_pct": 97.2,
-        "avg_pct": 96.8,
+        "avg_pct": 96.9,
         "median_pct": 96.8
       },
       "rank": 9
